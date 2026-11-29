@@ -10,7 +10,7 @@ Actividades interactivas para repasar en casa (5.º de primaria, Comunidad de Ma
 Enlace a la web actual [aquí](https://nietootein.github.io/actividades-primaria/).
 
 ## Añadir una actividad
-1. Nombra el archivo `asignatura-recurso-NN.html` (por ejemplo `mates-recurso-01.html`). Asignaturas: `lengua`, `mates`, `naturales`, `sociales` e `ingles`.
+1. Nombra el archivo `asignatura-recurso-NN.html` (por ejemplo `mates-recurso-01.html`). Asignaturas: `lengua`, `mates`, `naturales`, `sociales`, `ingles` y `musica`.
 2. Súbelo a la raíz del repositorio.
 3. Añade una línea a la lista `RECURSOS` de `index.html`, indicando el curso (`curso:5`).
 
@@ -23,6 +23,15 @@ La numeración es por asignatura y no se repite aunque en el futuro haya varios 
 | mates-recurso-01.html | 5.º | Matemáticas | La Noche de los Números |
 | naturales-recurso-01.html | 5.º | Ciencias de la Naturaleza | El Laboratorio de las Mil Especies |
 | sociales-recurso-01.html | 5.º | Ciencias Sociales | La Fábrica de los Paisajes |
+| musica-recurso-01.html | 5.º | Música | La Travesía de las Islas Musicales |
+
+## Música: tipos de retos, sonido y micrófono
+En `musica-recurso-01.html`, al escribir el nombre se eligen los tipos de retos (se pueden cambiar después en el mapa):
+
+- **Ver y pensar** (siempre incluidos).
+- **Ritmos con toques**: se tocan en la pantalla, con un clic o con la barra espaciadora; funcionan sin sonido (la cuenta de 4 también se ve).
+- **Retos de escuchar**: necesitan altavoces o auriculares.
+- **Tocar con tu flauta**: la actividad escucha la flauta dulce por el micrófono y reconoce la nota (digitación barroca, del Do grave al Re agudo). El sonido se analiza en el propio navegador: no se graba ni se envía a ningún sitio. Si no hay micrófono o flauta, cada reto se puede hacer en la flauta de la pantalla.
 
 ## Informe para la familia o el profesorado
 Cada actividad tiene, en su pantalla principal, el botón **«Informe para tu familia o tu profe»**. El informe muestra:
@@ -30,7 +39,7 @@ Cada actividad tiene, en su pantalla principal, el botón **«Informe para tu fa
 - Actividad, fecha del informe, fecha desde la que hay datos registrados, número de sesiones y fechas de la primera y la última.
 - Zonas completadas y logros conseguidos.
 - Porcentaje de aciertos al primer intento, en total y por zona.
-- **Conviene repasar**: en Lengua y Matemáticas, los conceptos con menos del 70 % de aciertos (mínimo, 2 retos); en Ciencias de la Naturaleza y Ciencias Sociales, las mesas o salas con menos del 70 % (mínimo, 3 retos) y los enunciados de los retos más fallados.
+- **Conviene repasar**: en Lengua y Matemáticas, los conceptos con menos del 70 % de aciertos (mínimo, 2 retos); en Ciencias de la Naturaleza, Ciencias Sociales y Música, las mesas, salas o islas con menos del 70 % (mínimo, 3 retos) y los enunciados de los retos más fallados.
 
 Se puede **compartir** (menú del dispositivo), **copiar como texto** o **imprimir / guardar en PDF**. El texto para el alumno o la alumna usa la forma elegida al empezar; el informe para el adulto está redactado en lenguaje neutro.
 

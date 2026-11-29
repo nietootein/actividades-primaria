@@ -18,13 +18,14 @@
   --naturales:#22a36a; --naturales-bg:#e0f6ea;
   --sociales:#c9771f; --sociales-bg:#fff0dc;
   --ingles:#e0603b; --ingles-bg:#ffe9e1;
+  --musica:#0f9488; --musica-bg:#dcf6f2;
   --f-display:'Grandstander','Trebuchet MS',system-ui,sans-serif;
   --f-body:'Nunito','Segoe UI',system-ui,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root{--bg:#15172b;--paper:#1f2240;--ink:#eef0ff;--soft:#b3b7da;--line:#33375e;
-    --lengua:#b496ff;--lengua-bg:#2c2550;--mates:#6cc3ff;--mates-bg:#1c3047;--naturales:#6ed9a4;--naturales-bg:#1c3a2d;--sociales:#ffb866;--sociales-bg:#45321c;--ingles:#ff9a7a;--ingles-bg:#45281f;color-scheme:dark}
+    --lengua:#b496ff;--lengua-bg:#2c2550;--mates:#6cc3ff;--mates-bg:#1c3047;--naturales:#6ed9a4;--naturales-bg:#1c3a2d;--sociales:#ffb866;--sociales-bg:#45321c;--ingles:#ff9a7a;--ingles-bg:#45281f;--musica:#5fd6c8;--musica-bg:#173c38;color-scheme:dark}
 }
 *{box-sizing:border-box}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -65,7 +66,7 @@ footer{margin-top:44px;color:var(--soft);font-size:.9rem;font-weight:600;border-
    LISTA DE RECURSOS
    Para añadir uno nuevo, copia una línea y cambia los datos.
    El archivo debe llamarse  asignatura-recurso-NN.html
-   Asignaturas: lengua, mates, naturales, sociales, ingles
+   Asignaturas: lengua, mates, naturales, sociales, ingles, musica
    curso: 5 (cuando haya actividades de otros cursos, se
    mostrarán automáticamente en su propio apartado)
    ============================================================ */
@@ -74,6 +75,7 @@ const RECURSOS=[
   {curso:5, asig:'mates', id:'01', titulo:'La Noche de los Números', desc:'Números naturales y decimales. Libera a los amigos de Halloween resolviendo retos. Las preguntas cambian en cada ronda.', temas:['Naturales y decimales','Aproximaciones','Comparación de decimales','Sumas y restas','Multiplicación','División','Operaciones combinadas','Problemas']},
   {curso:5, asig:'naturales', id:'01', titulo:'El Laboratorio de las Mil Especies', desc:'Una gran variedad de seres vivos. Enfoca el microscopio, rotula células y completa tu Atlas de la biodiversidad. Los retos no se repiten hasta haberlos visto todos.', temas:['Funciones vitales','Alimentación y respiración','Autótrofos y heterótrofos','La célula y sus partes','Células animales y vegetales','Niveles de organización','Los cinco reinos','Biodiversidad']},
   {curso:5, asig:'sociales', id:'01', titulo:'La Fábrica de los Paisajes', desc:'Cuidamos nuestro entorno natural. Recorre la fábrica de chocolate de Willy Wonka tocando, coloreando y rotulando mapas de España. Los retos no se repiten hasta haberlos visto todos.', temas:['Relieve peninsular','Meseta, cordilleras y depresiones','Archipiélagos','Costas y accidentes costeros','Ríos y vertientes','El recorrido de un río','Humedales','Parques nacionales']},
+  {curso:5, asig:'musica', id:'01', titulo:'La Travesía de las Islas Musicales', desc:'Navega por cinco islas con la dragoncita Brisa: lee y toca ritmos, reconoce voces y escalas, y aprende la digitación de la flauta dulce. Puedes elegir retos para ver, tocar en pantalla, escuchar o tocar con tu flauta (micrófono).', temas:['Figuras y silencios','Ritmos (TI-TI, TI-RI-TI-RI…)','La voz y los coros','Rango vocal','Pentagrama y líneas adicionales','Escalas','Flauta dulce (digitación barroca)']},
 ];
 const CURSOS={5:'Quinto de primaria'};
 const ASIG={
@@ -81,7 +83,8 @@ const ASIG={
   mates:{nombre:'Matemáticas',c:'var(--mates)',cbg:'var(--mates-bg)'},
   naturales:{nombre:'Ciencias de la Naturaleza',c:'var(--naturales)',cbg:'var(--naturales-bg)'},
   sociales:{nombre:'Ciencias Sociales',c:'var(--sociales)',cbg:'var(--sociales-bg)'},
-  ingles:{nombre:'Inglés',c:'var(--ingles)',cbg:'var(--ingles-bg)'}
+  ingles:{nombre:'Inglés',c:'var(--ingles)',cbg:'var(--ingles-bg)'},
+  musica:{nombre:'Música',c:'var(--musica)',cbg:'var(--musica-bg)'}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const out=[];

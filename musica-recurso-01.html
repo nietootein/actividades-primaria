@@ -1,0 +1,1781 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Travesía de las Islas Musicales · Música 5.º</title>
+<meta name="author" content="NietooteiN">
+<meta name="description" content="Figuras y silencios, ritmos, la voz y los coros, el rango vocal, el pentagrama, las escalas y la flauta dulce (digitación barroca). Quinto de primaria, Comunidad de Madrid.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%B6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap">
+<style>
+:root{
+  --bg:#f1fbfd;--bg2:#f4efff;--paper:#ffffff;--ink:#2b2346;--muted:#655d88;--line:#e6dcf5;
+  --rosa:#ffb3d4;--rosa2:#ff7fb2;--lila:#cdb8ff;--lila2:#7d5ae6;--agua:#9ff0e2;--agua2:#1fa58f;--crema:#fff1d6;
+  --ok:#1f9e6c;--okbg:#e2f8ee;--ko:#d93d5e;--kobg:#ffe6ec;--gold:#ffc93c;--warnbg:#fff3d1;
+  --display:'Fredoka','Trebuchet MS','Segoe UI',system-ui,sans-serif;--body:'Nunito','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;min-height:100vh;font-family:var(--body);font-weight:700;color:var(--ink);font-size:17px;line-height:1.5;
+  background:radial-gradient(circle at 8% 12%,rgba(159,240,226,.45) 0,transparent 28%),radial-gradient(circle at 92% 6%,rgba(159,240,226,.45) 0,transparent 30%),radial-gradient(circle at 80% 90%,rgba(205,184,255,.35) 0,transparent 32%),var(--bg);background-attachment:fixed;
+  padding-bottom:env(safe-area-inset-bottom,0px)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lila2);outline-offset:3px;border-radius:10px}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.15;margin:0 0 .3em}
+h1{font-size:clamp(1.6rem,4.4vw,2.4rem)}
+h2{font-size:clamp(1.35rem,3.4vw,1.8rem)}
+h3{margin:.2em 0;font-weight:900}
+p{margin:.4em 0}
+.lead{color:var(--muted);max-width:64ch}
+.note{color:var(--muted);font-size:.9rem}
+.center{text-align:center;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.nb{font-variant-numeric:tabular-nums;color:var(--lila2);font-weight:900;white-space:nowrap}
+
+/* cabecera */
+.top{position:sticky;top:0;z-index:20;background:rgba(241,251,253,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:700;font-size:1.15rem;margin-right:auto}
+.brand .bi{width:36px;height:36px;display:inline-block}.brand svg{width:100%;height:100%}
+.pill{display:inline-flex;align-items:center;gap:4px;background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:2px 12px 2px 6px;font-weight:900;font-variant-numeric:tabular-nums}
+.pill span:first-child{width:26px;height:26px;display:inline-block}.pill svg{width:100%;height:100%}
+.pill.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.18)}}
+.icon-btn{background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;font-weight:800;font-size:.92rem}
+.icon-btn:hover{border-color:var(--lila)}
+main{max-width:1080px;margin:0 auto;padding:18px 14px 50px}
+
+/* botones */
+.btn{background:var(--lila2);color:#fff;border:0;border-radius:14px;padding:11px 20px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #5634b8;transition:transform .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #5634b8}
+.btn:disabled{filter:grayscale(.7);opacity:.6;cursor:not-allowed}
+.btn.ghost{background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.danger{background:var(--ko);box-shadow:0 4px 0 #94233c}
+.btn.sm{padding:7px 14px;font-size:.92rem;border-radius:11px}
+.linkb{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:4px}
+
+/* bienvenida */
+.welcome{text-align:center;padding:16px 6px 6px;display:flex;flex-direction:column;align-items:center}
+.w-scene{width:min(420px,90vw);margin-bottom:6px}.w-scene svg{width:100%;display:block}
+@media (prefers-reduced-motion:no-preference){.floaty{animation:float 4s ease-in-out infinite}}
+@keyframes float{50%{translate:0 -7px}}
+.welcome h1{font-size:clamp(2rem,6.5vw,3.2rem);color:var(--lila2);text-shadow:0 3px 0 var(--rosa)}
+.namebox{background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:18px;margin:14px auto 6px;max-width:520px;width:100%;box-shadow:0 8px 0 var(--line)}
+.namebox>label{display:block;font-family:var(--display);font-size:1.35rem;margin-bottom:8px}
+.nrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.nrow input{flex:1 1 200px;min-width:0;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-size:1.1rem}
+.gen{border:0;padding:0;margin:14px 0 0;min-width:0}
+.gen legend{font-family:var(--display);font-size:1.2rem;margin:0 auto 8px;padding:0}
+.gen-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gen-row label{position:relative;cursor:pointer;display:inline-block}
+.gen-row input{position:absolute;opacity:0;width:1px;height:1px}
+.gen-row span{display:inline-block;padding:8px 20px;border-radius:999px;background:var(--bg);border:2px solid var(--line);font-weight:900}
+.gen-row input:checked+span{background:var(--lila2);color:#fff;border-color:var(--lila2)}
+.gen-row input:focus-visible+span{outline:3px solid var(--lila2);outline-offset:2px}
+
+/* mapa del laboratorio */
+.maphead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.bench{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:16px;align-items:stretch;background:linear-gradient(180deg,#fff 0,#fff 72%,#d7f4fb 72%);border:2px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 8px 0 var(--line)}
+.bench .speech{align-self:center}
+.bench-art svg{width:100%;height:auto;display:block}
+@media (max-width:640px){.bench{grid-template-columns:1fr}.bench-art{max-width:200px;margin:0 auto}}
+.speech{background:var(--bg2);border:2px solid var(--lila);border-radius:18px;padding:12px 16px;position:relative}
+.speech b{color:var(--lila2)}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.slide{display:flex;gap:12px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:12px;position:relative;box-shadow:0 5px 0 var(--line)}
+.slide.boss{background:linear-gradient(135deg,#fff6e0,#f1ebff 60%,#e6fbf7);border-color:var(--lila)}
+.slide.locked{opacity:.8}
+.lens{flex:0 0 84px;height:84px;border-radius:50%;background:#eaf7f4;border:6px solid #3d3557;overflow:hidden;position:relative}
+.lens svg{width:100%;height:100%;display:block}
+.lens.dim svg{filter:blur(5px) grayscale(.4);opacity:.7}
+.lens .lk{position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:rgba(43,35,70,.45)}
+.lens .lk svg{width:40%;height:40%;filter:none;opacity:1}
+.s-body{flex:1;min-width:0}
+.s-num{font-size:.8rem;color:var(--muted);font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+.s-body h3{font-family:var(--display);font-weight:600;font-size:1.12rem;margin:0;line-height:1.2}
+.s-body p{margin:.15em 0;color:var(--muted);font-size:.9rem}
+.s-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.stars{display:flex;gap:2px}.stars svg{width:22px}
+.left{font-size:.78rem;color:var(--muted);font-weight:800}
+svg.on path{fill:var(--gold);stroke:#9b6b00;stroke-width:1.2}svg.off path{fill:#efe9f7;stroke:#cfc4e4;stroke-width:1.2}
+
+/* juego */
+.playhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.ph-l{display:flex;align-items:center;gap:10px;min-width:0}.ph-ico{width:54px;height:54px;flex:0 0 54px;border-radius:50%;border:4px solid #3d3557;overflow:hidden;background:#eaf7f4}.ph-ico svg{width:100%;height:100%;display:block}
+.playhead h1{font-size:clamp(1.2rem,3.2vw,1.7rem);margin:0}.playhead p{margin:0;color:var(--muted);font-size:.92rem}
+.streak{display:inline-block;margin-left:8px;background:var(--crema);border:2px solid var(--gold);border-radius:999px;padding:0 9px;font-size:.82rem;color:#7a5200}
+.hearts{display:flex;gap:3px}.hearts svg{width:30px}.hearts svg.on path{fill:var(--rosa2);stroke:#a3275a}.hearts svg.off path{fill:#efe9f7;stroke:#cfc4e4}
+.prog{display:flex;gap:5px;margin:6px 0 12px;flex-wrap:wrap}
+.pp{width:clamp(22px,5vw,30px);height:clamp(22px,5vw,30px);border-radius:50%;border:3px solid var(--line);background:var(--paper)}
+.pp.cur{border-color:var(--lila2);box-shadow:0 0 0 3px var(--lila)}
+.pp.ok{background:var(--agua2);border-color:var(--agua2)}.pp.ko{background:var(--rosa2);border-color:var(--rosa2)}
+.qcard{background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 8px 0 var(--line)}
+.qk{display:inline-block;margin:0 0 8px;background:var(--bg2);color:var(--lila2);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:900}
+.qq{font-size:1.1rem;margin-bottom:12px}
+.qq i{color:var(--lila2)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.opt{text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer;font-weight:800;display:flex;gap:10px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--lila)}
+.opt .bx{flex:0 0 22px;height:22px;border-radius:50%;border:3px solid var(--lila);margin-top:2px;background:#fff}
+.multi .opt .bx{border-radius:6px}
+.opt[aria-checked="true"]{border-color:var(--lila2);background:var(--bg2)}
+.opt[aria-checked="true"] .bx{background:var(--lila2);border-color:var(--lila2);box-shadow:inset 0 0 0 3px #fff}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .bx{border-color:var(--ok)}
+.opt.wrong{border-color:var(--ko);background:var(--kobg)}
+.opt.missed{border-style:dashed;border-color:var(--ok)}
+.opt:disabled{cursor:default}
+
+/* clasificar */
+.cls{display:flex;flex-direction:column;gap:8px}
+.crow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:8px 10px}
+.crow .it{flex:1 1 180px;font-weight:900}
+.crow .bins{display:flex;gap:6px;flex-wrap:wrap}
+.bin{background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;font-weight:800;font-size:.9rem}
+.bin[aria-pressed="true"]{background:var(--lila2);border-color:var(--lila2);color:#fff}
+.crow.right{border-color:var(--ok);background:var(--okbg)}.crow.wrong{border-color:var(--ko);background:var(--kobg)}
+.crow .sol{flex-basis:100%;font-size:.88rem;color:var(--ko)}
+.bin:disabled{cursor:default}
+
+/* ordenar */
+.ordw{display:grid;gap:10px}
+.ord-src,.ord-dst{display:flex;flex-direction:column;gap:6px;min-height:46px;background:var(--bg);border:2px dashed var(--line);border-radius:14px;padding:8px}
+.ord-dst{border-style:solid;background:#fff}
+.ord-lab{font-size:.85rem;color:var(--muted);font-weight:900;margin:2px 0}
+.chip{text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;font-weight:800;display:flex;gap:10px;align-items:center}
+.ord-dst .chip{background:var(--bg2);border-color:var(--lila)}
+.chip .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--lila2);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.chip.right{border-color:var(--ok);background:var(--okbg)}.chip.wrong{border-color:var(--ko);background:var(--kobg)}
+.chip:disabled{cursor:default}
+.ord-empty{color:var(--muted);font-size:.9rem;padding:6px}
+
+/* rotular */
+.lblw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:center}
+@media (max-width:640px){.lblw{grid-template-columns:1fr}}
+.lblart{background:#f7fbff;border:2px solid var(--line);border-radius:18px;padding:6px}
+.lblart svg{width:100%;height:auto;display:block}
+.lblsel{display:flex;flex-direction:column;gap:8px}
+.lrow{display:flex;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px 10px;flex-wrap:wrap}
+.lrow .n{flex:0 0 28px;height:28px;border-radius:50%;background:#3d3557;color:#fff;display:grid;place-items:center;font-weight:900}
+.lrow select{flex:1;min-width:0;padding:7px 8px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:800}
+.lrow.right{border-color:var(--ok);background:var(--okbg)}.lrow.wrong{border-color:var(--ko);background:var(--kobg)}
+.lrow .sol{flex-basis:100%;font-size:.88rem;color:var(--ko);padding-left:38px}
+
+/* microscopio */
+.micw{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-bottom:12px}
+@media (max-width:640px){.micw{grid-template-columns:1fr;justify-items:center}}
+.eyepiece{width:min(240px,64vw);aspect-ratio:1;border-radius:50%;background:#1e1a30;padding:14px;box-shadow:0 0 0 6px #3d3557,0 10px 0 6px #2a2440;position:relative}
+.eyepiece .view{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#eef9f6;position:relative}
+.eyepiece .view svg{width:100%;height:100%;display:block;transition:filter .12s}
+.eyepiece .view::after{content:'';position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 30px 12px rgba(30,26,48,.55);pointer-events:none}
+.eyepiece .zoom{position:absolute;right:-6px;bottom:-6px;background:var(--gold);color:var(--ink);border-radius:999px;padding:2px 10px;font-weight:900;font-size:.85rem;box-shadow:0 3px 0 #b88600}
+.focus{width:100%;max-width:340px}
+.focus label{display:block;font-weight:900;margin-bottom:4px}
+.focus input[type=range]{width:100%;accent-color:var(--lila2);height:30px}
+.fstate{font-size:.9rem;color:var(--muted);min-height:1.5em}
+.fstate.ok{color:var(--ok)}
+.micq{font-size:1.05rem}
+
+/* número */
+.numrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.numrow label{font-weight:900}
+.numin{padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:#fff;font-size:1.15rem;width:12ch;font-variant-numeric:tabular-nums}
+.numin.right{border-color:var(--ok);background:var(--okbg)}.numin.wrong{border-color:var(--ko);background:var(--kobg)}
+.numrow .sol{flex-basis:100%;color:var(--ko);font-size:.92rem}
+.sol:empty{display:none}
+.btn[aria-disabled="true"]{filter:grayscale(.7);opacity:.6}
+.icon-btn svg{width:20px;height:20px;display:block}
+@media (max-width:560px){.brand span:last-child{display:none}.icon-btn{padding:3px 9px;font-size:.86rem}.top-in{gap:6px}}
+@media (max-width:420px){.brand .bi{display:none}.top-in{padding:8px 10px}.pill{padding:2px 10px 2px 4px}}
+
+/* gráfico */
+.chart{max-width:520px;margin:6px auto 12px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px}
+.chart svg{width:100%;height:auto;display:block}
+
+/* pistas y respuestas */
+.hintbox{margin-top:12px;background:var(--warnbg);border:2px solid var(--gold);border-radius:14px;padding:10px 14px}
+.fb{margin-top:14px;border-radius:16px;display:flex;gap:12px;align-items:flex-start}
+.fb:empty{display:none}
+.fb.good,.fb.bad,.fb.warn{padding:12px 14px}
+.fb.good{background:var(--okbg);border:2px solid var(--ok)}
+.fb.bad{background:var(--kobg);border:2px solid var(--ko)}
+.fb.warn{background:var(--warnbg);border:2px solid var(--gold)}
+.fb .pip{flex:0 0 58px}.fb .pip svg{width:100%;display:block}
+.fbt{font-family:var(--display);font-weight:700;font-size:1.15rem;margin:0 0 4px}
+.exp{font-size:.98rem}
+.acts{display:flex;gap:10px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+
+/* capas */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(43,35,70,.55);display:grid;place-items:center;padding:16px;overflow:auto}
+.ov-card{background:var(--paper);border-radius:24px;padding:22px;max-width:560px;width:100%;box-shadow:0 14px 0 rgba(0,0,0,.15);text-align:center;max-height:calc(100vh - 32px);overflow:auto}
+.ov-card.wide{max-width:860px;text-align:left}
+.big-stars{display:flex;gap:6px;justify-content:center;margin:8px 0}.big-stars svg{width:56px}
+.gain{color:var(--lila2)}
+.disc-art{width:170px;height:170px;margin:0 auto 8px;border-radius:50%;border:8px solid #3d3557;overflow:hidden;background:#eaf7f4}
+.disc-art svg{width:100%;height:100%;display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;margin:8px 0}
+.tab{flex:0 0 auto;background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:900}
+.tab[aria-selected="true"]{background:var(--lila2);border-color:var(--lila2);color:#fff}
+.bookc h3{font-family:var(--display);font-weight:600;color:var(--lila2);margin-top:14px}
+.bookc .eq{background:var(--bg2);border-radius:12px;padding:8px 12px}
+.tblw{overflow-x:auto}
+.bookc table{border-collapse:collapse;width:100%;font-size:.92rem;margin:6px 0}
+.bookc th,.bookc td{border:2px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.bookc th{background:var(--bg2)}
+
+/* atlas */
+.atlas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;box-shadow:0 5px 0 var(--line)}
+.card .disc-art{width:120px;height:120px;border-width:6px}
+.card.sil .disc-art svg{filter:blur(7px) grayscale(1);opacity:.5}
+.card h3{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:4px 0}
+.card .tag{display:inline-block;background:var(--agua);border-radius:999px;padding:1px 10px;font-size:.78rem;font-weight:900;margin-bottom:4px}
+.card p{font-size:.9rem;color:var(--muted);margin:.2em 0;text-align:left}
+
+/* carnet */
+.carnet{border:4px solid var(--lila2);border-radius:22px;padding:18px;background:linear-gradient(135deg,#fff0f7,#f1ebff 55%,#e6fbf7);text-align:center}
+.carnet h2{color:var(--lila2)}
+.carnet .who{font-family:var(--display);font-size:2rem;margin:4px 0}
+.carnet .pipc{width:110px;margin:0 auto}
+@media print{body *{visibility:hidden}.carnet,.carnet *{visibility:visible}.carnet{position:absolute;left:0;top:0;width:100%}}
+
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:14px;z-index:60;transition:transform .25s;max-width:90vw;text-align:center}
+#toast:empty{display:none}
+#toast{visibility:hidden}
+#toast.on{transform:translate(-50%,0);visibility:visible}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:70}
+.credit{text-align:center;color:var(--muted);font-size:.85rem;padding:0 14px 20px}
+.credit a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---- Informe para la familia o el profesorado ---- */
+.repbar{display:flex;justify-content:center;margin:22px 0 8px}
+.ov-card:has(.rep){max-width:760px}
+.rep{text-align:left}
+.rep h2{text-align:center}
+.rep-kid{text-align:center;margin:0 0 12px}
+div.rep-doc{background:#fff;color:#1f1f24;border:1px solid #d9d6e3;border-radius:14px;padding:18px 20px;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;font-weight:400;line-height:1.45;text-align:left;box-shadow:none}
+div.rep-doc h2{font-family:inherit;font-size:1.35rem;font-weight:700;color:#1f1f24;margin:0 0 4px;text-align:left;text-shadow:none}
+div.rep-doc h3{font-family:inherit;font-size:1.02rem;font-weight:700;color:#1f1f24;margin:16px 0 6px;padding-bottom:3px;border-bottom:1px solid #e4e2ea;text-shadow:none}
+div.rep-doc p{margin:4px 0;color:#1f1f24;font-weight:400;font-size:1em}
+div.rep-doc b{font-weight:700;color:inherit}
+div.rep-doc ul,div.rep-doc ol{margin:4px 0;padding-left:1.4em}
+div.rep-doc li{margin:2px 0;font-weight:400;color:#1f1f24}
+div.rep-doc table{border-collapse:collapse;width:100%;margin:4px 0;background:none;font-size:1em}
+div.rep-doc th,div.rep-doc td{border:0;border-bottom:1px solid #eeecf3;padding:4px 6px;text-align:left;vertical-align:top;font-weight:400;color:#1f1f24;background:none}
+div.rep-doc .rep-meta th{width:9.5em;font-weight:700;white-space:nowrap}
+div.rep-doc .rep-n{white-space:nowrap;text-align:right}
+div.rep-doc .rep-b{width:96px}
+div.rep-doc .rep-bar{display:inline-block;width:90px;height:9px;border-radius:5px;background:#e9e7ef;overflow:hidden;vertical-align:middle}
+div.rep-doc .rep-bar i{display:block;height:100%;background:#5b6fd6}
+div.rep-doc .rep-mut{color:#6a6676}
+div.rep-doc .rep-for{font-size:1.05em}
+div.rep-doc .rep-note{font-size:.86em;color:#55515f;margin-top:10px}
+.rep-acts{margin-top:14px}
+.rep-reset{text-align:center;margin:10px 0 0}
+.rep-link{background:none;border:0;padding:2px 0;font:inherit;font-size:.85rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:inherit;opacity:.8}
+#repPrintBox{display:none}
+@media (max-width:520px){div.rep-doc{padding:14px 12px}div.rep-doc .rep-b{display:none}div.rep-doc .rep-meta th{width:auto;white-space:normal}}
+@media print{
+  html.rep-printing,html.rep-printing body{background:#fff!important;min-height:0!important}
+  html.rep-printing body::before,html.rep-printing body::after{display:none!important}
+  html.rep-printing body>*:not(#repPrintBox){display:none!important}
+  html.rep-printing #repPrintBox{display:block!important;position:static!important}
+  html.rep-printing #repPrintBox,html.rep-printing #repPrintBox *{visibility:visible!important}
+  html.rep-printing div.rep-doc{border:0;padding:0;font-size:11.5pt}
+  html.rep-printing div.rep-doc .rep-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html.rep-printing .rep-foot{font:9pt system-ui,Arial,sans-serif;color:#666;margin-top:14px}
+}
+
+/* ---- Música: elementos propios ---- */
+.modes{border:0;padding:0;margin:16px 0 0;min-width:0;text-align:left}
+.modes legend{font-family:var(--display);font-size:1.2rem;margin:0 auto 8px;padding:0;text-align:center;width:100%}
+.mode{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mode input{width:22px;height:22px;margin-top:2px;accent-color:var(--lila2);flex:0 0 22px}
+.mode b{display:block}.mode small{display:block;color:var(--muted);font-weight:700;font-size:.85rem;line-height:1.35}
+.mode.on{opacity:.8;cursor:default}
+.mode:has(input:checked){border-color:var(--lila2)}
+.modeline{margin:14px 0 0;color:var(--muted);font-size:.95rem}
+.modeline .linkb{font-size:.95rem}
+.lens{border-color:#b07a2a;box-shadow:inset 0 0 0 3px #ffc93c}
+.ph-ico{border-color:#b07a2a}
+.bigimg{background:#fff;border:2px solid var(--line);border-radius:16px;padding:6px 10px;margin:0 auto 12px;max-width:150px}
+.bigimg svg{width:100%;height:auto;display:block}
+.bigimg.wide{max-width:420px}
+.bigimg.staff{max-width:380px}
+.bigimg.staff.sm{max-width:200px;margin:0 0 10px}
+.bigimg.fing{max-width:340px}
+.figrow,.ritparts,.pairimg{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px;margin:0 auto 12px;max-width:560px}
+.figrow .fg{width:62px;display:inline-block}.figrow .fg svg{width:100%;display:block}
+.plus{font-family:var(--display);font-size:1.6rem;color:var(--muted)}
+.qbox{display:inline-grid;place-items:center;width:52px;height:60px;border:3px dashed var(--lila2);border-radius:12px;font-family:var(--display);font-size:1.6rem;color:var(--lila2);background:var(--bg2)}
+.ritparts svg.rpart{height:64px;width:auto}
+.pairimg>div{text-align:center;width:min(220px,40vw)}.pairimg svg{width:100%}.pairimg p{margin:0;font-weight:900}
+.opts.imgs{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.opts.imgs .opt{align-items:center}
+.oimg{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%}
+.oimg svg{width:100%;max-width:260px;height:auto;display:block;background:#fff;border-radius:10px}
+.playrow{margin:4px 0 14px}
+.btn.play{display:inline-flex;align-items:center;gap:8px;font-size:1.1rem;padding:12px 26px;background:var(--agua2);box-shadow:0 4px 0 #11705f}
+.btn.play svg{width:22px;height:22px}
+/* pentagrama para colocar notas */
+.posw{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center}
+.posstaff{flex:1 1 320px;max-width:520px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:6px}
+.posstaff svg{width:100%;height:auto;display:block;cursor:pointer;touch-action:manipulation}
+.posbtns{display:flex;flex-direction:column;gap:8px}
+/* flauta */
+.fingw{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:520px){.fingw{grid-template-columns:165px minmax(0,1fr);gap:10px}}
+.fbig{background:linear-gradient(180deg,#f3fbff,#fff);border:2px solid var(--line);border-radius:18px;padding:6px}
+.fbig svg{width:100%;height:auto;display:block}
+.hole{cursor:pointer;outline:none}
+.hole:focus-visible circle{stroke:#ff7fb2;stroke-width:4}
+.hole:hover circle{stroke:var(--lila2)}
+.fsol{margin-top:10px;background:var(--okbg);border:2px solid var(--ok);border-radius:14px;padding:6px 10px;max-width:300px}
+.fsol svg{width:100%;display:block}
+.fseqw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.fsq{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:6px 10px;text-align:center}
+.fsq svg{width:100%;display:block}
+.fsq .fsn{margin:0;font-weight:900;color:var(--muted);font-size:.85rem}
+.fsq .sol{margin:2px 0 0;font-size:.88rem}
+.fsq.right{border-color:var(--ok);background:var(--okbg)}.fsq.wrong{border-color:var(--ko);background:var(--kobg)}
+.fsq.wrong .sol{color:var(--ko)}
+/* ritmos con toques */
+.rbox{background:#fff;border:2px solid var(--line);border-radius:16px;padding:6px 10px;margin:0 auto 10px;max-width:520px}
+.rbox svg{width:100%;height:auto;display:block}
+.tapw{display:flex;flex-direction:column;gap:10px;align-items:center}
+.tapctl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.tappad{width:min(100%,520px);min-height:150px;border-radius:24px;border:3px dashed var(--lila);background:var(--bg2);font-weight:900;color:var(--muted);font-size:1rem;padding:14px;touch-action:manipulation;user-select:none;-webkit-user-select:none;cursor:default;transition:background .08s}
+.tappad.live{border-style:solid;border-color:var(--rosa2);background:#fff0f7;color:var(--ink);cursor:pointer}
+.tappad.hit{animation:hit .14s}
+@keyframes hit{0%{background:#ffb3d4;transform:scale(.98)}100%{background:#fff0f7;transform:none}}
+.tappad .cnt{display:block;font-family:var(--display);font-size:2.4rem;color:var(--lila2);line-height:1.1}
+.tappad:disabled{opacity:1}
+.tline{width:min(100%,420px);margin:0 auto}.tline svg{width:100%;display:block}
+.tapsum{text-align:center;font-weight:900}
+/* micrófono */
+.micw2{display:flex;flex-direction:column;gap:10px;align-items:center}
+.micchips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.mchip{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:900}
+.mchip.cur{border-color:var(--lila2);box-shadow:0 0 0 3px var(--lila)}
+.mchip.ok{background:var(--okbg);border-color:var(--ok)}.mchip.ko{background:var(--kobg);border-color:var(--ko)}
+.micpanel{width:min(100%,380px);text-align:center}
+.micmeter{height:12px;border-radius:6px;background:#efe9f7;overflow:hidden}.micmeter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--agua2),var(--lila2));transition:width .08s}
+.micnow{font-weight:900;margin:8px 0 0;min-height:1.5em}
+.micnow.big{font-family:var(--display);font-size:2rem;color:var(--lila2)}
+/* bitácora */
+.bimg{display:inline-block;width:64px;vertical-align:middle}.bimg svg{width:100%;display:block}
+.ftab td{vertical-align:middle}
+.bimg{width:44px}.bimg.w{width:110px}
+.bstaff{background:#fff;border:2px solid var(--line);border-radius:14px;padding:4px 8px;margin:6px 0;overflow-x:auto}
+.bstaff svg{min-width:320px;width:100%;display:block}
+.fchart{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.fcell{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:6px;text-align:center}
+.fcell svg{width:100%;display:block}.fcell .fcs{max-width:110px;margin:0 auto}.fcell p{margin:2px 0 0}
+.carnet{border-color:#1fa58f;background:linear-gradient(135deg,#e6fbf7,#f1ebff 55%,#fff0f7)}
+.carnet h2{color:#1fa58f}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand" id="brand"></div>
+  <span class="pill" title="Doblones"><span id="coinIco"></span><span id="coins">0</span></span>
+  <button class="icon-btn" id="mapBtn" type="button" hidden>Islas</button>
+  <button class="icon-btn" id="atlasBtn" type="button" hidden>Cofre</button>
+  <button class="icon-btn" id="bookBtn" type="button" hidden>Bitácora</button>
+  <button class="icon-btn" id="soundBtn" type="button" aria-pressed="true" aria-label="Efectos de sonido" title="Efectos de sonido"></button>
+</div></header>
+<main id="app"></main>
+<footer class="credit">© 2026 NietooteiN · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a></footer>
+<div id="ovRoot"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script>
+/* =========================================================
+   UTILIDADES
+   ========================================================= */
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const uniq=a=>[...new Set(a)];
+
+/* =========================================================
+   NOTAS, FIGURAS Y DIGITACIONES
+   s = escalón desde el Do grave (Do4, 1.ª línea adicional inferior)
+   0 Do · 1 Re · 2 Mi (1.ª línea) · 3 Fa · 4 Sol (2.ª línea) · 5 La · 6 Si (3.ª línea)
+   7 Do · 8 Re (4.ª línea) · 9 Mi · 10 Fa (5.ª línea) · 11 Sol · 12 La (1.ª línea adicional superior)
+   ========================================================= */
+const NN=['Do','Re','Mi','Fa','Sol','La','Si'];
+const nName=s=>NN[((s%7)+7)%7];
+const midiOf=s=>60+12*Math.floor(s/7)+[0,2,4,5,7,9,11][((s%7)+7)%7];
+const fOf=m=>440*Math.pow(2,(m-69)/12);
+/* Flauta dulce soprano: suena una octava más aguda de lo que se escribe */
+const FL=[0,1,2,3,4,5,6,7,8];
+const FLN=['Do grave','Re','Mi','Fa','Sol','La','Si','Do agudo','Re agudo'];
+const flName=s=>FLN[s];
+/* Digitación barroca: agujero 0 = pulgar izquierdo (detrás); 1-3 mano izquierda; 4-7 mano derecha */
+const FING={0:[0,1,2,3,4,5,6,7],1:[0,1,2,3,4,5,6],2:[0,1,2,3,4,5],3:[0,1,2,3,4,6,7],4:[0,1,2,3],5:[0,1,2],6:[0,1],7:[0,2],8:[2]};
+const fingArr=s=>[0,1,2,3,4,5,6,7].map(h=>FING[s].includes(h));
+const HOLEF=['pulgar izquierdo (agujero 0, detrás)','índice izquierdo (1)','corazón izquierdo (2)','anular izquierdo (3)','índice derecho (4)','corazón derecho (5)','anular derecho (6)','meñique derecho (7)'];
+const fingTxt=s=>{const c=FING[s];return `tapados: ${c.join('-')}`};
+const sameFing=(a,s)=>a.every((v,h)=>v===FING[s].includes(h));
+const fingToNote=a=>{for(const s of FL)if(sameFing(a,s))return s;return -1};
+
+/* Figuras y silencios */
+const FIG={
+ R:{n:'redonda',d:4,sy:'TOOOO'},B:{n:'blanca',d:2,sy:'TOO'},N:{n:'negra',d:1,sy:'TA'},C:{n:'corchea',d:.5,sy:'TI'},S:{n:'semicorchea',d:.25,sy:'TI o RI'}
+};
+const FIGK=['R','B','N','C','S'];
+/* Grupos y figuras para los ritmos (d = pulsos; on = momentos en que suena, en pulsos) */
+const TK={
+ R:{d:4,on:[0],sy:'TOOOO',nm:'una redonda'},
+ B:{d:2,on:[0],sy:'TOO',nm:'una blanca'},
+ N:{d:1,on:[0],sy:'TA',nm:'una negra'},
+ CC:{d:1,on:[0,.5],sy:'TI-TI',nm:'dos corcheas'},
+ SSSS:{d:1,on:[0,.25,.5,.75],sy:'TI-RI-TI-RI',nm:'cuatro semicorcheas'},
+ CSS:{d:1,on:[0,.5,.75],sy:'TI-TIRI',nm:'una corchea y dos semicorcheas'},
+ SSC:{d:1,on:[0,.25,.5],sy:'TIRI-TI',nm:'dos semicorcheas y una corchea'},
+ rN:{d:1,on:[],sy:'(silencio)',nm:'un silencio de negra'},
+ rB:{d:2,on:[],sy:'(silencio)',nm:'un silencio de blanca'},
+ rR:{d:4,on:[],sy:'(silencio)',nm:'un silencio de redonda'}
+};
+const GRP=['CC','SSSS','CSS','SSC'];
+const pTxt=v=>{const w=Math.floor(v+1e-9),f=Math.round((v-w)*4);const fr=['','¼','½','¾'][f];if(!w)return f===2?'½ pulso':fr?fr+' de pulso':'0 pulsos';return (fr?w+' y '+fr:''+w)+(v===1?' pulso':' pulsos')};
+const rDur=tk=>tk.reduce((a,k)=>a+TK[k].d,0);
+const rSyl=tk=>tk.map(k=>TK[k].sy).join(' · ');
+const rOnsets=tk=>{const o=[];let t=0;tk.forEach(k=>{TK[k].on.forEach(x=>o.push(t+x));t+=TK[k].d});return o};
+function genRhythm(beats,level,noRestStart){
+  const pool=[['N',3],['CC',3],['B',1],['rN',1]];
+  if(level>=2)pool.push(['SSSS',3]);
+  if(level>=3){pool.push(['CSS',3]);pool.push(['SSC',3])}
+  let tk;
+  for(let tries=0;tries<200;tries++){
+    tk=[];let left=beats;
+    while(left>0){const opts=pool.filter(([k])=>TK[k].d<=left);const tot=opts.reduce((a,o)=>a+o[1],0);let r=Math.random()*tot,k=opts[0][0];for(const o of opts){r-=o[1];if(r<=0){k=o[0];break}}tk.push(k);left-=TK[k].d}
+    if(noRestStart&&tk[0][0]==='r')continue;
+    if(level>=2&&!tk.some(k=>k==='SSSS'||k==='CSS'||k==='SSC'))continue;
+    if(level>=3&&!tk.some(k=>k==='CSS'||k==='SSC'))continue;
+    if(tk.filter(k=>k[0]==='r').length>1)continue;
+    break;
+  }
+  return tk;
+}
+
+/* =========================================================
+   DIBUJOS MUSICALES (SVG)
+   ========================================================= */
+const INK='#2b2346';
+const sv=(inner,vb)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">${inner}</svg>`;
+const sY=s=>72-(s-2)*6;
+/* clave de sol (dibujo propio) */
+const CLEF=(x=0,y=0,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})" fill="none" stroke="${INK}" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M21.5 93 C22 70 19.5 40 19 22 C18.6 10 21 3.5 24.5 4 C28.5 4.8 28 15 21 24 C14 32 6 39 6.5 52 C7 63 15 69 23 68 C31 67 33 58 30 53 C27 48 19 48 17 54 C15.5 59 18 62.5 21 63" stroke-width="2.6"/>
+ <path d="M21.5 93 C21.6 99 16 101 13 98.5" stroke-width="2.4"/>
+ <circle cx="13.6" cy="96.6" r="3.4" fill="${INK}" stroke="none"/></g>`;
+function staffLines(x1,x2){let o='';for(let k=0;k<5;k++)o+=`<line x1="${x1}" y1="${24+k*12}" x2="${x2}" y2="${24+k*12}" stroke="${INK}" stroke-width="1.2"/>`;return o}
+function ledger(x,s){let o='';const L=k=>`<line x1="${x-11}" y1="${sY(k)}" x2="${x+11}" y2="${sY(k)}" stroke="${INK}" stroke-width="1.4"/>`;if(s<=0)for(let k=0;k>=s;k-=2)o+=L(k);if(s>=12)for(let k=12;k<=s;k+=2)o+=L(k);return o}
+function head(x,y,filled,col){const c=col||INK;return filled?`<ellipse cx="${x}" cy="${y}" rx="6.4" ry="4.6" transform="rotate(-20 ${x} ${y})" fill="${c}"/>`:`<ellipse cx="${x}" cy="${y}" rx="6.6" ry="4.6" transform="rotate(-20 ${x} ${y})" fill="#fff" stroke="${c}" stroke-width="2.4"/>`}
+/* notas en el pentagrama: notes=[{s, c:color, lab:texto debajo}] (redondas, como en el cuaderno) */
+function staffSVG(notes,o={}){
+  const gap=o.gap||28,w=Math.max(o.minW||0,46+notes.length*gap+14),x0=notes.length===1&&o.minW?Math.round((w+40)/2)-12:46;
+  let g=staffLines(4,w-4)+CLEF(4,0,1);
+  notes.forEach((n,i)=>{const x=x0+i*gap+8;g+=ledger(x,n.s)+head(x,sY(n.s),false,n.c);if(n.lab)g+=`<text x="${x}" y="114" text-anchor="middle" font-size="10" font-weight="800" fill="${n.c||INK}" font-family="Nunito,system-ui,sans-serif">${n.lab}</text>`});
+  if(o.bar)g+=`<line x1="${w-4}" y1="24" x2="${w-4}" y2="72" stroke="${INK}" stroke-width="2"/>`;
+  return sv(g,`0 0 ${w} ${o.lab||notes.some(n=>n.lab)?120:100}`);
+}
+/* figuras sueltas (dibujo grande): k en R B N C S; rest=true para su silencio */
+function figGlyph(k,x,y,rest){
+  if(rest){
+    if(k==='R')return `<rect x="${x-9}" y="${y}" width="18" height="7" fill="${INK}"/>`;      // cuelga de la línea
+    if(k==='B')return `<rect x="${x-9}" y="${y-7}" width="18" height="7" fill="${INK}"/>`;    // se apoya sobre la línea
+    if(k==='N')return `<path d="M${x-3} ${y-20} L${x+5} ${y-11} C${x} ${y-7} ${x-1} ${y-3} ${x+5} ${y+3} C${x-2} ${y+1} ${x-5} ${y+5} ${x+1} ${y+12} C${x-8} ${y+7} ${x-6} ${y-1} ${x-1} ${y+1} L${x-6} ${y-6} C${x-2} ${y-10} ${x-1} ${y-14} ${x-3} ${y-20}Z" fill="${INK}"/>`;
+    const fl=(yy)=>`<circle cx="${x-4}" cy="${yy}" r="3.4" fill="${INK}"/><path d="M${x-5} ${yy+2} C${x-1} ${yy+4} ${x+4} ${yy+2} ${x+6} ${yy-2}" stroke="${INK}" stroke-width="2.2" fill="none"/>`;
+    if(k==='C')return fl(y-8)+`<line x1="${x+6}" y1="${y-10}" x2="${x-1}" y2="${y+14}" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;
+    return fl(y-10)+fl(y-1)+`<line x1="${x+6}" y1="${y-12}" x2="${x-2}" y2="${y+16}" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;
+  }
+  if(k==='R')return head(x,y,false).replace('rx="6.6"','rx="7.6"').replace('ry="4.6"','ry="5.4"').replace('rotate(-20','rotate(-10');
+  const st=`<line x1="${x+5.8}" y1="${y-2}" x2="${x+5.8}" y2="${y-34}" stroke="${INK}" stroke-width="2"/>`;
+  const flag=yy=>`<path d="M${x+5.8} ${yy} C${x+7} ${yy+8} ${x+17} ${yy+10} ${x+13} ${yy+22}" stroke="${INK}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`;
+  if(k==='B')return head(x,y,false)+st;
+  if(k==='N')return head(x,y,true)+st;
+  if(k==='C')return head(x,y,true)+st+flag(y-34);
+  return head(x,y,true)+st+flag(y-34)+flag(y-26);
+}
+/* figura o silencio dentro de un pentagrama pequeño */
+function figSVG(k,rest,staff=true){
+  const y=rest?(k==='R'?36:k==='B'?48:48):60;
+  let g=staff?staffLines(2,58):'';
+  g+=figGlyph(k,30,y,rest);
+  return sv(g,'0 0 60 96');
+}
+/* ritmo sobre una línea: tk = lista de claves de TK. hi = índice de la nota resaltada; cols = colores por nota */
+function rhythmSVG(tk,o={}){
+  const bw=o.bw||66,x0=16,y=50;let x=x0,g='',ni=0,beat=0;
+  const W=x0*2+rDur(tk)*bw;
+  g+=`<line x1="4" y1="${y}" x2="${W-4}" y2="${y}" stroke="${INK}" stroke-width="1.3"/>`;
+  const col=()=>{const c=(o.cols&&o.cols[ni])||(o.hi===ni?'#e0527f':INK);return c};
+  tk.forEach(k=>{
+    const T=TK[k];
+    if(k[0]==='r'){const kk=k.slice(1);const ry=kk==='R'?y:kk==='B'?y:y;g+=figGlyph(kk,x+bw*.35,ry,true)}
+    else if(k==='R'||k==='B'||k==='N'){const c=col();g+=`<g fill="${c}">`+figGlyph(k,x+12,y).replace(new RegExp(INK,'g'),c)+'</g>';ni++}
+    else{
+      const xs=T.on.map(t=>x+10+t*bw*.82);const c0=[];
+      xs.forEach((xx,i)=>{const c=col();c0.push(c);g+=head(xx,y,true,c)+`<line x1="${xx+5.8}" y1="${y-2}" x2="${xx+5.8}" y2="${y-32}" stroke="${c}" stroke-width="2"/>`;ni++});
+      const xe=xs[xs.length-1]+5.8,xb=xs[0]+5.8;
+      g+=`<rect x="${xb-1}" y="${y-34}" width="${xe-xb+2}" height="5" fill="${INK}"/>`;
+      if(k==='SSSS')g+=`<rect x="${xb-1}" y="${y-26}" width="${xe-xb+2}" height="5" fill="${INK}"/>`;
+      if(k==='CSS')g+=`<rect x="${xs[1]+4.8}" y="${y-26}" width="${xe-xs[1]-3.8}" height="5" fill="${INK}"/>`;
+      if(k==='SSC')g+=`<rect x="${xb-1}" y="${y-26}" width="${xs[1]-xs[0]+2}" height="5" fill="${INK}"/>`;
+    }
+    if(o.syl)g+=`<text x="${x+bw*T.d/2-4}" y="${y+28}" text-anchor="middle" font-size="11" font-weight="900" fill="#655d88" font-family="Nunito,system-ui,sans-serif">${T.sy}</text>`;
+    x+=T.d*bw;beat+=T.d;
+    if(o.bars&&beat%4===0&&beat<rDur(tk))g+=`<line x1="${x-2}" y1="${y-16}" x2="${x-2}" y2="${y+16}" stroke="${INK}" stroke-width="1.6"/>`;
+  });
+  if(o.beats){for(let b=0;b<rDur(tk);b++)g+=`<circle class="bt" data-b="${b}" cx="${x0+b*bw+10}" cy="${y+(o.syl?44:26)}" r="4" fill="#cdb8ff"/>`}
+  return sv(g,`0 0 ${W} ${o.syl||o.beats?(o.syl&&o.beats?100:86):70}`);
+}
+function grpSVG(k){return rhythmSVG([k],{bw:76})}
+
+/* Digitación pequeña (horizontal). click=true: agujeros pulsables */
+function fingSmall(arr,o={}){
+  const X=[10,36,54,72,100,118,136,154],cy=18;let g='';
+  g+=`<rect x="26" y="5" width="140" height="26" rx="13" fill="#fff6e4" stroke="${INK}" stroke-width="1.6"/>`;
+  g+=`<line x1="22" y1="4" x2="22" y2="32" stroke="#b9aed6" stroke-width="1.4" stroke-dasharray="2 2"/><line x1="86" y1="7" x2="86" y2="29" stroke="#b9aed6" stroke-width="1.4"/>`;
+  X.forEach((x,h)=>{const on=arr[h];const f=on?INK:'#fff';
+    const inner=h>=6?`<circle cx="${x-4}" cy="${cy}" r="4.2" fill="${f}" stroke="${INK}" stroke-width="1.6"/><circle cx="${x+4.5}" cy="${cy}" r="3.2" fill="${f}" stroke="${INK}" stroke-width="1.6"/>`:`<circle cx="${x}" cy="${cy}" r="${h===0?7:6.6}" fill="${f}" stroke="${INK}" stroke-width="1.8"/>`;
+    g+=o.click?`<g class="hole" data-h="${h}" role="button" tabindex="0" aria-pressed="${on}" aria-label="Agujero ${h}${h===0?' (pulgar, detrás)':''}"><rect x="${x-9}" y="2" width="18" height="34" fill="transparent"/>${inner}</g>`:inner;
+    g+=`<text x="${x}" y="44" text-anchor="middle" font-size="9" font-weight="800" fill="#655d88" font-family="Nunito,system-ui,sans-serif">${h}</text>`});
+  return sv(g,'0 0 170 48');
+}
+/* Flauta grande (vertical). click=true: agujeros pulsables */
+function fluteBig(arr,o={}){
+  const HY=[0,150,190,230,290,330,370,410];let g='';
+  g+=`<path d="M60 18 Q60 8 75 8 Q90 8 90 18 L92 96 L58 96Z" fill="#fde8f1" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>
+   <rect x="66" y="62" width="18" height="11" rx="2" fill="${INK}"/><path d="M66 62 L84 62 L80 56 L70 56Z" fill="#fde8f1" stroke="${INK}" stroke-width="1.6"/>
+   <rect x="56" y="96" width="38" height="12" rx="3" fill="#cdb8ff" stroke="${INK}" stroke-width="2.2"/>
+   <path d="M58 108 L58 430 Q58 446 75 446 Q92 446 92 430 L92 108Z" fill="#fff6e4" stroke="${INK}" stroke-width="2.4"/>
+   <rect x="56" y="256" width="38" height="10" rx="3" fill="#cdb8ff" stroke="${INK}" stroke-width="2.2"/>
+   <path d="M54 424 L96 424 L98 452 Q75 462 52 452Z" fill="#9ff0e2" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>`;
+  g+=`<path d="M45 ${HY[1]-22} C58 ${HY[1]-22} 58 ${HY[1]-22} 60 ${HY[1]-22}" stroke="#b9aed6" stroke-width="1.6" stroke-dasharray="3 3" fill="none"/>`;
+  g+=`<text x="22" y="${HY[1]-48}" text-anchor="middle" font-size="11" font-weight="900" fill="#655d88" font-family="Nunito,system-ui,sans-serif">pulgar</text><text x="22" y="${HY[1]-36}" text-anchor="middle" font-size="10" font-weight="800" fill="#655d88" font-family="Nunito,system-ui,sans-serif">(detrás)</text>`;
+  g+=`<text x="128" y="200" text-anchor="middle" font-size="11" font-weight="900" fill="#655d88" font-family="Nunito,system-ui,sans-serif" transform="rotate(90 128 200)">mano izquierda</text><text x="128" y="360" text-anchor="middle" font-size="11" font-weight="900" fill="#655d88" font-family="Nunito,system-ui,sans-serif" transform="rotate(90 128 360)">mano derecha</text>`;
+  for(let h=0;h<8;h++){
+    const on=arr[h];const f=on?INK:'#fff';const x=h===0?28:75,y=h===0?HY[1]-22:HY[h];
+    const inner=h>=6?`<circle cx="${x-6}" cy="${y}" r="7.5" fill="${f}" stroke="${INK}" stroke-width="2.2"/><circle cx="${x+8}" cy="${y}" r="5.5" fill="${f}" stroke="${INK}" stroke-width="2.2"/>`:`<circle cx="${x}" cy="${y}" r="${h===0?13:11}" fill="${f}" stroke="${INK}" stroke-width="2.4"/>`;
+    g+=o.click?`<g class="hole" data-h="${h}" role="button" tabindex="0" aria-pressed="${on}" aria-label="Agujero ${h}${h===0?', del pulgar, detrás':''}: ${on?'tapado':'destapado'}"><rect x="${x-20}" y="${y-19}" width="40" height="38" rx="8" fill="transparent"/>${inner}</g>`:inner;
+    g+=`<text x="${h===0?28:108}" y="${(h===0?y+30:y+4)}" text-anchor="middle" font-size="12" font-weight="900" fill="#655d88" font-family="Nunito,system-ui,sans-serif">${h}</text>`;
+  }
+  return sv(g,'0 0 150 466');
+}
+
+/* =========================================================
+   DIBUJOS: BRISA, ISLAS, TESOROS
+   ========================================================= */
+const ART={
+ star:on=>`<svg viewBox="0 0 24 24" class="${on?'on':'off'}" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>`,
+ heart:on=>`<svg viewBox="0 0 24 24" class="${on?'on':'off'}" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.6 7.8 4 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.3 0 5.7 3.3 4.5 6.7-1.7 4.7-9.2 9.3-9.2 9.3z" stroke-width="1.4"/></svg>`,
+ lock:()=>`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>`,
+ coin:()=>`<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#ffc93c" stroke="${INK}" stroke-width="1.8"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#c98a00" stroke-width="1.4"/><ellipse cx="13.6" cy="20" rx="3.3" ry="2.5" transform="rotate(-20 13.6 20)" fill="${INK}"/><path d="M16.6 19.5 V9.5 C17.5 12 20.5 12.5 20.5 15.5" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+ ship:()=>`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40 H56 L49 54 H15Z" fill="#cdb8ff" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/><line x1="32" y1="8" x2="32" y2="40" stroke="${INK}" stroke-width="2.6"/><path d="M33 10 L52 34 H33Z" fill="#fff" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M31 14 L14 34 H31Z" fill="#ffb3d4" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="40" cy="28" rx="2.6" ry="2" fill="${INK}"/><path d="M42.4 27.6 V20" stroke="${INK}" stroke-width="1.5"/><path d="M6 58 Q12 54 18 58 T30 58 T42 58 T54 58" fill="none" stroke="#1fa58f" stroke-width="2.4" stroke-linecap="round"/></svg>`,
+ /* Brisa: dragoncita arcoíris aguamarina, grumete con gorra de marinera */
+ brisa:(mood='happy')=>`<svg viewBox="0 0 200 200" aria-hidden="true">
+  <path d="M138 150 C170 152 186 132 182 112 C178 132 160 140 140 136Z" fill="#9ff0e2" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M182 112 L192 100 L186 118Z" fill="#ffb3d4" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#fff" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"><path d="M128 92 C150 60 182 56 192 70 C176 72 172 80 178 86 C164 86 160 94 164 100 C150 98 140 104 136 112Z"/><path d="M150 74 C156 80 162 82 170 80 M146 88 C152 92 158 93 164 92" fill="none"/></g>
+  <ellipse cx="108" cy="138" rx="42" ry="40" fill="#9ff0e2" stroke="${INK}" stroke-width="3"/>
+  <ellipse cx="104" cy="146" rx="26" ry="28" fill="#fff1d6" stroke="${INK}" stroke-width="2.4"/>
+  <g stroke="#e0c79a" stroke-width="2" fill="none"><path d="M84 136 H124"/><path d="M82 150 H126"/><path d="M86 164 H122"/></g>
+  <path d="M74 112 L104 128 L134 112 L126 124 L104 136 L82 124Z" fill="#ffb3d4" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="176" rx="14" ry="9" fill="#cdb8ff" stroke="${INK}" stroke-width="2.6"/><ellipse cx="128" cy="176" rx="14" ry="9" fill="#cdb8ff" stroke="${INK}" stroke-width="2.6"/>
+  <path d="M70 128 C60 132 56 142 62 148" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"><path d="M28 60 L14 52 L28 72Z"/><path d="M138 62 L152 56 L138 76Z"/></g>
+  <path d="M30 80 C26 46 56 26 90 28 C128 30 144 56 138 84 C134 108 112 120 84 118 C52 116 32 104 30 80Z" fill="#9ff0e2" stroke="${INK}" stroke-width="3"/>
+  <path d="M40 40 L30 22 L52 32Z M128 44 L144 28 L140 52Z" fill="#cdb8ff" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M46 38 C50 18 120 16 126 38 C110 32 62 32 46 38Z" fill="#fff" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M44 38 C64 30 108 30 128 38 L127 45 C108 38 64 38 45 45Z" fill="#7d5ae6" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="86" cy="16" r="6" fill="#ffb3d4" stroke="${INK}" stroke-width="2.4"/>
+  ${mood==='oops'?`<path d="M52 74 Q62 66 72 74 M92 74 Q102 66 112 74" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`:`<ellipse cx="62" cy="72" rx="11" ry="13" fill="${INK}"/><ellipse cx="102" cy="72" rx="11" ry="13" fill="${INK}"/><circle cx="66" cy="67" r="4.5" fill="#fff"/><circle cx="106" cy="67" r="4.5" fill="#fff"/><circle cx="59" cy="77" r="2" fill="#fff"/><circle cx="99" cy="77" r="2" fill="#fff"/>`}
+  <ellipse cx="46" cy="92" rx="8" ry="4.5" fill="#ff7fb2" opacity=".6"/><ellipse cx="118" cy="92" rx="8" ry="4.5" fill="#ff7fb2" opacity=".6"/>
+  ${mood==='oops'?`<path d="M74 100 Q82 94 90 100" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`:`<path d="M72 96 Q82 106 92 96" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`}
+  <circle cx="40" cy="70" r="2" fill="${INK}"/><circle cx="34" cy="74" r="2" fill="${INK}"/>
+  </svg>`
+};
+/* Emblemas de cada isla (también son los tesoros) */
+const EMB={
+ fig:()=>`<g><path d="M70 48 H130 L104 100 L130 152 H70 L96 100Z" fill="#fff6e4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><rect x="62" y="38" width="76" height="12" rx="5" fill="#b07a2a" stroke="${INK}" stroke-width="3.5"/><rect x="62" y="150" width="76" height="12" rx="5" fill="#b07a2a" stroke="${INK}" stroke-width="3.5"/><path d="M82 60 H118 L100 92Z" fill="#ffc93c"/><path d="M86 146 Q100 120 114 146Z" fill="#ffc93c"/><ellipse cx="146" cy="96" rx="8" ry="6" transform="rotate(-20 146 96)" fill="${INK}"/><path d="M153 94 V62 C155 70 164 72 162 82" fill="none" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/></g>`,
+ rit:()=>`<g><ellipse cx="100" cy="74" rx="52" ry="16" fill="#fff6e4" stroke="${INK}" stroke-width="4"/><path d="M48 74 V128 Q100 150 152 128 V74" fill="#ff7fb2" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M48 80 L72 132 L96 86 L120 136 L144 86" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><line x1="58" y1="40" x2="92" y2="66" stroke="#b07a2a" stroke-width="6" stroke-linecap="round"/><circle cx="56" cy="38" r="7" fill="#fff" stroke="${INK}" stroke-width="3"/><line x1="146" y1="36" x2="114" y2="64" stroke="#b07a2a" stroke-width="6" stroke-linecap="round"/><circle cx="148" cy="34" r="7" fill="#fff" stroke="${INK}" stroke-width="3"/></g>`,
+ voz:()=>`<g><path d="M60 128 C40 96 60 52 104 50 C144 48 160 86 146 110 C136 128 114 134 104 124 C94 114 104 96 118 100" fill="#ffd9e6" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><path d="M60 128 L44 150 C70 158 100 152 114 138" fill="#ffb3d4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M78 74 C88 66 104 64 116 70 M70 96 C84 84 110 82 126 92" fill="none" stroke="#e08aa8" stroke-width="3" stroke-linecap="round"/><g fill="none" stroke="#7d5ae6" stroke-width="3.4" stroke-linecap="round"><path d="M160 60 q8 8 0 16"/><path d="M170 52 q14 16 0 32"/></g></g>`,
+ esc:()=>`<g><rect x="34" y="88" width="120" height="26" rx="10" fill="#b07a2a" stroke="${INK}" stroke-width="4"/><rect x="146" y="80" width="22" height="42" rx="8" fill="#ffc93c" stroke="${INK}" stroke-width="4"/><rect x="24" y="92" width="16" height="18" rx="5" fill="#ffc93c" stroke="${INK}" stroke-width="3.5"/><path d="M60 88 V114 M100 88 V114" stroke="#ffc93c" stroke-width="5"/><g fill="${INK}">${[0,1,2,3,4].map(i=>`<ellipse cx="${56+i*22}" cy="${70-i*9}" rx="7" ry="5" transform="rotate(-20 ${56+i*22} ${70-i*9})"/>`).join('')}</g><g stroke="${INK}" stroke-width="1.6" opacity=".5">${[0,1,2,3,4].map(i=>`<line x1="40" y1="${30+i*9}" x2="160" y2="${30+i*9}"/>`).join('')}</g></g>`,
+ fla:()=>`<g transform="rotate(-38 100 100)"><path d="M92 18 Q92 10 100 10 Q108 10 108 18 L110 58 L90 58Z" fill="#fde8f1" stroke="${INK}" stroke-width="3.5"/><rect x="95" y="38" width="10" height="7" fill="${INK}"/><path d="M90 58 L90 176 Q100 184 110 176 L110 58Z" fill="#e7f9ff" stroke="${INK}" stroke-width="3.5"/><path d="M88 172 L112 172 L114 190 Q100 196 86 190Z" fill="#9ff0e2" stroke="${INK}" stroke-width="3.5"/>${[74,90,106,126,142,158].map(y=>`<circle cx="100" cy="${y}" r="4.6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`).join('')}<path d="M96 64 Q100 118 96 168" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/></g>`,
+ boss:()=>`<g><path d="M40 92 Q40 50 100 50 Q160 50 160 92Z" fill="#b07a2a" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><rect x="40" y="92" width="120" height="62" rx="6" fill="#c98a3a" stroke="${INK}" stroke-width="4"/><path d="M40 112 H160" stroke="${INK}" stroke-width="3"/><rect x="58" y="50" width="12" height="104" fill="#ffc93c" stroke="${INK}" stroke-width="3"/><rect x="130" y="50" width="12" height="104" fill="#ffc93c" stroke="${INK}" stroke-width="3"/><rect x="88" y="100" width="24" height="28" rx="5" fill="#ffc93c" stroke="${INK}" stroke-width="3.5"/><circle cx="100" cy="111" r="4" fill="${INK}"/><path d="M100 113 V121" stroke="${INK}" stroke-width="3"/><g fill="#fff"><circle cx="76" cy="44" r="4"/><circle cx="124" cy="40" r="3"/><circle cx="100" cy="34" r="3.5"/></g></g>`
+};
+function isleSVG(id){
+  return sv(`<defs><linearGradient id="sea${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff3ff"/><stop offset="1" stop-color="#6fd3e8"/></linearGradient></defs>
+   <rect width="200" height="200" fill="url(#sea${id})"/>
+   <g stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round"><path d="M14 40 q10 -6 20 0 t20 0"/><path d="M150 30 q10 -6 20 0 t20 0"/><path d="M20 176 q10 -6 20 0 t20 0"/></g>
+   <ellipse cx="100" cy="166" rx="84" ry="24" fill="#ffe3a8" stroke="${INK}" stroke-width="3"/>
+   <ellipse cx="70" cy="160" rx="22" ry="8" fill="#8ddc9a" opacity=".8"/>
+   <g transform="translate(100 96) scale(.74) translate(-100 -100)">${EMB[id]()}</g>`,'0 0 200 200');
+}
+const treasureSVG=id=>sv(`<rect width="200" height="200" fill="#fff6e4"/><circle cx="100" cy="100" r="86" fill="#fff1d6" stroke="#f0d59a" stroke-width="4"/>${EMB[id]()}`,'0 0 200 200');
+function sceneSVG(){
+  return sv(`<defs><clipPath id="scClip"><rect width="420" height="240" rx="26"/></clipPath><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e1ff"/><stop offset="1" stop-color="#d7f7ff"/></linearGradient></defs>
+  <g clip-path="url(#scClip)"><rect width="420" height="240" fill="url(#sky)"/>
+  <circle cx="352" cy="52" r="26" fill="#fff1a8" stroke="#ffc93c" stroke-width="3"/>
+  <g fill="#fff" opacity=".9"><ellipse cx="80" cy="46" rx="34" ry="12"/><ellipse cx="104" cy="38" rx="22" ry="12"/></g>
+  <path d="M0 176 Q30 164 60 176 T120 176 T180 176 T240 176 T300 176 T360 176 T420 176 V240 H0Z" fill="#6fd3e8"/>
+  <g class="floaty">
+   <path d="M96 150 H312 L286 196 H124Z" fill="#cdb8ff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+   <g fill="#fff" stroke="${INK}" stroke-width="2.6">${[150,190,230,270].map(x=>`<circle cx="${x}" cy="172" r="7"/>`).join('')}</g>
+   <line x1="200" y1="28" x2="200" y2="150" stroke="${INK}" stroke-width="5"/>
+   <path d="M204 34 L272 132 H204Z" fill="#fff" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>
+   <path d="M196 44 L132 132 H196Z" fill="#ffb3d4" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>
+   <ellipse cx="236" cy="102" rx="8" ry="6" transform="rotate(-20 236 102)" fill="${INK}"/><path d="M243 100 V72 C245 80 254 82 252 92" fill="none" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>
+   <ellipse cx="166" cy="110" rx="7" ry="5" transform="rotate(-20 166 110)" fill="${INK}"/><ellipse cx="184" cy="104" rx="7" ry="5" transform="rotate(-20 184 104)" fill="${INK}"/><path d="M172 108 V84 L190 78 V102" fill="none" stroke="${INK}" stroke-width="3"/><path d="M172 84 L190 78" stroke="${INK}" stroke-width="6"/>
+   <path d="M200 28 L226 36 L200 44Z" fill="#9ff0e2" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>
+   <g transform="translate(270 86) scale(.42)">${ART.brisa().replace(/<\/?svg[^>]*>/g,'')}</g>
+  </g>
+  <path d="M0 196 Q30 184 60 196 T120 196 T180 196 T240 196 T300 196 T360 196 T420 196 V240 H0Z" fill="#3fc0d8"/></g>`,'0 0 420 240');
+}
+
+/* =========================================================
+   SONIDO
+   ========================================================= */
+let AC=null;
+function getAC(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC}catch(e){return null}}
+let NOISE=null;
+function noiseBuf(a){if(NOISE)return NOISE;const b=a.createBuffer(1,a.sampleRate*.5,a.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return NOISE=b}
+/* timbre: flute · piano · voice · wood · tick · tock */
+function playNote(f,t,dur,timbre='piano',vol=.18){
+  const a=getAC();if(!a)return;const t0=a.currentTime+.05+t;const out=a.createGain();out.connect(a.destination);
+  const env=(g,att,peak,rel)=>{g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(peak,t0+att);g.gain.setValueAtTime(peak,t0+Math.max(att,dur-rel));g.gain.linearRampToValueAtTime(0,t0+dur)};
+  if(timbre==='wood'||timbre==='tick'||timbre==='tock'){
+    const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=timbre==='wood'?1250:timbre==='tick'?1600:1000;
+    g.gain.setValueAtTime(vol*1.6,t0);g.gain.exponentialRampToValueAtTime(.001,t0+(timbre==='wood'?.09:.05));o.connect(g);g.connect(out);o.start(t0);o.stop(t0+.12);
+    const n=a.createBufferSource(),ng=a.createGain(),bp=a.createBiquadFilter();n.buffer=noiseBuf(a);bp.type='bandpass';bp.frequency.value=timbre==='wood'?2400:3500;ng.gain.setValueAtTime(vol*(timbre==='wood'?.9:.4),t0);ng.gain.exponentialRampToValueAtTime(.001,t0+.03);n.connect(bp);bp.connect(ng);ng.connect(out);n.start(t0);n.stop(t0+.05);
+    return;
+  }
+  if(timbre==='flute'){
+    const o=a.createOscillator(),o2=a.createOscillator(),g=a.createGain(),g2=a.createGain(),lfo=a.createOscillator(),lg=a.createGain();
+    o.type='sine';o2.type='sine';o.frequency.value=f;o2.frequency.value=f*2;lfo.frequency.value=5;lg.gain.setValueAtTime(0,t0);lg.gain.linearRampToValueAtTime(f*.004,t0+Math.min(.5,dur));lfo.connect(lg);lg.connect(o.frequency);
+    env(g,.04,vol,.06);g2.gain.value=.12;o.connect(g);o2.connect(g2);g2.connect(g);g.connect(out);
+    const n=a.createBufferSource(),ng=a.createGain(),bp=a.createBiquadFilter();n.buffer=noiseBuf(a);bp.type='bandpass';bp.frequency.value=f*2;bp.Q.value=2;ng.gain.setValueAtTime(vol*.5,t0);ng.gain.exponentialRampToValueAtTime(.001,t0+.08);n.connect(bp);bp.connect(ng);ng.connect(out);
+    [o,o2,lfo].forEach(x=>{x.start(t0);x.stop(t0+dur+.05)});n.start(t0);n.stop(t0+.1);return;
+  }
+  if(timbre==='voice'){
+    const o=a.createOscillator(),g=a.createGain(),lp=a.createBiquadFilter(),bp=a.createBiquadFilter(),lfo=a.createOscillator(),lg=a.createGain();
+    o.type='sawtooth';o.frequency.value=f;lfo.frequency.value=5.5;lg.gain.setValueAtTime(0,t0);lg.gain.linearRampToValueAtTime(f*.012,t0+.4);lfo.connect(lg);lg.connect(o.frequency);
+    lp.type='lowpass';lp.frequency.value=Math.min(3000,Math.max(900,f*3));bp.type='peaking';bp.frequency.value=800;bp.gain.value=8;
+    env(g,.12,vol*.55,.15);o.connect(lp);lp.connect(bp);bp.connect(g);g.connect(out);[o,lfo].forEach(x=>{x.start(t0);x.stop(t0+dur+.05)});return;
+  }
+  const o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(vol,t0+.015);g.gain.exponentialRampToValueAtTime(vol*.35,t0+Math.min(.4,dur*.6));g.gain.linearRampToValueAtTime(0,t0+dur);o.connect(g);g.connect(out);o.start(t0);o.stop(t0+dur+.05);
+}
+function tone(f,d,t=0,type='sine',v=.12){if(!S.sound)return;try{const a=getAC();if(!a)return;const o=a.createOscillator(),gn=a.createGain();o.type=type;o.frequency.value=f;gn.gain.setValueAtTime(0,a.currentTime+t);gn.gain.linearRampToValueAtTime(v,a.currentTime+t+.02);gn.gain.exponentialRampToValueAtTime(.001,a.currentTime+t+d);o.connect(gn);gn.connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+d+.05)}catch(e){}}
+const sfx={ok(){tone(660,.15);tone(990,.22,.1)},bad(){tone(240,.25,0,'triangle');tone(180,.3,.12,'triangle')},win(){[523,659,784,1047].forEach((f,i)=>tone(f,.25,i*.12))},tap(){tone(880,.05,0,'sine',.05)},wave(){[600,800,1000].forEach((f,i)=>tone(f,.08,i*.07,'sine',.06))}};
+/* reproducir un ritmo: devuelve la duración en s */
+function playRhythm(tk,bpm,o={}){
+  const sp=60/bpm;let t=o.lead||0;
+  if(o.countIn)for(let b=0;b<4;b++)playNote(0,b*sp,.05,b===0?'tick':'tock',.2);
+  const st=(o.countIn?4*sp:0)+t;
+  rOnsets(tk).forEach(x=>playNote(0,st+x*sp,.1,'wood',.25));
+  if(o.pulse)for(let b=0;b<rDur(tk);b++)playNote(0,st+b*sp,.05,'tock',.08);
+  return st+rDur(tk)*sp;
+}
+const playSeq=(ss,timbre,gap=.55,dur=.5,oct=0)=>ss.forEach((s,i)=>playNote(fOf(midiOf(s)+oct),i*gap,dur,timbre,.2));
+
+/* =========================================================
+   MICRÓFONO: detección de la nota de la flauta (algoritmo de autocorrelación normalizada)
+   ========================================================= */
+const MIC={stream:null,an:null,buf:null,raf:0,on:false};
+async function micStart(){
+  const a=getAC();if(!a)throw new Error('audio');
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomic');
+  if(!MIC.stream){MIC.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});}
+  if(!MIC.an){const src=a.createMediaStreamSource(MIC.stream);MIC.an=a.createAnalyser();MIC.an.fftSize=2048;src.connect(MIC.an);MIC.buf=new Float32Array(MIC.an.fftSize)}
+  MIC.on=true;
+}
+function micStop(){MIC.on=false;cancelAnimationFrame(MIC.raf)}
+function micRelease(){micStop();try{if(MIC.stream)MIC.stream.getTracks().forEach(t=>t.stop())}catch(e){}MIC.stream=null;MIC.an=null}
+/* devuelve {f, rms} o null */
+function detectPitch(buf,sr){
+  let rms=0;for(let i=0;i<buf.length;i++)rms+=buf[i]*buf[i];rms=Math.sqrt(rms/buf.length);
+  if(rms<.012)return {f:0,rms};
+  const minL=Math.floor(sr/1450),maxL=Math.ceil(sr/430),N=buf.length-maxL;
+  const nsdf=new Float32Array(maxL+2);
+  for(let L=minL;L<=maxL+1;L++){let r=0,m=0;for(let i=0;i<N;i++){const a=buf[i],b=buf[i+L];r+=a*b;m+=a*a+b*b}nsdf[L]=m?2*r/m:0}
+  let best=0;for(let L=minL+1;L<=maxL;L++)if(nsdf[L]>best)best=nsdf[L];
+  if(best<.6)return {f:0,rms};
+  for(let L=minL+1;L<=maxL;L++){
+    if(nsdf[L]>=.86*best&&nsdf[L]>=nsdf[L-1]&&nsdf[L]>=nsdf[L+1]){
+      const a=nsdf[L-1],b=nsdf[L],c=nsdf[L+1];const d=(a-2*b+c);const sh=d?(a-c)/(2*d):0;return {f:sr/(L+sh),rms,cl:b};
+    }
+  }
+  return {f:0,rms};
+}
+/* frecuencia de la flauta (suena una octava más aguda) → escalón escrito s (0-8) o -1 */
+function freqToS(f){
+  if(!f)return -1;const m=69+12*Math.log2(f/440)-12;const mr=Math.round(m);if(Math.abs(m-mr)>.45)return -1;
+  for(const s of FL)if(midiOf(s)===mr)return s;return -2; // -2: nota que no es de la escala (alterada)
+}
+
+/* =========================================================
+   BANCO DE RETOS
+   m (modo): 'v' ver y pensar (por defecto) · 'tap' ritmo con toques · 'aud' escuchar · 'mic' tocar con la flauta
+   t: mc · multi · cls · ord · gen (reto generado: g = nombre del generador; cada vez sale distinto)
+   ========================================================= */
+const VF=['Verdadero','Falso'];
+const BANK={
+/* ---------------- 1. ISLA DE LAS FIGURAS ---------------- */
+fig:[
+ {id:'f01',t:'mc',q:'¿Cuántos pulsos dura una <i>redonda</i>?',o:['4 pulsos','2 pulsos','1 pulso','½ pulso'],exp:'La <b>redonda</b> es la figura más larga del tema: dura <b>4 pulsos</b>. Se lee «TOOOO».'},
+ {id:'f02',t:'mc',q:'¿Cuántos pulsos dura una <i>blanca</i>?',o:['2 pulsos','4 pulsos','1 pulso','½ pulso'],exp:'La <b>blanca</b> dura <b>2 pulsos</b>: la mitad que una redonda. Se lee «TOO».'},
+ {id:'f03',t:'mc',q:'¿Cuánto dura una <i>corchea</i>?',o:['½ (medio) pulso','1 pulso','2 pulsos','¼ (un cuarto) de pulso'],exp:'La <b>corchea</b> dura <b>medio pulso</b>. Por eso dos corcheas juntas (TI-TI) duran un pulso.'},
+ {id:'f04',t:'mc',q:'¿Cuánto dura una <i>semicorchea</i>?',o:['¼ (un cuarto) de pulso','½ (medio) pulso','1 pulso','2 pulsos'],exp:'La <b>semicorchea</b> dura <b>un cuarto de pulso</b>: hacen falta cuatro (TI-RI-TI-RI) para completar un pulso.'},
+ {id:'f05',t:'mc',q:'¿Qué figura dura exactamente <b>1 pulso</b>?',o:['La negra','La blanca','La corchea','La redonda'],exp:'La <b>negra</b> dura 1 pulso y se lee «TA».'},
+ {id:'f06',t:'mc',q:'¿Qué figura dura la <b>mitad</b> que una negra?',o:['La corchea','La blanca','La semicorchea','La redonda'],exp:'Negra = 1 pulso; su mitad, ½ pulso, es la <b>corchea</b>.'},
+ {id:'f07',t:'mc',q:'¿Qué figura dura el <b>doble</b> que una blanca?',o:['La redonda','La negra','La corchea','Ninguna'],exp:'Blanca = 2 pulsos; el doble son 4 pulsos: la <b>redonda</b>.'},
+ {id:'f08',t:'mc',q:'¿Cuántas <i>negras</i> duran lo mismo que una <i>redonda</i>?',o:['4','2','8','3'],exp:'Redonda = 4 pulsos y cada negra = 1 pulso: <b>4 negras</b>.'},
+ {id:'f09',t:'mc',q:'¿Cuántas <i>corcheas</i> duran lo mismo que una <i>blanca</i>?',o:['4','2','8','6'],exp:'Blanca = 2 pulsos. Cada pulso son 2 corcheas: 2 × 2 = <b>4 corcheas</b>.'},
+ {id:'f10',t:'mc',q:'¿Cuántas <i>semicorcheas</i> duran lo mismo que una <i>blanca</i>?',o:['8','4','16','2'],exp:'Cada pulso son 4 semicorcheas, y la blanca dura 2 pulsos: 4 × 2 = <b>8 semicorcheas</b>.'},
+ {id:'f11',t:'mc',q:'¿Cuántas <i>semicorcheas</i> duran lo mismo que una <i>redonda</i>?',o:['16','8','4','12'],exp:'Redonda = 4 pulsos; 4 semicorcheas por pulso: 4 × 4 = <b>16 semicorcheas</b>.'},
+ {id:'f12',t:'mc',q:'¿Cuántas <i>semicorcheas</i> duran lo mismo que una <i>corchea</i>?',o:['2','4','1','8'],exp:'Corchea = ½ pulso y semicorchea = ¼ de pulso: una corchea = <b>2 semicorcheas</b>.'},
+ {id:'f13',t:'ord',q:'Ordena las figuras de la que <b>más dura</b> a la que <b>menos dura</b>.',items:['Redonda','Blanca','Negra','Corchea','Semicorchea'],exp:'Redonda (4) → blanca (2) → negra (1) → corchea (½) → semicorchea (¼). ¡Cada una dura la mitad que la anterior!'},
+ {id:'f14',t:'mc',q:'¿Qué es un <i>silencio</i> en música?',o:['Un signo que indica cuánto tiempo hay que estar sin sonar','Una nota que se toca muy suave','El final de la canción','Una pausa para respirar que dura siempre 1 pulso'],exp:'Cada figura tiene su <b>silencio</b>: un signo que dura lo mismo que ella, pero sin sonar.'},
+ {id:'f15',t:'mc',q:'¿Cuánto dura el <i>silencio de blanca</i>?',o:['2 pulsos, lo mismo que la blanca','1 pulso','4 pulsos','No dura nada'],exp:'Un silencio dura lo mismo que su figura: el silencio de blanca dura <b>2 pulsos</b>.'},
+ {id:'f16',t:'mc',q:'Los silencios de redonda y de blanca son rectángulos. ¿Cómo se distinguen?',o:['El de redonda cuelga de una línea y el de blanca se apoya encima de una línea','El de redonda es más grande','El de blanca es blanco por dentro','Son iguales: se distinguen por el contexto'],exp:'El silencio de <b>redonda cuelga</b> (por debajo de la 4.ª línea) y el de <b>blanca se sienta</b> (encima de la 3.ª línea). Truco: la redonda «pesa» más y cuelga.'},
+ {id:'f17',t:'cls',q:'¿Qué figura se lee con cada sílaba?',b:['Redonda','Blanca','Negra','Corchea'],items:[['TOOOO',0],['TOO',1],['TA',2],['TI',3]],exp:'Redonda: TOOOO · blanca: TOO · negra: TA · corchea: TI. Las semicorcheas se leen TI-RI.'},
+ {id:'f18',t:'multi',q:'Marca <b>todas</b> las figuras que duran <b>menos</b> de un pulso.',o:[['Corchea',true],['Semicorchea',true],['Negra',false],['Blanca',false],['Redonda',false]],exp:'Menos de 1 pulso: la <b>corchea</b> (½) y la <b>semicorchea</b> (¼). La negra dura justo 1.'},
+ {id:'f19',t:'multi',q:'Marca <b>todas</b> las combinaciones que duran lo mismo que <b>una blanca</b> (2 pulsos).',o:[['Dos negras',true],['Cuatro corcheas',true],['Una negra y dos corcheas',true],['Tres negras',false],['Una redonda',false],['Dos corcheas',false]],exp:'2 pulsos = 2 negras = 4 corcheas = 1 negra + 2 corcheas. Dos corcheas solo duran 1 pulso.'},
+ {id:'f20',t:'cls',q:'¿Verdadero o falso?',b:VF,items:[['La redonda dura 4 pulsos',0],['Dos corcheas duran lo mismo que una negra',0],['El silencio de negra dura medio pulso',1],['La semicorchea es la figura más larga',1],['Cada figura tiene su propio silencio',0],['Una blanca dura lo mismo que 4 negras',1]],exp:'El silencio de negra dura <b>1 pulso</b>; la semicorchea es la <b>más corta</b>; una blanca = <b>2</b> negras.'},
+ {id:'f21',t:'mc',q:'¿Cuánto suman <b>una blanca y dos negras</b>?',o:['4 pulsos','3 pulsos','5 pulsos','2 pulsos'],exp:'2 + 1 + 1 = <b>4 pulsos</b>: lo mismo que una redonda.'},
+ {id:'f22',t:'mc',q:'Una canción necesita un sonido que dure <b>3 pulsos</b>. ¿Qué podemos escribir?',o:['Una blanca y una negra unidas','Tres corcheas','Una redonda','Una blanca y una corchea'],exp:'2 + 1 = 3: una <b>blanca y una negra</b>. (Las tres corcheas solo suman 1 y ½.)'},
+ {id:'g01',t:'gen',g:'figName',q:'¿Qué figura es esta?',exp:''},
+ {id:'g02',t:'gen',g:'figName',q:'¿Qué figura es esta?',exp:''},
+ {id:'g03',t:'gen',g:'silName',q:'¿De qué figura es este silencio?',exp:''},
+ {id:'g04',t:'gen',g:'silName',q:'¿De qué figura es este silencio?',exp:''},
+ {id:'g05',t:'gen',g:'figDur',q:'¿Cuánto dura esta figura o silencio?',exp:''},
+ {id:'g06',t:'gen',g:'figSum',lv:1,q:'Suma los pulsos de las figuras.',exp:''},
+ {id:'g07',t:'gen',g:'figSum',lv:2,q:'Suma los pulsos de las figuras.',exp:''},
+ {id:'g08',t:'gen',g:'figSum',lv:3,q:'Suma los pulsos de las figuras y silencios.',exp:''},
+ {id:'g09',t:'gen',g:'figFill',q:'¿Qué figura falta para completar los pulsos?',exp:''},
+ {id:'g10',t:'gen',g:'figFill',q:'¿Qué figura falta para completar los pulsos?',exp:''},
+ {id:'g11',t:'gen',g:'figCmp',q:'¿Qué dura más?',exp:''},
+ {id:'g12',t:'gen',g:'figCmp',q:'¿Qué dura más?',exp:''},
+ {id:'fa1',t:'gen',g:'audFig',m:'aud',q:'Escucha un sonido largo: ¿cuántos pulsos dura?',exp:''},
+ {id:'fa2',t:'gen',g:'audFig',m:'aud',q:'Escucha un sonido largo: ¿cuántos pulsos dura?',exp:''},
+ {id:'ft1',t:'gen',g:'tapFig',m:'tap',q:'Toca un ritmo con negras, blancas y silencios.',exp:''},
+ {id:'ft2',t:'gen',g:'tapFig',m:'tap',q:'Toca un ritmo con negras, blancas y silencios.',exp:''}
+],
+/* ---------------- 2. ISLA DE LOS RITMOS ---------------- */
+rit:[
+ {id:'r01',t:'mc',q:'¿Cuánto duran <b>dos corcheas</b> unidas?',o:['1 pulso','½ pulso','2 pulsos','¼ de pulso'],exp:'½ + ½ = <b>1 pulso</b>. Se leen «TI-TI».'},
+ {id:'r02',t:'mc',q:'¿Cuánto duran <b>cuatro semicorcheas</b> unidas?',o:['1 pulso','4 pulsos','2 pulsos','½ pulso'],exp:'¼ + ¼ + ¼ + ¼ = <b>1 pulso</b>. Se leen «TI-RI-TI-RI».'},
+ {id:'r03',t:'cls',q:'¿Cómo se lee cada grupo?',b:['TI-TI','TI-RI-TI-RI','TI-TIRI','TIRI-TI'],items:[['Dos corcheas',0],['Cuatro semicorcheas',1],['Una corchea y dos semicorcheas',2],['Dos semicorcheas y una corchea',3]],exp:'Corchea = TI. Dos semicorcheas = TI-RI. Por eso: corchea + 2 semicorcheas = <b>TI-TIRI</b> y 2 semicorcheas + corchea = <b>TIRI-TI</b>.'},
+ {id:'r04',t:'mc',q:'Dos corcheas, cuatro semicorcheas, «TI-TIRI» y «TIRI-TI»: ¿qué tienen en común?',o:['Todos duran 1 pulso','Todos duran 2 pulsos','Todos tienen el mismo número de notas','Todos se leen igual'],exp:'Son cuatro formas distintas de llenar <b>un pulso</b>.'},
+ {id:'r05',t:'mc',q:'¿Cuántas notas suenan en el grupo «TI-TIRI»?',o:['3','2','4','1'],exp:'Una corchea (TI) y dos semicorcheas (TI-RI): <b>3 notas</b> en un pulso.'},
+ {id:'r06',t:'mc',q:'En el grupo «TIRI-TI», ¿qué figura va al final?',o:['Una corchea','Una semicorchea','Una negra','Un silencio'],exp:'«TIRI» son dos semicorcheas y el «TI» final es una <b>corchea</b>.'},
+ {id:'r07',t:'mc',q:'¿Qué es el <i>pulso</i>?',o:['El latido regular de la música, como el tic-tac de un reloj','La nota más aguda de la canción','El nombre de una figura','El silencio entre dos canciones'],exp:'El <b>pulso</b> es el latido constante de la música. Las figuras se miden en pulsos.'},
+ {id:'r08',t:'mc',q:'Para completar un pulso tengo <b>una corchea</b>. ¿Qué me falta?',o:['Otra corchea o dos semicorcheas','Una negra','Una semicorchea','Nada'],exp:'Corchea = ½ pulso. Falta otro ½: <b>una corchea</b> (TI-TI) o <b>dos semicorcheas</b> (TI-TIRI).'},
+ {id:'g21',t:'gen',g:'grpName',q:'¿Cómo se lee este grupo?',exp:''},
+ {id:'g22',t:'gen',g:'grpName',q:'¿Cómo se lee este grupo?',exp:''},
+ {id:'g23',t:'gen',g:'grpPick',q:'¿Qué grupo se lee así?',exp:''},
+ {id:'g24',t:'gen',g:'grpPick',q:'¿Qué grupo se lee así?',exp:''},
+ {id:'g25',t:'gen',g:'ritCount',q:'¿Cuántos pulsos dura este ritmo?',exp:''},
+ {id:'g26',t:'gen',g:'ritCount',q:'¿Cuántos pulsos dura este ritmo?',exp:''},
+ {id:'g27',t:'gen',g:'ritRead',lv:2,q:'¿Cómo se lee este ritmo?',exp:''},
+ {id:'g28',t:'gen',g:'ritRead',lv:3,q:'¿Cómo se lee este ritmo?',exp:''},
+ {id:'g29',t:'gen',g:'ritMiss',q:'El ritmo debe durar 4 pulsos. ¿Qué falta?',exp:''},
+ {id:'g30',t:'gen',g:'ritMiss',q:'El ritmo debe durar 4 pulsos. ¿Qué falta?',exp:''},
+ {id:'g31',t:'gen',g:'ritNotes',q:'¿Cuántas notas suenan en este ritmo?',exp:''},
+ {id:'rt1',t:'gen',g:'tap',lv:1,m:'tap',q:'Toca el ritmo (negras, corcheas y silencios).',exp:''},
+ {id:'rt2',t:'gen',g:'tap',lv:1,m:'tap',q:'Toca el ritmo (negras, corcheas y silencios).',exp:''},
+ {id:'rt3',t:'gen',g:'tap',lv:2,m:'tap',q:'Toca el ritmo con semicorcheas.',exp:''},
+ {id:'rt4',t:'gen',g:'tap',lv:2,m:'tap',q:'Toca el ritmo con semicorcheas.',exp:''},
+ {id:'rt5',t:'gen',g:'tap',lv:3,m:'tap',q:'Toca el ritmo con TI-TIRI y TIRI-TI.',exp:''},
+ {id:'rt6',t:'gen',g:'tap',lv:3,m:'tap',q:'Toca el ritmo con TI-TIRI y TIRI-TI.',exp:''},
+ {id:'ra1',t:'gen',g:'audGrp',m:'aud',q:'Escucha un pulso: ¿qué grupo suena?',exp:''},
+ {id:'ra2',t:'gen',g:'audGrp',m:'aud',q:'Escucha un pulso: ¿qué grupo suena?',exp:''},
+ {id:'ra3',t:'gen',g:'audRit',lv:2,m:'aud',q:'Escucha el ritmo y elige cuál es.',exp:''},
+ {id:'ra4',t:'gen',g:'audRit',lv:3,m:'aud',q:'Escucha el ritmo y elige cuál es.',exp:''}
+],
+/* ---------------- 3. ISLA DE LAS VOCES ---------------- */
+voz:[
+ {id:'v01',t:'multi',q:'La voz es nuestro primer instrumento. Marca <b>todo</b> lo que podemos hacer con ella.',o:[['Hablar',true],['Cantar',true],['Comunicarnos',true],['Expresar ideas y sentimientos',true],['Imitar sonidos',true],['Ver los sonidos',false]],exp:'Con la voz podemos <b>hablar, cantar, comunicarnos, expresar ideas y sentimientos e imitar sonidos</b>.'},
+ {id:'v02',t:'mc',q:'¿Por qué decimos que la voz es un instrumento de <i>viento</i>?',o:['Porque utiliza el aire que sale de nuestros pulmones para sonar','Porque se oye mejor cuando hace viento','Porque se toca soplando un tubo de metal','Porque tiene cuerdas que vibran con el viento'],exp:'La voz usa el <b>aire de los pulmones</b>: por eso es un instrumento de viento, como la flauta.'},
+ {id:'v03',t:'cls',q:'¿Cómo se llama el grupo según el número de personas que cantan?',b:['Solista','Dúo','Trío','Cuarteto','Coro'],items:[['1 persona',0],['2 personas',1],['3 personas',2],['4 personas',3],['30 personas',4]],exp:'Solo: <b>solista</b> · 2: <b>dúo</b> · 3: <b>trío</b> · 4: <b>cuarteto</b> · de 5 hasta 100 o más: <b>coro</b>.'},
+ {id:'v04',t:'mc',q:'¿A partir de cuántas personas hablamos de un <i>coro</i>?',o:['5','3','10','20'],exp:'Según el tema, de <b>cinco</b> hasta 100 o más personas cantando juntas forman un coro.'},
+ {id:'v05',t:'mc',q:'Un coro de <b>12 personas</b> es un…',o:['coro de cámara','coro sinfónico o coral','cuarteto','orfeón infantil'],exp:'De 5 a 20 personas: <b>coro de cámara</b>.'},
+ {id:'v06',t:'mc',q:'Un coro de <b>70 personas</b> es un…',o:['coro sinfónico o coral','coro de cámara','trío','coro de voces iguales'],exp:'De más de 20 hasta 100 personas: <b>coro sinfónico o coral</b>.'},
+ {id:'v07',t:'cls',q:'Según el número de personas, ¿qué coro es?',b:['De cámara','Sinfónico o coral'],items:[['8 personas',0],['15 personas',0],['20 personas',0],['25 personas',1],['48 personas',1],['90 personas',1]],exp:'<b>De cámara</b>: de 5 a 20 personas. <b>Sinfónico o coral</b>: de más de 20 a 100.'},
+ {id:'v08',t:'cls',q:'Según quién canta, ¿qué coro es?',b:['Masculino','Femenino','Infantil','Mixto'],items:[['Solo cantan chicos (hombres)',0],['Solo cantan chicas (mujeres)',1],['Cantan niños y niñas',2],['Cantan chicos y chicas',3]],exp:'Masculino (chicos) · femenino (chicas) · infantil (niños y niñas) · mixto (chicos y chicas).'},
+ {id:'v09',t:'mc',q:'¿Qué es un <i>coro de voces iguales</i>?',o:['Un coro en el que solo cantan chicos, solo chicas o solo niños','Un coro en el que todos cantan la misma nota','Un coro de cuatro personas','Un coro que canta sin instrumentos'],exp:'<b>Voces iguales</b>: sólo chicos, sólo chicas o sólo niños. Si se mezclan chicos y chicas, es <b>mixto</b>.'},
+ {id:'v10',t:'mc',q:'¿Qué significa cantar <i>a capella</i>?',o:['Cantar sin instrumentos','Cantar con orquesta','Cantar muy fuerte','Cantar en italiano'],exp:'Un coro <b>a capella</b> canta <b>sin instrumentos</b>, solo con las voces.'},
+ {id:'v11',t:'mc',q:'¿De dónde viene la expresión <i>a capella</i>?',o:['Del italiano: capella es una iglesia pequeña (una capilla)','Del latín: capella significa «cabeza»','Del nombre de un compositor llamado Capella','Del francés: significa «con capa»'],exp:'En italiano, <b>capella</b> es una <b>iglesia pequeña</b>. «A capella» significa «como en la capilla», es decir, sin instrumentos.'},
+ {id:'v12',t:'mc',q:'¿Por qué antiguamente se cantaba sin instrumentos en las iglesias?',o:['Porque se creía que los instrumentos distraían a la gente de lo religioso','Porque los instrumentos aún no existían','Porque estaban prohibidas las voces de mujer','Porque los instrumentos eran muy caros'],exp:'Se prohibía cantar con instrumentos porque se creía que <b>distraían</b> de lo importante en la iglesia: lo religioso.'},
+ {id:'v13',t:'mc',q:'¿Qué es una <i>escolanía</i>?',o:['Un coro de niños de una escuela','Un coro de personas mayores','Un coro que solo canta con piano','Un grupo de tres cantantes'],exp:'Una <b>escolanía</b> es un <b>coro de niños de una escuela</b>. En la Comunidad de Madrid es muy conocida la Escolanía del Real Monasterio de El Escorial.'},
+ {id:'v14',t:'mc',q:'Según el tema, ¿qué es un <i>orfeón</i>?',o:['Un coro sinfónico, a capella y mixto','Un coro de niños de una escuela','Un dúo de voces graves','Un coro de cámara con instrumentos'],exp:'El <b>orfeón</b> es un coro <b>sinfónico</b> (muchas personas), <b>a capella</b> (sin instrumentos) y <b>mixto</b> (chicos y chicas).'},
+ {id:'v15',t:'mc',q:'¿Qué es el <i>rango vocal</i> de una voz?',o:['La cantidad de notas que puede cantar, desde la más grave a la más aguda','Lo fuerte que puede cantar','El número de canciones que se sabe','La edad de la persona que canta'],exp:'El <b>rango vocal</b> va desde la nota más grave hasta la más aguda que puede cantar una voz.'},
+ {id:'v16',t:'ord',q:'Ordena las voces de la <b>más aguda</b> a la <b>más grave</b>.',items:['Soprano','Mezzosoprano','Contralto','Tenor','Barítono','Bajo'],exp:'Femeninas (más agudas): soprano, mezzosoprano, contralto. Masculinas (más graves): tenor, barítono, bajo.'},
+ {id:'v17',t:'cls',q:'¿Voz femenina o masculina?',b:['Femenina','Masculina'],items:[['Soprano',0],['Tenor',1],['Contralto',0],['Bajo',1],['Mezzosoprano',0],['Barítono',1]],exp:'Femeninas: <b>soprano, mezzosoprano y contralto</b>. Masculinas: <b>tenor, barítono y bajo</b>.'},
+ {id:'v18',t:'mc',q:'¿Cuál es la voz <b>más aguda</b> de mujer?',o:['Soprano','Contralto','Mezzosoprano','Tenor'],exp:'La <b>soprano</b> es la voz femenina muy aguda.'},
+ {id:'v19',t:'mc',q:'¿Cuál es la voz <b>media</b> de mujer?',o:['Mezzosoprano','Soprano','Contralto','Barítono'],exp:'La <b>mezzosoprano</b> está entre la soprano y la contralto. «Mezzo» significa «medio» en italiano.'},
+ {id:'v20',t:'mc',q:'¿Cuál es la voz <b>más grave</b> de mujer?',o:['Contralto','Mezzosoprano','Soprano','Bajo'],exp:'La <b>contralto</b> es la voz más grave de mujer.'},
+ {id:'v21',t:'mc',q:'¿Cuál es la voz <b>más aguda</b> de hombre?',o:['Tenor','Barítono','Bajo','Contralto'],exp:'El <b>tenor</b> es la voz más aguda de hombre (aunque, según el tema, siempre es menos aguda que las de mujer).'},
+ {id:'v22',t:'mc',q:'¿Cuál es la voz <b>media</b> de hombre?',o:['Barítono','Tenor','Bajo','Mezzosoprano'],exp:'El <b>barítono</b> está entre el tenor y el bajo.'},
+ {id:'v23',t:'mc',q:'¿Cuál es la voz <b>más grave</b> de hombre?',o:['Bajo','Barítono','Tenor','Contralto'],exp:'El <b>bajo</b> es la voz más grave de todas.'},
+ {id:'v24',t:'mc',q:'¿Qué dice el tema sobre el <i>tenor</i>?',o:['Es la voz más aguda de hombre, pero menos aguda que las voces de mujer','Es la voz más aguda de todas','Es una voz de mujer','Es la voz más grave de hombre'],exp:'El tenor es la más aguda de las voces masculinas, pero <b>menos aguda que las femeninas</b>.'},
+ {id:'v25',t:'mc',q:'Un coro con sopranos, contraltos, tenores y bajos es un coro…',o:['mixto','de voces iguales','femenino','infantil'],exp:'Hay voces de mujer y de hombre: es un coro <b>mixto</b>.'},
+ {id:'v26',t:'mc',q:'Treinta niñas y niños de un colegio cantan sin ningún instrumento. ¿Qué coro es?',o:['Un coro infantil a capella','Un coro masculino con instrumentos','Un cuarteto mixto','Un coro de cámara femenino'],exp:'Niños y niñas: <b>infantil</b>. Sin instrumentos: <b>a capella</b>.'},
+ {id:'v27',t:'mc',q:'Cincuenta chicas cantan sin instrumentos. ¿Qué coro es?',o:['Femenino, sinfónico y a capella','Mixto, de cámara y con instrumentos','Infantil y de cámara','Masculino y sinfónico'],exp:'Solo chicas: <b>femenino</b> (y de voces iguales). Más de 20: <b>sinfónico</b>. Sin instrumentos: <b>a capella</b>.'},
+ {id:'v28',t:'mc',q:'Cuatro amigas cantan juntas en la fiesta del cole. Forman un…',o:['cuarteto','trío','coro de cámara','dúo'],exp:'Cuatro personas: <b>cuarteto</b>. Para ser coro harían falta al menos cinco.'},
+ {id:'v29',t:'mc',q:'Si cantas tú {sola|solo} una parte de la canción delante del coro, eres…',o:['{la solista|el solista}','el dúo','la contralto del trío','el orfeón'],exp:'Quien canta solo es el o la <b>solista</b>.'},
+ {id:'v30',t:'cls',q:'¿Verdadero o falso?',b:VF,items:[['Las voces femeninas son más agudas que las masculinas',0],['El barítono es una voz de mujer',1],['Un trío son tres personas cantando',0],['Un coro de cámara tiene más de 100 personas',1],['A capella significa con instrumentos',1],['La voz es un instrumento de viento',0]],exp:'El barítono es voz de <b>hombre</b>; el coro de cámara tiene de <b>5 a 20</b> personas; a capella es <b>sin</b> instrumentos.'},
+ {id:'v31',t:'mc',q:'¿Entre qué dos voces está la <i>mezzosoprano</i>?',o:['Entre la soprano y la contralto','Entre el tenor y el bajo','Entre la soprano y el tenor','Entre la contralto y el barítono'],exp:'Soprano (aguda) → <b>mezzosoprano</b> (media) → contralto (grave).'},
+ {id:'v32',t:'ord',q:'Ordena las voces masculinas de la <b>más grave</b> a la <b>más aguda</b>.',items:['Bajo','Barítono','Tenor'],exp:'Bajo (grave) → barítono (media) → tenor (aguda).'},
+ {id:'v33',t:'multi',q:'Marca <b>todos</b> los tipos de coro según <b>quién canta</b>.',o:[['Masculino',true],['Femenino',true],['Infantil',true],['Mixto',true],['De voces iguales',true],['De cámara',false],['Sinfónico',false]],exp:'Según quién canta: masculino, femenino, infantil, mixto y de voces iguales. <b>De cámara</b> y <b>sinfónico</b> dependen del número de personas.'},
+ {id:'va1',t:'gen',g:'audVoice',m:'aud',q:'Escucha la nota: ¿quién podría cantarla?',exp:''},
+ {id:'va2',t:'gen',g:'audVoice',m:'aud',q:'Escucha la nota: ¿quién podría cantarla?',exp:''},
+ {id:'va3',t:'gen',g:'audCount',m:'aud',q:'Escucha: ¿cuántas voces cantan?',exp:''},
+ {id:'va4',t:'gen',g:'audCount',m:'aud',q:'Escucha: ¿cuántas voces cantan?',exp:''},
+ {id:'va5',t:'gen',g:'audHiLo',m:'aud',q:'Escucha dos voces: ¿cuál es más aguda?',exp:''}
+],
+/* ---------------- 4. ISLA DEL PENTAGRAMA Y LAS ESCALAS ---------------- */
+esc:[
+ {id:'e01',t:'mc',q:'¿Qué es una <i>escala</i>?',o:['Un conjunto de sonidos sucesivos y ordenados','Una canción muy larga','Un grupo de figuras que dura un pulso','Las cinco líneas donde se escriben las notas'],exp:'Una <b>escala</b> es un conjunto de sonidos <b>sucesivos y ordenados</b>.'},
+ {id:'e02',t:'mc',q:'Para que sea una escala, ¿cómo debe empezar y acabar?',o:['Por la misma nota','Por Do','Con un silencio','Por notas diferentes'],exp:'Una escala debe <b>empezar y acabar por la misma nota</b>: la escala de Re va de Re a Re.'},
+ {id:'e03',t:'mc',q:'Una escala <i>ascendente</i> va…',o:['de abajo arriba (de grave a agudo)','de arriba abajo (de agudo a grave)','saltando notas','siempre de Do a Do'],exp:'<b>Ascendente</b>: sube, de abajo arriba. <b>Descendente</b>: baja, de arriba abajo.'},
+ {id:'e04',t:'mc',q:'Una escala <i>descendente</i> va…',o:['de arriba abajo (de agudo a grave)','de abajo arriba (de grave a agudo)','sin cambiar de nota','primero arriba y luego abajo'],exp:'<b>Descendente</b> viene de «descender»: bajar. Va de la nota aguda a la grave.'},
+ {id:'e05',t:'mc',q:'¿Qué son las <i>líneas adicionales</i>?',o:['Líneas que se añaden por encima o por debajo del pentagrama para notas muy agudas o muy graves','Las líneas que separan los compases','Las cinco líneas del pentagrama','Las líneas que unen las corcheas'],exp:'Las <b>líneas adicionales</b> se añaden por encima o por debajo del pentagrama para escribir notas <b>muy agudas o muy graves</b>.'},
+ {id:'e06',t:'mc',q:'¿Cuántas líneas y cuántos espacios tiene el pentagrama?',o:['5 líneas y 4 espacios','4 líneas y 5 espacios','5 líneas y 5 espacios','7 líneas y 6 espacios'],exp:'«Penta» significa cinco: el pentagrama tiene <b>5 líneas y 4 espacios</b>.'},
+ {id:'e07',t:'mc',q:'Las líneas del pentagrama se cuentan…',o:['de abajo arriba','de arriba abajo','de izquierda a derecha','desde la clave de sol'],exp:'La 1.ª línea es la de <b>abajo</b>. En clave de sol, en ella va el Mi.'},
+ {id:'e08',t:'mc',q:'¿Dónde se escribe el <b>Do grave</b> en clave de sol?',o:['En la primera línea adicional de abajo','En la primera línea','En el primer espacio','Debajo de la primera línea, sin línea adicional'],exp:'El Do grave necesita una <b>línea adicional</b> por debajo del pentagrama. Justo debajo de la 1.ª línea, sin línea adicional, va el Re.'},
+ {id:'e09',t:'mc',q:'¿Qué nota se escribe en la <b>segunda línea</b> en clave de sol?',o:['Sol','Mi','Si','La'],exp:'La clave de sol se enrosca en la <b>2.ª línea</b>: allí va el <b>Sol</b>. Por eso se llama así.'},
+ {id:'e10',t:'mc',q:'Si una escala ascendente empieza en <b>Mi</b>, ¿en qué nota acaba?',o:['En Mi','En Re','En Do','En Fa'],exp:'Una escala empieza y acaba por la <b>misma nota</b>: Mi, Fa, Sol, La, Si, Do, Re, <b>Mi</b>.'},
+ {id:'e11',t:'mc',q:'En una escala ascendente, ¿qué nota va después de <b>Si</b>?',o:['Do','La','Re','Sol'],exp:'Do, Re, Mi, Fa, Sol, La, Si y… ¡otra vez <b>Do</b>, más agudo!'},
+ {id:'e12',t:'mc',q:'En una escala descendente, ¿qué nota va después de <b>Do</b>?',o:['Si','Re','La','Mi'],exp:'Bajando: Re, <b>Do</b>, <b>Si</b>, La, Sol…'},
+ {id:'e13',t:'mc',q:'¿Cuántas notas tiene una escala que empieza en Re y acaba en el Re siguiente?',o:['8','7','5','10'],exp:'Re, Mi, Fa, Sol, La, Si, Do, Re: <b>8 notas</b> (7 notas distintas y se repite la primera).'},
+ {id:'e14',t:'cls',q:'¿Verdadero o falso?',b:VF,items:[['Una escala tiene sonidos sucesivos y ordenados',0],['Una escala descendente va de grave a agudo',1],['Las líneas adicionales sirven para notas muy agudas o muy graves',0],['La escala de Re acaba en Do',1],['El pentagrama tiene cinco líneas',0]],exp:'La escala descendente va de <b>agudo a grave</b> y la escala de Re acaba en <b>Re</b>.'},
+ {id:'g41',t:'gen',g:'noteRead',lo:2,hi:10,q:'Lee la nota del pentagrama.',exp:''},
+ {id:'g42',t:'gen',g:'noteRead',lo:0,hi:12,q:'Lee la nota del pentagrama.',exp:''},
+ {id:'g43',t:'gen',g:'noteRead',lo:0,hi:12,q:'Lee la nota del pentagrama.',exp:''},
+ {id:'g44',t:'gen',g:'notesRead',q:'Lee las tres notas.',exp:''},
+ {id:'g45',t:'gen',g:'notePos',q:'Coloca la nota en el pentagrama.',exp:''},
+ {id:'g46',t:'gen',g:'notePos',q:'Coloca la nota en el pentagrama.',exp:''},
+ {id:'g47',t:'gen',g:'notePosLedger',q:'Coloca la nota que necesita una línea adicional.',exp:''},
+ {id:'g48',t:'gen',g:'scaleOrd',dir:1,q:'Escribe la escala ascendente.',exp:''},
+ {id:'g49',t:'gen',g:'scaleOrd',dir:-1,q:'Escribe la escala descendente.',exp:''},
+ {id:'g50',t:'gen',g:'scaleOrd',dir:0,q:'Escribe la escala.',exp:''},
+ {id:'g51',t:'gen',g:'scaleName',q:'¿Qué escala es?',exp:''},
+ {id:'g52',t:'gen',g:'scaleName',q:'¿Qué escala es?',exp:''},
+ {id:'g53',t:'gen',g:'scaleIs',q:'¿Es una escala?',exp:''},
+ {id:'g54',t:'gen',g:'scaleIs',q:'¿Es una escala?',exp:''},
+ {id:'g55',t:'gen',g:'higher',q:'¿Qué nota es más aguda?',exp:''},
+ {id:'ea1',t:'gen',g:'audUD',m:'aud',q:'Escucha la escala: ¿sube o baja?',exp:''},
+ {id:'ea2',t:'gen',g:'audUD',m:'aud',q:'Escucha la escala: ¿sube o baja?',exp:''},
+ {id:'ea3',t:'gen',g:'audStop',m:'aud',q:'Brisa canta la escala desde Do y se para. ¿En qué nota?',exp:''},
+ {id:'ea4',t:'gen',g:'audStop',m:'aud',q:'Brisa canta la escala desde Do y se para. ¿En qué nota?',exp:''},
+ {id:'ea5',t:'gen',g:'audHigh2',m:'aud',q:'Escucha dos notas: ¿cuál es más aguda?',exp:''}
+],
+/* ---------------- 5. ISLA DE LA FLAUTA DULCE ---------------- */
+fla:[
+ {id:'l01',t:'mc',q:'¿Qué mano tapa los agujeros de <b>arriba</b> de la flauta (los más cercanos a la boca)?',o:['La mano izquierda','La mano derecha','Cualquiera de las dos','Las dos a la vez'],exp:'La <b>mano izquierda</b> va arriba (pulgar en el agujero 0 y dedos en el 1, 2 y 3). La derecha, abajo (4, 5, 6 y 7).'},
+ {id:'l02',t:'mc',q:'¿Qué dedo tapa el agujero de <b>detrás</b> (el 0)?',o:['El pulgar izquierdo','El pulgar derecho','El meñique izquierdo','El índice derecho'],exp:'El agujero de detrás lo tapa el <b>pulgar izquierdo</b>. El pulgar derecho sujeta la flauta por detrás, más abajo.'},
+ {id:'l03',t:'mc',q:'¿Qué nota se toca con <b>todos</b> los agujeros tapados?',o:['Do grave','Re agudo','Sol','Si'],exp:'Con los 8 agujeros tapados suena la nota más grave: el <b>Do grave</b>. ¡Hay que soplar muy suave!'},
+ {id:'l04',t:'mc',q:'Cuantos <b>más</b> agujeros tapas, el sonido es…',o:['más grave','más agudo','más fuerte','igual'],exp:'Al tapar agujeros, el aire recorre un tubo más largo y el sonido es <b>más grave</b>.'},
+ {id:'l05',t:'mc',q:'¿Qué nota se toca <b>destapando el pulgar</b> y tapando solo el agujero 2?',o:['Re agudo','Do agudo','Si','La'],exp:'Es el <b>Re agudo</b>. El Do agudo es parecido, pero con el pulgar tapado (0 y 2).'},
+ {id:'l06',t:'mc',q:'La flauta dulce es un instrumento de…',o:['viento, como la voz','cuerda, como la guitarra','percusión, como el tambor','teclado, como el piano'],exp:'Suena gracias al aire que soplamos: es de <b>viento</b>, igual que la voz.'},
+ {id:'l07',t:'mc',q:'¿Cómo hay que soplar para que suenen bien las notas <b>graves</b>, como el Do grave?',o:['Muy suave','Muy fuerte','Muy rápido','Sin usar la lengua'],exp:'Las notas graves necesitan un soplo <b>muy suave</b>. Si soplas fuerte, la flauta «chilla».'},
+ {id:'l08',t:'mc',q:'Al tocar, la nota suena con un pitido raro. ¿Qué es lo más probable?',o:['Algún dedo no tapa del todo su agujero','La flauta está desafinada para siempre','Estoy soplando muy suave','He tapado demasiado bien los agujeros'],exp:'Lo más habitual es que un dedo <b>no tape del todo</b> su agujero: hay que taparlo con la yema, sin dejar rendijas.'},
+ {id:'l09',t:'mc',q:'¿Con qué empezamos cada nota para que suene clara?',o:['Con la lengua, diciendo «tu» suavemente','Soplando muy fuerte','Moviendo los dedos muy deprisa','Mordiendo la boquilla'],exp:'Cada nota se empieza con la <b>lengua</b>, como si dijeras «tu» sin voz.'},
+ {id:'l10',t:'mc',q:'En la digitación barroca, ¿qué agujero se deja <b>destapado</b> en el <b>Fa</b>?',o:['El 5','El 4','El 7','El 0'],exp:'Fa (barroca): 0-1-2-3-4 · <b>5 destapado</b> · 6-7 tapados. Es una «horquilla».'},
+ {id:'l11',t:'mc',q:'¿En qué se diferencian el <b>Do agudo</b> y el <b>Re agudo</b>?',o:['En el Re agudo se destapa el pulgar','En el Re agudo se tapan todos los agujeros','En el Do agudo se destapa el agujero 2','No hay diferencia'],exp:'Do agudo: <b>0 y 2</b>. Re agudo: <b>solo el 2</b> (pulgar destapado).'},
+ {id:'l12',t:'mc',q:'¿Cuántos dedos tapan agujeros para tocar un <b>Sol</b>?',o:['4: pulgar, índice, corazón y anular de la mano izquierda','3 de la mano derecha','2: pulgar e índice','Todos'],exp:'Sol: 0-1-2-3, los <b>cuatro dedos de la mano izquierda</b> (con el pulgar).'},
+ {id:'l13',t:'ord',q:'Ordena estas notas de la flauta de la <b>más grave</b> a la <b>más aguda</b>.',items:['Do grave','Mi','Sol','Si','Re agudo'],exp:'Do grave → Mi → Sol → Si → Re agudo. Cuantos menos agujeros tapados, más aguda.'},
+ {id:'l14',t:'multi',q:'Marca <b>todas</b> las notas que se tocan solo con la <b>mano izquierda</b> (la derecha no tapa nada).',o:[['Sol',true],['La',true],['Si',true],['Do agudo',true],['Re agudo',true],['Mi',false],['Do grave',false]],exp:'Sol, La, Si, Do agudo y Re agudo usan solo la mano izquierda. Desde el Fa hacia abajo entra la mano derecha.'},
+ {id:'g61',t:'gen',g:'fing',s:4,q:'Tapa los agujeros para tocar un Sol.',exp:''},
+ {id:'g62',t:'gen',g:'fing',s:5,q:'Tapa los agujeros para tocar un La.',exp:''},
+ {id:'g63',t:'gen',g:'fing',s:6,q:'Tapa los agujeros para tocar un Si.',exp:''},
+ {id:'g64',t:'gen',g:'fing',s:7,q:'Tapa los agujeros para tocar un Do agudo.',exp:''},
+ {id:'g65',t:'gen',g:'fing',s:8,q:'Tapa los agujeros para tocar un Re agudo.',exp:''},
+ {id:'g66',t:'gen',g:'fing',s:3,q:'Tapa los agujeros para tocar un Fa.',exp:''},
+ {id:'g67',t:'gen',g:'fing',s:2,q:'Tapa los agujeros para tocar un Mi.',exp:''},
+ {id:'g68',t:'gen',g:'fing',s:1,q:'Tapa los agujeros para tocar un Re.',exp:''},
+ {id:'g69',t:'gen',g:'fing',s:0,q:'Tapa los agujeros para tocar un Do grave.',exp:''},
+ {id:'g70',t:'gen',g:'fingStaff',q:'Lee la nota y tapa los agujeros.',exp:''},
+ {id:'g71',t:'gen',g:'fingStaff',q:'Lee la nota y tapa los agujeros.',exp:''},
+ {id:'g72',t:'gen',g:'fingRead',q:'¿Qué nota suena con esta digitación?',exp:''},
+ {id:'g73',t:'gen',g:'fingRead',q:'¿Qué nota suena con esta digitación?',exp:''},
+ {id:'g74',t:'gen',g:'fingPick',q:'¿Qué digitación es la correcta?',exp:''},
+ {id:'g75',t:'gen',g:'fingPick',q:'¿Qué digitación es la correcta?',exp:''},
+ {id:'g76',t:'gen',g:'fingMove',q:'Para pasar de una nota a otra, ¿qué dedos mueves?',exp:''},
+ {id:'g77',t:'gen',g:'fingMove',q:'Para pasar de una nota a otra, ¿qué dedos mueves?',exp:''},
+ {id:'g78',t:'gen',g:'fseq',n:3,q:'Pon la digitación de cada nota de la melodía.',exp:''},
+ {id:'la1',t:'gen',g:'audFlUD',m:'aud',q:'Brisa toca dos notas con su flauta: ¿la segunda sube o baja?',exp:''},
+ {id:'la2',t:'gen',g:'audFlSeq',m:'aud',q:'Escucha la melodía de Brisa y elige cuál es.',exp:''},
+ {id:'la3',t:'gen',g:'audFlSeq',m:'aud',q:'Escucha la melodía de Brisa y elige cuál es.',exp:''},
+ {id:'lm1',t:'gen',g:'micNote',m:'mic',q:'Toca con tu flauta la nota que te pide Brisa.',exp:''},
+ {id:'lm2',t:'gen',g:'micNote',m:'mic',q:'Toca con tu flauta la nota que te pide Brisa.',exp:''},
+ {id:'lm3',t:'gen',g:'micNote',m:'mic',q:'Toca con tu flauta la nota que te pide Brisa.',exp:''},
+ {id:'lm4',t:'gen',g:'micStaff',m:'mic',q:'Lee la nota del pentagrama y tócala con tu flauta.',exp:''},
+ {id:'lm5',t:'gen',g:'micStaff',m:'mic',q:'Lee la nota del pentagrama y tócala con tu flauta.',exp:''},
+ {id:'lm6',t:'gen',g:'micSeq',n:3,m:'mic',q:'Toca con tu flauta una melodía de tres notas.',exp:''},
+ {id:'lm7',t:'gen',g:'micSeq',n:4,m:'mic',q:'Toca con tu flauta una melodía de cuatro notas.',exp:''}
+]
+};
+/* La cerradura del cofre (último reto de la travesía final) */
+const LOCK={v:{id:'k01',t:'gen',g:'fseq',n:4,lock:true,q:'La cerradura del cofre: pon la digitación de la melodía.',exp:''},mic:{id:'k02',t:'gen',g:'micSeq',n:4,lock:true,m:'mic',q:'La cerradura del cofre: toca la melodía con tu flauta.',exp:''}};
+
+/* =========================================================
+   GENERADORES DE RETOS
+   ========================================================= */
+const capF=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const optsNum=(v,cands)=>{const c=uniq(cands.filter(x=>x>0&&Math.abs(x-v)>1e-9)).slice(0,3);return [pTxt(v),...shuffle(c).slice(0,3).map(pTxt)]};
+const figRow=items=>`<div class="figrow">${items.map((it,i)=>(i?'<span class="plus">+</span>':'')+`<span class="fg">${figSVG(it[0],it[1])}</span>`).join('')}</div>`;
+const imgOpt=h=>`<span class="oimg">${h}</span>`;
+function melody(n,lo=0,hi=8){let s=R(lo,hi);const out=[s];while(out.length<n){let nx=s+pick([-2,-1,-1,1,1,2]);if(nx<lo||nx>hi||nx===s)continue;out.push(nx);s=nx}return out}
+const GEN={
+ figName(q){const k=pick(FIGK);return {t:'mc',img:`<div class="bigimg">${figSVG(k,false)}</div>`,o:[capF(FIG[k].n),...shuffle(FIGK.filter(x=>x!==k)).slice(0,3).map(x=>capF(FIG[x].n))],
+   exp:`Es una <b>${FIG[k].n}</b>: dura ${pTxt(FIG[k].d)}. ${k==='R'?'No tiene plica (el palito).':k==='B'?'Es blanca por dentro y tiene plica.':k==='N'?'Es negra por dentro y tiene plica, sin corchetes.':k==='C'?'Tiene un corchete (la banderita).':'Tiene dos corchetes.'}`}},
+ silName(q){const k=pick(FIGK);const ok='Silencio de '+FIG[k].n;return {t:'mc',img:`<div class="bigimg">${figSVG(k,true)}</div>`,o:[ok,...shuffle(FIGK.filter(x=>x!==k)).slice(0,3).map(x=>'Silencio de '+FIG[x].n)],
+   exp:`Es el <b>silencio de ${FIG[k].n}</b>: dura ${pTxt(FIG[k].d)}, como su figura. ${k==='R'?'El rectángulo <b>cuelga</b> de la 4.ª línea.':k==='B'?'El rectángulo <b>se apoya</b> sobre la 3.ª línea.':k==='N'?'Parece un rayo o un zigzag.':k==='C'?'Tiene un solo «gancho».':'Tiene dos «ganchos».'}`}},
+ figDur(q){const k=pick(FIGK),rest=Math.random()<.4;const v=FIG[k].d;return {t:'mc',img:`<div class="bigimg">${figSVG(k,rest)}</div>`,o:[pTxt(v),...shuffle(FIGK.filter(x=>x!==k)).slice(0,3).map(x=>pTxt(FIG[x].d))],exp:`${rest?'El silencio de ':'La '}<b>${FIG[k].n}</b> dura <b>${pTxt(v)}</b>.`}},
+ figSum(q){const pool=q.lv===1?['R','B','N']:['R','B','N','C','S'];let items,v;
+   do{const n=q.lv===1?R(2,3):R(3,4);items=Array.from({length:n},()=>[pick(pool),q.lv===3&&Math.random()<.35]);v=items.reduce((a,[k])=>a+FIG[k].d,0)}while(v>9||(q.lv>=2&&!items.some(([k])=>k==='C'||k==='S')));
+   return {t:'mc',q:q.lv===3?'¿Cuántos pulsos suman, contando también los silencios?':'¿Cuántos pulsos suman estas figuras?',img:figRow(items),o:optsNum(v,[v+1,v-1,v+.5,v-.5,v+2,v*2]),
+   exp:items.map(([k,r])=>(r?'silencio de ':'')+FIG[k].n+' ('+pTxt(FIG[k].d).replace(/ pulsos?/,'')+')').join(' + ')+' = <b>'+pTxt(v)+'</b>.'}},
+ figFill(q){const tot=pick([2,3,4]);let items,miss;
+   do{const n=R(1,3);items=Array.from({length:n},()=>[pick(['B','N','C','S']),false]);const s=items.reduce((a,[k])=>a+FIG[k].d,0);miss=tot-s}while(!FIGK.some(k=>FIG[k].d===miss));
+   const mk=FIGK.find(k=>FIG[k].d===miss);
+   return {t:'mc',q:`Este grupo debe durar <b>${pTxt(tot)}</b>. ¿Qué figura falta?`,img:figRow(items).replace(/<\/div>$/,'<span class="plus">+</span><span class="qbox">?</span></div>'),
+   o:[capF(FIG[mk].n),...shuffle(FIGK.filter(k=>k!==mk)).slice(0,3).map(k=>capF(FIG[k].n))],exp:`Ya hay ${pTxt(tot-miss)}; faltan <b>${pTxt(miss)}</b>: una <b>${FIG[mk].n}</b>.`}},
+ figCmp(q){const combos=[['Una blanca',2],['Dos negras',2],['Tres corcheas',1.5],['Una redonda',4],['Cinco negras',5],['Cuatro semicorcheas',1],['Una negra y una corchea',1.5],['Seis corcheas',3],['Una blanca y una corchea',2.5],['Ocho semicorcheas',2],['Tres negras',3],['Una blanca y dos semicorcheas',2.5]];
+   let a,b;do{[a,b]=shuffle(combos)}while(a[1]===b[1]);const big=a[1]>b[1]?a:b,small=big===a?b:a;
+   return {t:'mc',q:`¿Qué dura <b>más</b>: «${a[0].toLowerCase()}» o «${b[0].toLowerCase()}»?`,o:[big[0],small[0],'Duran lo mismo'],exp:`${big[0]}: ${pTxt(big[1])}. ${small[0]}: ${pTxt(small[1])}. Dura más <b>${big[0].toLowerCase()}</b>.`}},
+ grpName(q){const k=pick(GRP);return {t:'mc',img:`<div class="bigimg wide">${grpSVG(k)}</div>`,o:[TK[k].sy,...GRP.filter(x=>x!==k).map(x=>TK[x].sy)],exp:`Es ${TK[k].nm}: se lee <b>${TK[k].sy}</b> y dura 1 pulso.`}},
+ grpPick(q){const k=pick(GRP);return {t:'mc',q:`¿Qué grupo se lee <b>${TK[k].sy}</b>?`,oimg:true,o:[imgOpt(grpSVG(k)),...GRP.filter(x=>x!==k).map(x=>imgOpt(grpSVG(x)))],exp:`<b>${TK[k].sy}</b> es ${TK[k].nm}.`}},
+ ritCount(q){const tk=genRhythm(pick([3,4,5,6]),3);if(Math.random()<.5)tk.splice(R(0,tk.length),0,pick(['B','R','rB']));const v=rDur(tk);
+   return {t:'mc',img:`<div class="bigimg wide">${rhythmSVG(tk)}</div>`,o:optsNum(v,[v+1,v-1,v+2,v-2]),exp:tk.map(k=>pTxt(TK[k].d).replace(/ pulsos?/,'')).join(' + ')+' = <b>'+pTxt(v)+'</b>.'}},
+ ritRead(q){const tk=genRhythm(4,q.lv);const ok=rSyl(tk);const wr=new Set();let tries=0;
+   while(wr.size<3&&tries++<50){const t2=tk.slice();const i=R(0,t2.length-1);const alt=pick(GRP.concat(['N']).filter(x=>x!==t2[i]&&TK[x].d===TK[t2[i]].d));if(alt)t2[i]=alt;else{const j=R(0,t2.length-2);[t2[j],t2[j+1]]=[t2[j+1],t2[j]]}const s=rSyl(t2);if(s!==ok)wr.add(s)}
+   return {t:'mc',img:`<div class="bigimg wide">${rhythmSVG(tk)}</div>`,o:[ok,...wr],exp:`Se lee: <b>${ok}</b>.`}},
+ ritMiss(q){let tk,i;do{tk=genRhythm(4,3);i=R(0,tk.length-1)}while(tk.length<2);const miss=tk[i];const shown=tk.map((k,j)=>j===i?null:k);
+   const okTxt=k=>capF(TK[k].nm)+(TK[k].sy[0]!=='('?` (${TK[k].sy})`:'');
+   const WR=[['Una blanca (TOO)',2],['Un silencio de blanca',2],['Una redonda (TOOOO)',4],['Una corchea sola (TI)',.5],['Una semicorchea sola',.25],['Tres corcheas',1.5],['Dos negras (TA TA)',2]];
+   const wrong=shuffle(WR.filter(w=>w[1]!==TK[miss].d)).slice(0,3).map(w=>w[0]);
+   const parts=shown.map(k=>k?rhythmSVG([k]).replace('<svg','<svg class="rpart"'):'<span class="qbox">?</span>').join('');
+   return {t:'mc',q:`Este ritmo debe durar <b>4 pulsos</b>. ¿Qué puede ir en el hueco?`,img:`<div class="ritparts">${parts}</div>`,o:[okTxt(miss),...wrong],exp:`Hay ${pTxt(4-TK[miss].d)}; faltan <b>${pTxt(TK[miss].d)}</b>. Encaja ${TK[miss].nm}.`}},
+ ritNotes(q){const tk=genRhythm(pick([4,5]),3);const v=rOnsets(tk).length;return {t:'mc',img:`<div class="bigimg wide">${rhythmSVG(tk)}</div>`,o:[String(v),String(v+1),String(v-1),String(v+2)],exp:`Cuenta las cabezas de nota (los silencios no suenan): <b>${v}</b>.`}},
+ tap(q){const tk=genRhythm(4,q.lv,true);return {t:'tap',tk,bpm:q.lv===3?56:60,q:'Toca este ritmo cuando acabe la cuenta de 4. Puedes tocar la pantalla, hacer clic o pulsar la barra espaciadora.',exp:`El ritmo era: <b>${rSyl(tk)}</b>.`}},
+ tapFig(q){let tk;do{tk=[];let l=4;while(l>0){const k=pick(['N','N','B','rN','rB','R'].filter(x=>TK[x].d<=l));tk.push(k);l-=TK[k].d}}while(tk[0][0]==='r'||tk.length<2||rOnsets(tk).length<2);
+   const tk2=tk;return {t:'tap',tk:tk2,bpm:66,q:'Toca este ritmo cuando acabe la cuenta de 4. ¡Las blancas y las redondas duran más: espera antes de la siguiente nota!',exp:`El ritmo era: <b>${rSyl(tk2)}</b>. En los silencios no se toca.`}},
+ audFig(q){const k=pick(['R','B','N']);const d=FIG[k].d;return {t:'aud',play:()=>{for(let b=0;b<6;b++)playNote(0,b*.75,.05,'tock',.15);playNote(523,.75,d*.75-.05,'flute',.2)},q:'Escucha: suena el pulso (tic, tic…) y una nota. ¿Cuántos pulsos dura la nota? ¿Qué figura es?',o:[`${pTxt(d)}: una ${FIG[k].n}`,...['R','B','N','C'].filter(x=>x!==k).slice(0,3).map(x=>`${pTxt(FIG[x].d)}: una ${FIG[x].n}`)],exp:`La nota duraba <b>${pTxt(d)}</b>: es una <b>${FIG[k].n}</b>.`}},
+ audGrp(q){const k=pick(GRP);return {t:'aud',play:()=>playRhythm(['N',k,'N'],60,{pulse:true}),q:'Escucha: TA, un pulso misterioso y TA. ¿Qué grupo suena en el medio?',oimg:true,o:[imgOpt(grpSVG(k)+`<b>${TK[k].sy}</b>`),...GRP.filter(x=>x!==k).map(x=>imgOpt(grpSVG(x)+`<b>${TK[x].sy}</b>`))],exp:`Sonaba <b>${TK[k].sy}</b> (${TK[k].nm}).`}},
+ audRit(q){const tk=genRhythm(4,q.lv,true);const set=[tk];let tries=0;while(set.length<3&&tries++<80){const t2=genRhythm(4,q.lv,true);if(!set.some(x=>rSyl(x)===rSyl(t2)))set.push(t2)}
+   return {t:'aud',play:()=>playRhythm(tk,72,{countIn:true}),q:'Escucha la cuenta de 4 y el ritmo. ¿Cuál ha sonado?',oimg:true,o:set.map(x=>imgOpt(rhythmSVG(x))),exp:`Sonaba: <b>${rSyl(tk)}</b>.`}},
+ audVoice(q){const hi=Math.random()<.5;const m=hi?R(79,84):R(40,45);return {t:'aud',play:()=>playNote(fOf(m),0,1.6,'voice',.22),q:`Escucha esta nota ${hi?'muy aguda':'muy grave'}... ¿Qué voz podría cantarla?`,o:hi?['Una soprano','Un bajo','Un barítono','Un tenor']:['Un bajo','Una soprano','Una mezzosoprano','Un tenor'],exp:hi?'Las notas muy agudas son para la <b>soprano</b>, la voz más aguda de mujer.':'Las notas muy graves son para el <b>bajo</b>, la voz más grave de hombre.'}},
+ audCount(q){const n=R(1,4);const names=['solista','dúo','trío','cuarteto'];const ch=shuffle([0,4,7,12,16]).slice(0,n).sort((a,b)=>a-b);
+   return {t:'aud',play:()=>ch.forEach((c,i)=>playNote(fOf(57+c),i*.7,3-i*.7+.6,'voice',.16)),q:'Las voces entran una a una y luego cantan juntas. ¿Cuántas voces cantan? ¿Cómo se llama el grupo?',o:[`${n}: ${n===1?'una solista':'un '+names[n-1]}`,...[1,2,3,4].filter(x=>x!==n).map(x=>`${x}: ${x===1?'una solista':'un '+names[x-1]}`)],exp:`Cantaban <b>${n}</b> ${n===1?'voz':'voces'}: ${n===1?'una <b>solista</b>':'un <b>'+names[n-1]+'</b>'}.`}},
+ audHiLo(q){const first=Math.random()<.5;const a=R(74,79),b=R(45,52);const seq=first?[a,b]:[b,a];return {t:'aud',play:()=>{playNote(fOf(seq[0]),0,1.1,'voice',.2);playNote(fOf(seq[1]),1.4,1.1,'voice',.2)},q:'Escucha dos voces, una detrás de otra. ¿Cuál es más aguda? ¿De quién podría ser?',o:[first?'La primera: podría ser una soprano':'La segunda: podría ser una soprano',first?'La segunda: podría ser una soprano':'La primera: podría ser una soprano',first?'La primera: podría ser un bajo':'La segunda: podría ser un bajo'],exp:`La ${first?'primera':'segunda'} era mucho más aguda: voz de <b>soprano</b>. La otra, muy grave, de <b>bajo</b>.`}},
+ noteRead(q){const s=R(q.lo,q.hi);const n=nName(s);const where=s===0?'en la línea adicional de abajo':s===12?'en la línea adicional de arriba':s===1?'justo debajo de la 1.ª línea':s===11?'justo encima de la 5.ª línea':(s%2===0?`en la ${(s-2)/2+1}.ª línea`:`en el ${(s-1)/2}.º espacio`);
+   return {t:'mc',img:`<div class="bigimg staff">${staffSVG([{s}],{minW:120})}</div>`,o:[n,...shuffle(NN.filter(x=>x!==n)).slice(0,3)],exp:`Está ${where}: es <b>${n}</b>.`}},
+ notesRead(q){const ss=[R(0,12),R(0,12),R(0,12)];const ok=ss.map(nName).join(' · ');const wr=new Set();while(wr.size<3){const t=ss.map(s=>nName(s+(Math.random()<.5?pick([-1,1,2]):0))).join(' · ');if(t!==ok)wr.add(t)}
+   return {t:'mc',img:`<div class="bigimg staff">${staffSVG(ss.map(s=>({s})),{gap:40})}</div>`,o:[ok,...wr],exp:`Son <b>${ok}</b>.`}},
+ notePos(q){const s=R(1,11);const n=nName(s);return {t:'pos',target:n,q:`Coloca un <b>${n}</b> en el pentagrama.`,hint:'Toca el pentagrama o usa las flechas ▲▼. Recuerda: el Mi va en la 1.ª línea y el Sol en la 2.ª.',exp:`${n} va ${[0,1,2,3,4,5,6,7,8,9,10,11,12].filter(x=>nName(x)===n).map(x=>x===0?'en la línea adicional de abajo':x===12?'en la línea adicional de arriba':x===1?'debajo de la 1.ª línea':x===11?'encima de la 5.ª línea':(x%2===0?`en la ${(x-2)/2+1}.ª línea`:`en el ${(x-1)/2}.º espacio`)).join(' o ')}.`}},
+ notePosLedger(q){const s=pick([0,12]);return {t:'pos',target:nName(s),need:s,q:`Coloca el <b>${s===0?'Do grave':'La agudo'}</b>, que necesita una <b>línea adicional</b> ${s===0?'por debajo':'por encima'} del pentagrama.`,exp:`${s===0?'El Do grave va en la 1.ª línea adicional de abajo.':'El La agudo va en la 1.ª línea adicional de arriba.'}`}},
+ scaleOrd(q){const dir=q.dir||pick([1,-1]);const st=dir>0?R(0,5):R(7,12);const items=Array.from({length:8},(_,i)=>nName(st+dir*i));
+   return {t:'ord',q:`Escribe la escala <b>${dir>0?'ascendente':'descendente'} de ${nName(st)}</b>: toca las notas en orden.`,items,img:`<div class="bigimg staff">${staffSVG([{s:st}],{minW:120})}</div>`,exp:`${dir>0?'Subiendo':'Bajando'} desde ${nName(st)}: <b>${items.join(', ')}</b>. Empieza y acaba por la misma nota.`}},
+ scaleName(q){const dir=pick([1,-1]);const st=dir>0?R(0,5):R(7,12);const ss=Array.from({length:8},(_,i)=>st+dir*i);const n=nName(st);const n2=nName(st+dir);
+   return {t:'mc',img:`<div class="bigimg staff">${staffSVG(ss.map(s=>({s})),{gap:26})}</div>`,o:[`Escala ${dir>0?'ascendente':'descendente'} de ${n}`,`Escala ${dir>0?'descendente':'ascendente'} de ${n}`,`Escala ${dir>0?'ascendente':'descendente'} de ${n2}`,`Escala ${dir>0?'ascendente':'descendente'} de ${nName(st+dir*2)}`],exp:`Empieza y acaba en <b>${n}</b> y va ${dir>0?'subiendo (<b>ascendente</b>)':'bajando (<b>descendente</b>)'}.`}},
+ scaleIs(q){const kind=pick(['ok','end','skip','order']);const dir=pick([1,-1]);const st=dir>0?R(0,5):R(7,12);let ss=Array.from({length:8},(_,i)=>st+dir*i);
+   if(kind==='end')ss=ss.slice(0,7);
+   if(kind==='order'){const i=R(2,5);[ss[i],ss[i+1]]=[ss[i+1],ss[i]]}
+   if(kind==='skip'){ss=Array.from({length:8},(_,i)=>st+dir*i);const i=R(2,5);ss.splice(i,1);}
+   const O={ok:`Sí: es la escala ${dir>0?'ascendente':'descendente'} de ${nName(st)}`,end:'No: no acaba en la misma nota con la que empieza',skip:'No: falta una nota (los sonidos no son sucesivos)',order:'No: hay notas desordenadas'};
+   return {t:'mc',q:'Brisa ha escrito estas notas. ¿Es una escala?',img:`<div class="bigimg staff">${staffSVG(ss.map(s=>({s})),{gap:26})}</div>`,o:[O[kind],...Object.keys(O).filter(k=>k!==kind).map(k=>O[k])],
+   exp:kind==='ok'?`¡Sí! Notas sucesivas y ordenadas, de ${nName(st)} a ${nName(st)}.`:kind==='end'?`Empieza en ${nName(st)} pero acaba en ${nName(ss[ss.length-1])}: <b>no es una escala</b> completa.`:kind==='skip'?'Se salta una nota: los sonidos no son <b>sucesivos</b>.':'Dos notas están cambiadas de sitio: no están <b>ordenadas</b>.'}},
+ higher(q){let a,b;do{a=R(0,12);b=R(0,12)}while(Math.abs(a-b)<1);const hi=a>b?'La primera':'La segunda';
+   return {t:'mc',img:`<div class="bigimg staff">${staffSVG([{s:a,lab:'1.ª'},{s:b,lab:'2.ª'}],{gap:50})}</div>`,o:[`${hi} (${nName(Math.max(a,b))})`,`${hi==='La primera'?'La segunda':'La primera'} (${nName(Math.min(a,b))})`,'Las dos son igual de agudas'],exp:`Cuanto más arriba está una nota en el pentagrama, más aguda es: <b>${nName(Math.max(a,b))}</b>.`}},
+ audUD(q){const dir=pick([1,-1]);const st=dir>0?R(0,3):R(7,9);const ss=Array.from({length:8},(_,i)=>st+dir*i);return {t:'aud',play:()=>playSeq(ss,'piano',.4,.38),o:dir>0?['Sube: es una escala ascendente','Baja: es una escala descendente']:['Baja: es una escala descendente','Sube: es una escala ascendente'],exp:`La escala ${dir>0?'subía de grave a agudo: <b>ascendente</b>':'bajaba de agudo a grave: <b>descendente</b>'}.`}},
+ audStop(q){const n=R(3,8);const ss=Array.from({length:n},(_,i)=>i);return {t:'aud',play:()=>playSeq(ss,'voice',.5,.45),q:'Brisa canta la escala de Do subiendo (Do, Re, Mi…) y se para. ¿En qué nota se para?',o:[nName(n-1),nName(n),nName(n-2),nName(n+1)],exp:`Cantó ${n} notas: ${ss.map(nName).join(', ')}. Se paró en <b>${nName(n-1)}</b>.`}},
+ audHigh2(q){let a,b;do{a=R(0,12);b=R(0,12)}while(Math.abs(a-b)<2);return {t:'aud',play:()=>playSeq([a,b],'piano',.8,.7),o:a>b?['La primera','La segunda']:['La segunda','La primera'],exp:`La ${a>b?'primera':'segunda'} nota era más aguda.`}},
+ fing(q){return {t:'fing',s:q.s,q:`Tapa los agujeros para tocar un <b>${flName(q.s)}</b>.`,exp:`${flName(q.s)}: ${fingTxt(q.s)}.`}},
+ fingStaff(q){const s=R(0,8);return {t:'fing',s,staff:true,q:'¿Qué nota es? Tapa los agujeros para tocarla.',img:`<div class="bigimg staff sm">${staffSVG([{s}],{minW:110})}</div>`,exp:`Es <b>${flName(s)}</b>: ${fingTxt(s)}.`}},
+ fingRead(q){const s=R(0,8);return {t:'mc',img:`<div class="bigimg fing">${fingSmall(fingArr(s))}</div>`,o:[flName(s),...shuffle(FL.filter(x=>x!==s&&Math.abs(x-s)<=3)).slice(0,3).map(flName)],exp:`${fingTxt(s)}: es <b>${flName(s)}</b>.`}},
+ fingPick(q){const s=R(0,8);const others=shuffle(FL.filter(x=>x!==s)).slice(0,3);return {t:'mc',q:`¿Con qué digitación se toca <b>${flName(s)}</b>?`,oimg:true,o:[s,...others].map(x=>imgOpt(fingSmall(fingArr(x)))),exp:`${flName(s)}: ${fingTxt(s)}.`}},
+ fingMove(q){const pairs=[[4,5],[5,6],[6,7],[7,8],[3,4],[2,3],[1,2],[0,1],[5,4],[6,5],[7,6],[8,7],[4,6],[6,4]];const [a,b]=pick(pairs);
+   const desc=(a,b)=>{const lift=[],put=[];for(let h=0;h<8;h++){const A=FING[a].includes(h),B=FING[b].includes(h);if(A&&!B)lift.push(h);if(!A&&B)put.push(h)}return [lift,put]};
+   const txt=([l,p])=>[l.length?'levantas '+l.map(h=>'el '+HOLEF[h].replace(/ \(.*\)/,'')+' ('+h+')').join(' y '):'',p.length?'tapas '+p.map(h=>'el '+HOLEF[h].replace(/ \(.*\)/,'')+' ('+h+')').join(' y '):''].filter(Boolean).join(' y ');
+   const ok=txt(desc(a,b));const wr=new Set();FL.forEach(x=>{if(x!==b&&x!==a){const t=txt(desc(a,x));if(t&&t!==ok)wr.add(t)}});
+   return {t:'mc',q:`Estás tocando <b>${flName(a)}</b> y quieres pasar a <b>${flName(b)}</b>. ¿Qué haces?`,img:`<div class="pairimg"><div>${fingSmall(fingArr(a))}<p>${flName(a)}</p></div><span class="plus">→</span><div class="hid">${fingSmall([0,0,0,0,0,0,0,0].map(()=>false)).replace(/fill="#fff"/g,'fill="#eee"')}<p>${flName(b)}</p></div></div>`,o:[capF(ok),...shuffle([...wr]).slice(0,3).map(capF)],exp:`${flName(a)}: ${fingTxt(a)}. ${flName(b)}: ${fingTxt(b)}. Por tanto, <b>${ok}</b>.`}},
+ fseq(q){const ss=q.lock?pick([[6,5,4,5],[4,5,6,4],[6,5,6,4],[7,6,5,4],[8,7,6,5],[2,3,4,5],[4,6,5,7]]):melody(q.n,0,8);
+   return {t:'fseq',ss,img:`<div class="bigimg staff">${staffSVG(ss.map(s=>({s})),{gap:44})}</div>`,q:q.lock?'¡La cerradura del cofre tiene forma de flauta! Lee la melodía y pon la digitación de cada nota.':'Lee la melodía y pon la digitación de cada nota (toca los agujeros).',exp:ss.map(s=>`${flName(s)}: ${FING[s].join('-')}`).join(' · ')}},
+ audFlUD(q){let a,b;do{a=R(0,8);b=R(0,8)}while(a===b);return {t:'aud',play:()=>playSeq([a,b],'flute',.9,.8,12),o:b>a?['Sube: la segunda es más aguda','Baja: la segunda es más grave']:['Baja: la segunda es más grave','Sube: la segunda es más aguda'],exp:`Brisa tocó <b>${flName(a)}</b> y luego <b>${flName(b)}</b>: ${b>a?'subió':'bajó'}.`}},
+ audFlSeq(q){const m=melody(3,2,8);const set=[m];let tries=0;while(set.length<3&&tries++<60){const m2=melody(3,2,8);if(!set.some(x=>x.join()===m2.join()))set.push(m2)}
+   return {t:'aud',play:()=>playSeq(m,'flute',.7,.6,12),oimg:true,o:set.map(x=>imgOpt(staffSVG(x.map(s=>({s,lab:flName(s).replace(' agudo',"'").replace(' grave','')})),{gap:38}))),exp:`Brisa tocó: <b>${m.map(flName).join(', ')}</b>.`}},
+ micNote(q){const s=R(0,8);return {t:'mic',ss:[s],q:`Coge tu flauta y toca un <b>${flName(s)}</b>.`,exp:`${flName(s)}: ${fingTxt(s)}.`}},
+ micStaff(q){const s=R(0,8);return {t:'mic',ss:[s],q:'Lee la nota y tócala con tu flauta.',img:`<div class="bigimg staff sm">${staffSVG([{s}],{minW:110})}</div>`,exp:`Era <b>${flName(s)}</b>: ${fingTxt(s)}.`}},
+ micSeq(q){const ss=q.lock?pick([[6,5,4,5],[4,5,6,4],[7,6,5,4],[8,7,6,5],[4,6,5,7],[2,3,4,5]]):melody(q.n,q.n>3?2:4,8);
+   return {t:'mic',ss,img:`<div class="bigimg staff">${staffSVG(ss.map(s=>({s})),{gap:44})}</div>`,q:q.lock?'¡La cerradura del cofre se abre con música! Toca esta melodía con tu flauta, nota a nota.':'Toca esta melodía con tu flauta, nota a nota.',exp:'La melodía era: <b>'+ss.map(flName).join(', ')+'</b>.'}}
+};
+
+/* =========================================================
+   ISLAS Y TESOROS
+   ========================================================= */
+const ZONES=[
+ {id:'fig',name:'Isla de las Figuras',topic:'Redonda, blanca, negra, corchea, semicorchea y sus silencios',tname:'Reloj de arena de los pulsos'},
+ {id:'rit',name:'Isla de los Ritmos',topic:'TI-TI, TI-RI-TI-RI, TI-TIRI y TIRI-TI. ¡A tocar ritmos!',tname:'Tambor de la tripulación'},
+ {id:'voz',name:'Isla de las Voces',topic:'La voz, los coros y el rango vocal',tname:'Caracola cantora'},
+ {id:'esc',name:'Isla del Pentagrama',topic:'Notas, líneas adicionales y escalas ascendentes y descendentes',tname:'Catalejo del pentagrama'},
+ {id:'fla',name:'Isla de la Flauta',topic:'Digitación barroca: del Do grave al Re agudo',tname:'Flauta de nácar'},
+ {id:'boss',name:'El Cofre del Tesoro',topic:'Retos de las cinco islas mezclados y la cerradura musical. ¡Solo tienes 3 vidas!',tname:'Cofre del tesoro'}
+];
+const BIO={
+ fig:'Mide los pulsos como un reloj: TOOOO para la redonda, TOO para la blanca, TA para la negra… El pulso es como el latido del corazón de la música: regular y constante.',
+ rit:'Con un tambor puedes tocar cualquier ritmo: TI-TI, TI-RI-TI-RI, TI-TIRI o TIRI-TI. Todos esos grupos duran lo mismo: un pulso.',
+ voz:'Si acercas una caracola al oído, parece que suena el mar. Pero el mejor instrumento lo llevas contigo: tu voz, un instrumento de viento que usa el aire de tus pulmones.',
+ esc:'«Penta» significa «cinco» en griego: el pentagrama tiene cinco líneas y cuatro espacios. Con las líneas adicionales, este catalejo alcanza a ver las notas muy agudas y muy graves.',
+ fla:'Las flautas están entre los instrumentos más antiguos que se conocen: en la cueva de Hohle Fels (Alemania) apareció una flauta de hueso de hace más de 35.000 años.',
+ boss:'¡Lo has conseguido, {N}! Has navegado por las cinco islas musicales y has abierto el cofre con tu flauta. Dentro hay algo muy valioso: todo lo que has aprendido.'
+};
+const SRC={fla:'Fuente: Conard, Malina y Münzel, «New flutes document the earliest musical tradition in southwestern Germany», <i>Nature</i> (2009).'};
+const RANKS=[[0,'Grumete'],[300,'{Marinera|Marinero} musical'],[800,'Contramaestre del ritmo'],[1500,'{Capitana|Capitán} de la música'],[2400,'Leyenda de los siete mares musicales']];
+
+/* =========================================================
+   ESTADO (se guarda solo en este navegador)
+   ========================================================= */
+const KEY='musica-recurso-01-v1';
+const ZID=ZONES.map(z=>z.id);
+const QZ=ZID.filter(k=>k!=='boss');
+const ROUND=8,BOSSN=9,PASS=5;
+const DEF={name:'',gen:'',coins:0,stars:Object.fromEntries(ZID.map(k=>[k,0])),found:{},seen:Object.fromEntries(QZ.map(k=>[k,[]])),sound:true,modes:{tap:true,aud:true,mic:false}};
+const clone=o=>JSON.parse(JSON.stringify(o));
+let S=(()=>{try{const v=JSON.parse(localStorage.getItem(KEY));if(!v)return clone(DEF);return {...clone(DEF),...v,stars:{...DEF.stars,...(v.stars||{})},found:{...(v.found||{})},seen:{...clone(DEF.seen),...(v.seen||{})},modes:{...DEF.modes,...(v.modes||{})}}}catch(e){return clone(DEF)}})();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let G=null;
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NM=()=>esc(S.name||'');
+const g=(a,o)=>S.gen==='o'?o:a;
+const zone=id=>ZONES.find(z=>z.id===id);
+const RM=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function personal(s){return String(s).replace(/\{N\}/g,NM()).replace(/\{([^{}|]*)\|([^{}|]*)\}/g,(m,a,b)=>g(a,b))}
+const rank=()=>{let r=RANKS[0][1];RANKS.forEach(([n,t])=>{if(S.coins>=n)r=t});return personal(r)};
+const allDone=()=>QZ.every(k=>S.stars[k]>0);
+const modeOk=q=>!q.m||q.m==='v'||!!S.modes[q.m];
+const elig=id=>BANK[id].filter(modeOk);
+const unseen=id=>elig(id).filter(q=>!S.seen[id].includes(q.id)).length;
+const MODEN={tap:'ritmos con toques',aud:'retos de escuchar',mic:'tocar con tu flauta'};
+const modesTxt=()=>['ver y pensar'].concat(['tap','aud','mic'].filter(k=>S.modes[k]).map(k=>MODEN[k])).join(', ');
+
+/* =========================================================
+   CABECERA
+   ========================================================= */
+function header(){
+  $('#brand').innerHTML=`<span class="bi">${ART.ship()}</span><span>La Travesía de las Islas Musicales</span>`;
+  $('#coins').textContent=S.coins;$('#coinIco').innerHTML=ART.coin();
+  $('#soundBtn').innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#1fa58f" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/>${S.sound?`<path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>`:'<path d="M16 9l5 6M21 9l-5 6" stroke="#d93d5e" stroke-width="2" stroke-linecap="round"/>'}</svg>`;$('#soundBtn').setAttribute('aria-pressed',S.sound);$('#soundBtn').title=S.sound?'Efectos de sonido activados':'Efectos de sonido desactivados';
+  const inGame=!!(S.name&&S.gen);$('#mapBtn').hidden=!inGame;$('#bookBtn').hidden=!inGame;$('#atlasBtn').hidden=!inGame;
+}
+function bump(){const p=$('#coins').parentElement;p.classList.remove('bump');void p.offsetWidth;p.classList.add('bump')}
+
+/* =========================================================
+   TIPOS DE RETOS (se eligen al escribir el nombre y se pueden cambiar en el mapa)
+   ========================================================= */
+function modesFieldset(){
+  return `<fieldset class="modes"><legend>¿Qué tipos de retos quieres?</legend>
+   <label class="mode on"><input type="checkbox" checked disabled><span><b>Ver y pensar</b><small>Figuras, pentagramas, digitaciones… (siempre incluidos)</small></span></label>
+   <label class="mode"><input type="checkbox" name="mtap" ${S.modes.tap?'checked':''}><span><b>Ritmos con toques</b><small>Toca el ritmo en la pantalla, con un clic del ratón o con la barra espaciadora. No necesitan sonido.</small></span></label>
+   <label class="mode"><input type="checkbox" name="maud" ${S.modes.aud?'checked':''}><span><b>Retos de escuchar</b><small>Notas, voces y ritmos para reconocer de oído. Necesitan altavoces o auriculares.</small></span></label>
+   <label class="mode"><input type="checkbox" name="mmic" ${S.modes.mic?'checked':''}><span><b>Tocar con tu flauta</b><small>Brisa escucha tu flauta dulce por el micrófono. El navegador pedirá permiso; el sonido no se graba ni se envía a ningún sitio.</small></span></label>
+  </fieldset>`;
+}
+function readModes(root){const c=n=>!!root.querySelector(`input[name="${n}"]`).checked;S.modes={tap:c('mtap'),aud:c('maud'),mic:c('mmic')}}
+function modesDialog(){
+  showOv(`<form id="modesForm">${modesFieldset()}<div class="center"><button class="btn ghost" type="button" id="mCancel">Cancelar</button><button class="btn" type="submit">Guardar</button></div></form>`,true);
+  $('#mCancel').onclick=hideOv;
+  $('#modesForm').onsubmit=e=>{e.preventDefault();readModes($('#modesForm'));save();hideOv();map();toast('Tipos de retos: '+modesTxt()+'.')};
+}
+
+/* =========================================================
+   BIENVENIDA
+   ========================================================= */
+function welcome(){
+  G=null;header();
+  $('#app').innerHTML=`<section class="welcome">
+   <div class="w-scene">${sceneSVG()}</div>
+   <h1>La Travesía de las Islas Musicales</h1>
+   <p class="lead">Sube a bordo de «La Clave de Sol». Brisa, la dragoncita grumete, te guiará por cinco islas llenas de figuras, ritmos, voces, escalas y notas de flauta. Al final te espera un cofre que solo se abre con música.</p>
+   <form class="namebox" id="nameForm" autocomplete="off">
+     <label for="nameIn">¿Cómo te llamas?</label>
+     <div class="nrow"><input id="nameIn" maxlength="20" value="${esc(S.name)}" placeholder="Escribe tu nombre" required></div>
+     <fieldset class="gen"><legend>En el barco te llamaremos…</legend>
+       <div class="gen-row">
+         <label><input type="radio" name="gen" value="a" ${S.gen==='a'?'checked':''}><span>Capitana</span></label>
+         <label><input type="radio" name="gen" value="o" ${S.gen==='o'?'checked':''}><span>Capitán</span></label>
+       </div></fieldset>
+     ${modesFieldset()}
+     <div class="center"><button class="btn" type="submit">¡Zarpamos!</button></div>
+     <p class="note" id="nameErr" role="alert"></p>
+   </form>
+   <p class="note">Tu progreso se guarda solo en este navegador y en este dispositivo.</p>
+  </section>`;
+  const f=$('#nameForm');if(!matchMedia('(pointer:coarse)').matches)setTimeout(()=>$('#nameIn').focus(),50);
+  f.onsubmit=e=>{e.preventDefault();const v=$('#nameIn').value.trim().replace(/\s+/g,' ');if(!v){$('#nameErr').textContent='Escribe tu nombre para empezar.';$('#nameIn').focus();return}
+    const r=f.querySelector('input[name="gen"]:checked');if(!r){$('#nameErr').textContent='Elige «Capitana» o «Capitán».';return}
+    readModes(f);const isNew=!S.name;S.name=v.charAt(0).toUpperCase()+v.slice(1);S.gen=r.value;save();getAC();sfx.wave();header();map(isNew)};
+}
+
+/* =========================================================
+   MAPA DE LAS ISLAS
+   ========================================================= */
+function map(first){
+  G=null;micRelease();header();$('#mapBtn').hidden=true;
+  const total=ZID.reduce((a,k)=>a+S.stars[k],0);const open=allDone();
+  const nextZ=ZONES.find(z=>z.id!=='boss'&&!S.stars[z.id]);
+  const msg=first?`¡Hola, ${NM()}! Soy <b>Brisa</b>, la grumete de este barco. En cada isla te esperan <b>8 retos</b>. Con <b>5 aciertos</b> consigues su tesoro; con 7, tres estrellas. Si te atascas, abre el <b>Cuaderno de bitácora</b>. ¡Los retos no se repiten hasta que los hayas visto todos!`
+   :S.stars.boss?`¡${g('Capitana','Capitán')} ${NM()}, has abierto el Cofre del Tesoro! Puedes volver a cualquier isla a por las tres estrellas: siempre hay retos nuevos.`
+   :open?`¡Tienes los cinco tesoros! Ya puedes navegar hasta <b>el Cofre del Tesoro</b>: mezcla retos de todas las islas, tienes <b>3 vidas</b> y al final hay que abrir la cerradura musical.`
+   :`Rango: <b>${rank()}</b>. Estrellas: ${total} de ${ZID.length*3}. ${nextZ?'Te propongo la <b>'+nextZ.name+'</b>.':''}`;
+  $('#app').innerHTML=`<section>
+   <div class="maphead"><div><h1>${first?g('¡Bienvenida a bordo!','¡Bienvenido a bordo!'):NM()+', elige una isla'}</h1></div>
+     <button class="linkb" id="chgName" type="button">¿No eres ${NM()}? Cambiar nombre</button></div>
+   <div class="bench"><div class="speech">${msg}</div><div class="bench-art">${ART.brisa()}</div></div>
+   <p class="modeline">Tipos de retos: <b>${modesTxt()}</b>. <button class="linkb" id="modesBtn" type="button">Cambiar</button>${S.modes.mic?' · <button class="linkb" id="micTest" type="button">Probar el micrófono</button>':''}</p>
+   <div class="slides">${ZONES.map((z,i)=>{const lock=z.id==='boss'&&!open;const st=S.stars[z.id];
+     return `<article class="slide ${lock?'locked':''} ${z.id==='boss'?'boss':''}">
+      <div class="lens">${isleSVG(z.id)}${lock?`<span class="lk">${ART.lock()}</span>`:''}</div>
+      <div class="s-body"><span class="s-num">${z.id==='boss'?'Destino final':'Isla '+(i+1)}</span><h3>${z.name}</h3><p>${z.topic}</p>
+       <div class="s-foot"><span class="stars" aria-label="${st} de 3 estrellas">${[0,1,2].map(k=>ART.star(k<st)).join('')}</span>
+       ${z.id==='boss'?'':`<span class="left">${unseen(z.id)} retos nuevos</span>`}
+       <button class="btn sm" type="button" data-z="${z.id}" ${lock?'aria-disabled="true"':''}>${lock?'Bloqueada':st?'Otra ronda':'Navegar'}</button></div></div></article>`}).join('')}</div>
+   <div class="repbar"><button class="btn ghost" id="repBtn" type="button">Informe para tu familia o tu profe</button></div>
+  </section>`;
+  $$('[data-z]').forEach(b=>b.onclick=()=>{const id=b.dataset.z;if(id==='boss'&&!open){toast('El Cofre del Tesoro se abre cuando consigas los cinco tesoros.');return}sfx.tap();start(id)});
+  $('#chgName').onclick=()=>welcome();
+  $('#modesBtn').onclick=modesDialog;
+  const mt=$('#micTest');if(mt)mt.onclick=micTest;
+  $('#repBtn').onclick=()=>{gcRep('abierto');repOpen()};
+}
+
+/* =========================================================
+   RONDAS
+   ========================================================= */
+function takeFrom(id,n,allowReset){
+  const el=elig(id);const fresh=q=>!S.seen[id].includes(q.id);
+  const freshN=el.filter(fresh).length;let out=[];
+  const take=(cands,k)=>{cands=shuffle(cands.filter(q=>!out.includes(q)));const t=cands.filter(fresh).concat(cands.filter(q=>!fresh(q))).slice(0,Math.max(0,k));out=out.concat(t)};
+  ['tap','aud','mic'].forEach(m=>{if(S.modes[m]){const c=el.filter(q=>q.m===m);if(c.length)take(c,Math.min(n>=8?2:1,c.length))}});
+  take(el,n-out.length);
+  if(freshN<n&&allowReset){S.seen[id]=[];save();G&&(G.reshuffled=true)}
+  return shuffle(out).map(q=>({...q,zone:id}));
+}
+function spread(qs){
+  const out=[];let rest=qs.slice();
+  const ty=q=>q.m||q.g||q.t;
+  while(rest.length){const last=out.length?ty(out[out.length-1]):null;let i=rest.findIndex(q=>ty(q)!==last);if(i<0)i=0;out.push(rest.splice(i,1)[0])}
+  return out;
+}
+function prep(q){
+  q=clone(q);
+  if(q.t==='gen'){const tpl=q.q;const gq=GEN[q.g](q);q={...q,...gq,tpl};if(!gq.q)q.q=tpl}
+  if(q.t==='mc'||q.t==='aud'){q._o=shuffle(q.o.map((t,i)=>({t,ok:i===0})))}
+  if(q.t==='multi'){q._o=shuffle(q.o.map(([t,ok])=>({t,ok})))}
+  if(q.t==='cls'){q._it=shuffle(q.items)}
+  if(q.t==='ord'){let s;do{s=shuffle(q.items)}while(s.every((x,i)=>x===q.items[i]));q._src=s;q._dst=[]}
+  if(q.t==='pos'){q._s=null}
+  if(q.t==='fing'){q._a=Array(8).fill(false)}
+  if(q.t==='fseq'){q._a=q.ss.map(()=>Array(8).fill(false))}
+  return q;
+}
+/* GEN usa funciones: clone() las pierde, así que se generan después */
+function prepRaw(q){const base={...q};delete base.play;const p=prep(base);return p}
+function start(id){
+  micRelease();
+  G={id,z:zone(id),i:0,correct:0,streak:0,best:0,gained:0,res:[],hearts:id==='boss'?3:0,done:false,noMic:false};
+  let qs;
+  if(id==='boss'){const zs=shuffle(QZ).concat(shuffle(QZ).slice(0,BOSSN-QZ.length));const cnt={};zs.forEach(z=>cnt[z]=(cnt[z]||0)+1);qs=[];Object.keys(cnt).forEach(z=>qs=qs.concat(takeFrom(z,cnt[z],false).map(q=>({...q,zone:z}))));qs=spread(shuffle(qs).slice(0,BOSSN));qs.push({...(S.modes.mic?LOCK.mic:LOCK.v),zone:'fla'})}
+  else qs=spread(takeFrom(id,ROUND,true));
+  G.qs=qs.map(prepRaw);
+  if(G.reshuffled)setTimeout(()=>toast('¡Has visto todos los retos de esta isla! Brisa los ha barajado de nuevo.'),500);
+  $('#mapBtn').hidden=false;showQ();
+}
+function progressBar(){return `<div class="prog" aria-label="Progreso: reto ${G.i+1} de ${G.qs.length}">${G.qs.map((_,k)=>`<span class="pp ${G.res[k]===true?'ok':G.res[k]===false?'ko':k===G.i?'cur':''}"></span>`).join('')}</div>`}
+const TAGS={mc:'Elige la respuesta',multi:'Marca todas las correctas',cls:'Clasifica',ord:'Ordena',pos:'Pentagrama',fing:'Flauta dulce',fseq:'Flauta dulce',tap:'Ritmo con toques',aud:'Escucha',mic:'Toca con tu flauta'};
+/* si el micrófono no está disponible: reto equivalente sin micrófono */
+function micFallback(q){
+  const nq=q.ss.length===1?{...q,t:'fing',s:q.ss[0],m:'v',q:q.img?'¿Qué nota es? Tapa los agujeros para tocarla.':`Tapa los agujeros para tocar un <b>${flName(q.ss[0])}</b>.`,exp:`${flName(q.ss[0])}: ${fingTxt(q.ss[0])}.`}
+    :{...q,t:'fseq',m:'v',q:'Lee la melodía y pon la digitación de cada nota.',exp:q.ss.map(s=>`${flName(s)}: ${FING[s].join('-')}`).join(' · ')};
+  if(nq.t==='fing')nq._a=Array(8).fill(false);else nq._a=nq.ss.map(()=>Array(8).fill(false));
+  return nq;
+}
+function showQ(){
+  let q=G.qs[G.i];
+  if(q.t==='mic'&&G.noMic){q=G.qs[G.i]=micFallback(q)}
+  const z=G.z;const zz=zone(q.zone);G.done=false;G.hint=false;
+  $('#app').innerHTML=`<section class="play">
+   <div class="playhead"><div class="ph-l"><span class="ph-ico">${isleSVG(z.id)}</span><div><h1>${z.name}</h1><p>Reto ${G.i+1} de ${G.qs.length}${G.streak>=2?`<span class="streak">Racha: ${G.streak}</span>`:''}</p></div></div>
+    ${G.id==='boss'?`<div class="hearts" aria-label="${G.hearts} vidas">${[0,1,2].map(k=>ART.heart(k<G.hearts)).join('')}</div>`:''}</div>
+   ${progressBar()}
+   <article class="qcard" id="qcard">
+    <p class="qk">${G.id==='boss'&&!q.lock?esc(zz.name)+' · ':''}${q.lock?'La cerradura del cofre':TAGS[q.t]}</p>
+    ${body(q)}
+    <div class="hintbox" id="hintbox" hidden></div>
+    <div class="fb" id="fb" role="status" aria-live="polite"></div>
+    <div class="acts"><button class="btn ghost" id="hintBtn" type="button">Pista</button><button class="btn" id="checkBtn" type="button" ${q.t==='tap'||q.t==='mic'?'hidden':''}>Comprobar</button></div>
+   </article></section>`;
+  wire(q);
+  $('#hintBtn').onclick=()=>{const h=$('#hintbox');h.hidden=false;G.hint=true;h.innerHTML=`<b>Pista de Brisa:</b> ${q.hint||defHint(q)} <span class="note">(Con pista, este reto vale 5 doblones.)</span>`;$('#hintBtn').disabled=true};
+  $('#checkBtn').onclick=check;
+}
+function defHint(q){
+  const tab=TABN[q.zone];
+  if(q.t==='fing'||q.t==='fseq')return 'Toca cada agujero para taparlo (se pone oscuro) o destaparlo. El 0 es el del pulgar, por detrás. Cuantos más agujeros tapados, más grave. Mira la tabla de digitaciones en la pestaña «Flauta» del Cuaderno de bitácora.';
+  if(q.t==='tap')return 'Pulsa «Ver y escuchar el ejemplo» antes de empezar. Di las sílabas en voz baja (TA, TI-TI…) mientras tocas. En los silencios, no toques.';
+  if(q.t==='mic')return 'Tapa bien los agujeros con la yema de los dedos, sopla suave y empieza cada nota con la lengua («tu»). Mantén cada nota un segundo.';
+  if(q.t==='pos')return 'Las notas van en las líneas y en los espacios, de abajo arriba: Mi (1.ª línea), Fa, Sol (2.ª línea), La, Si (3.ª línea), Do, Re (4.ª línea), Mi, Fa (5.ª línea).';
+  if(q.t==='aud')return 'Puedes escuchar tantas veces como quieras. Cierra los ojos y escucha con atención.';
+  if(q.t==='ord')return 'Toca las tarjetas en orden. Si te equivocas, toca una tarjeta de abajo para devolverla.';
+  return `Repasa la pestaña «${tab}» del Cuaderno de bitácora (botón «Bitácora», arriba).`;
+}
+
+/* ---------- cuerpo de cada tipo de reto ---------- */
+function optList(q,multi){return `<div class="opts ${multi?'multi':''} ${q.oimg?'imgs':''}" role="${multi?'group':'radiogroup'}">${q._o.map((o,j)=>`<button type="button" class="opt" role="${multi?'checkbox':'radio'}" aria-checked="false" data-j="${j}"><span class="bx" aria-hidden="true"></span><span class="ot">${personal(o.t)}</span></button>`).join('')}</div>`}
+const PLAYBTN=`<div class="center playrow"><button class="btn play" id="playBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg> Escuchar</button></div>`;
+function body(q){
+  const img=q.img||'';
+  if(q.t==='mc')return `${img}<div class="qq">${personal(q.q)}</div>${optList(q,false)}`;
+  if(q.t==='multi')return `${img}<div class="qq">${personal(q.q)}</div>${optList(q,true)}`;
+  if(q.t==='aud')return `<div class="qq">${q.q}</div>${PLAYBTN}${optList(q,false)}`;
+  if(q.t==='cls')return `<div class="qq">${personal(q.q)}</div><div class="cls">${q._it.map(([t],r)=>`<div class="crow" data-r="${r}"><span class="it">${t}</span><span class="bins" role="radiogroup" aria-label="${esc(t)}">${q.b.map((b,k)=>`<button type="button" class="bin" aria-pressed="false" data-k="${k}">${b}</button>`).join('')}</span><span class="sol"></span></div>`).join('')}</div>`;
+  if(q.t==='ord')return `${img}<div class="qq">${personal(q.q)}</div><div class="ordw"><div><p class="ord-lab">Tarjetas (toca en orden):</p><div class="ord-src" id="ordSrc"></div></div><div><p class="ord-lab">Tu orden:</p><div class="ord-dst" id="ordDst"></div></div></div>`;
+  if(q.t==='pos')return `<div class="qq">${q.q}</div><div class="posw"><div class="posstaff" id="posStaff"></div><div class="posbtns"><button class="btn ghost sm" id="posUp" type="button" aria-label="Subir la nota">▲ Subir</button><button class="btn ghost sm" id="posDn" type="button" aria-label="Bajar la nota">▼ Bajar</button></div></div>`;
+  if(q.t==='fing')return `<div class="fingw"><div class="fbig" id="fBig"></div><div class="fside">${img}<div class="qq">${q.q}</div><p class="note">Toca los agujeros para taparlos (oscuros) o destaparlos (blancos). El agujero 0 está detrás y se tapa con el pulgar izquierdo.</p><p class="fstate" id="fCount"></p></div></div>`;
+  if(q.t==='fseq')return `${img}<div class="qq">${q.q}</div><div class="fseqw">${q.ss.map((s,i)=>`<div class="fsq" data-i="${i}"><p class="fsn">Nota ${i+1}</p><div class="fsd" id="fsd${i}"></div><p class="sol"></p></div>`).join('')}</div>`;
+  if(q.t==='tap')return `<div class="qq">${q.q}</div><div class="rbox" id="rbox">${rhythmSVG(q.tk,{beats:true})}</div>
+   <div class="tapw"><div class="tapctl"><button class="btn ghost" id="exBtn" type="button">Ver${S.sound?' y escuchar':''} el ejemplo</button><button class="btn" id="goBtn" type="button">¡Empezar!</button></div>
+   <button class="tappad" id="tapPad" type="button" aria-label="Zona para tocar el ritmo" disabled><span id="padTxt">Pulsa «¡Empezar!». Después de la cuenta de 4, toca aquí (o pulsa la barra espaciadora).</span></button>
+   <div id="tapRes"></div></div>`;
+  if(q.t==='mic')return `${img}<div class="qq">${q.q}</div>
+   <div class="micw2"><div class="micchips" id="micChips">${q.ss.map((s,i)=>`<span class="mchip" data-i="${i}">${q.img?'Nota '+(i+1):flName(s)}</span>`).join('')}</div>
+   <div class="micpanel"><div class="micmeter"><i id="micLvl"></i></div><p class="micnow" id="micNow">Micrófono apagado</p></div>
+   <div class="center"><button class="btn" id="micGo" type="button">Escuchar mi flauta</button><button class="linkb" id="micNo" type="button">No tengo la flauta aquí o el micrófono no funciona</button></div></div>`;
+  return '';
+}
+function wire(q){
+  $$('#qcard .opts').forEach(gp=>{const multi=gp.classList.contains('multi');gp.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(G.done)return;
+    if(multi)b.setAttribute('aria-checked',b.getAttribute('aria-checked')==='true'?'false':'true');
+    else{gp.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-checked','false'));b.setAttribute('aria-checked','true')}sfx.tap()})});
+  $$('#qcard .crow').forEach(row=>row.querySelectorAll('.bin').forEach(b=>b.onclick=()=>{if(G.done)return;row.querySelectorAll('.bin').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');sfx.tap()}));
+  if(q.t==='aud'){$('#playBtn').onclick=()=>{getAC();q.play();q._heard=true}}
+  if(q.t==='ord')renderOrd(q);
+  if(q.t==='pos')renderPos(q);
+  if(q.t==='fing')renderFing(q);
+  if(q.t==='fseq')q.ss.forEach((_,i)=>renderFseq(q,i));
+  if(q.t==='tap')wireTap(q);
+  if(q.t==='mic')wireMic(q);
+}
+function renderOrd(q){
+  const src=$('#ordSrc'),dst=$('#ordDst');
+  src.innerHTML=q._src.length?q._src.map((t,i)=>`<button type="button" class="chip" data-i="${i}">${t}</button>`).join(''):'<span class="ord-empty">¡Ya has colocado todas!</span>';
+  dst.innerHTML=q._dst.length?q._dst.map((t,i)=>`<button type="button" class="chip" data-i="${i}" aria-label="Posición ${i+1}: ${esc(t)}. Toca para quitarla."><span class="n">${i+1}</span><span>${t}</span></button>`).join(''):'<span class="ord-empty">Toca las tarjetas de arriba en el orden correcto.</span>';
+  src.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(G.done)return;const i=+b.dataset.i;q._dst.push(q._src.splice(i,1)[0]);sfx.tap();renderOrd(q);const f=$('#ordSrc .chip');if(f)f.focus({preventScroll:true})});
+  dst.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(G.done)return;const i=+b.dataset.i;q._src.push(q._dst.splice(i,1)[0]);sfx.tap();renderOrd(q)});
+}
+/* colocar una nota en el pentagrama */
+function renderPos(q,good){
+  const x=120,done=good!==undefined;let gx=staffLines(4,236)+CLEF(4,0,1);
+  if(done&&good!=null)gx+=`<g>${ledger(x+48,good)}${head(x+48,sY(good),false,'#1f9e6c')}<text x="${x+48}" y="98" text-anchor="middle" font-size="10" fill="#1f9e6c" font-weight="900" font-family="Nunito,system-ui,sans-serif">correcta</text></g>`;
+  if(q._s!=null)gx+=ledger(x,q._s)+head(x,sY(q._s),false,done?(good==null?'#1f9e6c':'#d93d5e'):'#7d5ae6');
+  else gx+=`<text x="${x}" y="52" text-anchor="middle" font-size="11" fill="#9a91b8" font-weight="800" font-family="Nunito,system-ui,sans-serif">toca aquí</text>`;
+  $('#posStaff').innerHTML=sv(gx,'0 0 240 100').replace('<svg','<svg role="img" aria-label="Pentagrama: '+(q._s==null?'sin nota':'nota en la posición de '+nName(q._s))+'"');
+  if(done)return;
+  const svg=$('#posStaff svg');
+  svg.onclick=e=>{if(G.done)return;const r=svg.getBoundingClientRect();const y=(e.clientY-r.top)/r.height*100;let s=Math.round(2+(72-y)/6);s=Math.max(0,Math.min(12,s));q._s=s;sfx.tap();renderPos(q)};
+  $('#posUp').onclick=()=>{if(G.done)return;q._s=q._s==null?6:Math.min(12,q._s+1);sfx.tap();renderPos(q)};
+  $('#posDn').onclick=()=>{if(G.done)return;q._s=q._s==null?6:Math.max(0,q._s-1);sfx.tap();renderPos(q)};
+}
+/* flauta: agujeros pulsables */
+function wireHoles(root,arr,redraw){
+  root.querySelectorAll('.hole').forEach(h=>{const t=()=>{if(G.done)return;const k=+h.dataset.h;arr[k]=!arr[k];sfx.tap();redraw(k)};
+    h.addEventListener('click',t);h.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();t()}})});
+}
+function renderFing(q,focusH){
+  const el=$('#fBig');el.innerHTML=fluteBig(q._a,{click:!G.done});
+  const n=q._a.filter(Boolean).length;const c=$('#fCount');if(c)c.textContent=`Agujeros tapados: ${n}`;
+  if(!G.done)wireHoles(el,q._a,k=>{renderFing(q,k)});
+  if(focusH!=null){const h=el.querySelector(`.hole[data-h="${focusH}"]`);if(h)h.focus({preventScroll:true})}
+}
+function renderFseq(q,i,focusH){
+  const el=$('#fsd'+i);el.innerHTML=fingSmall(q._a[i],{click:!G.done});
+  if(!G.done)wireHoles(el,q._a[i],k=>renderFseq(q,i,k));
+  if(focusH!=null){const h=el.querySelector(`.hole[data-h="${focusH}"]`);if(h)h.focus({preventScroll:true})}
+}
+
+/* ---------- ritmos con toques ---------- */
+const TAP={on:false,taps:[],t0:0,raf:0,timer:0,q:null};
+function tapNow(){if(!TAP.on)return;TAP.taps.push(performance.now());const p=$('#tapPad');if(p){p.classList.remove('hit');void p.offsetWidth;p.classList.add('hit')}}
+document.addEventListener('keydown',e=>{if(TAP.on&&(e.code==='Space'||e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)tapNow()}});
+function wireTap(q){
+  const pad=$('#tapPad');
+  pad.addEventListener('pointerdown',e=>{e.preventDefault();tapNow()});
+  pad.addEventListener('click',e=>e.preventDefault());
+  $('#exBtn').onclick=()=>runRhythm(q,false);
+  $('#goBtn').onclick=()=>runRhythm(q,true);
+}
+function stopTap(){TAP.on=false;cancelAnimationFrame(TAP.raf);clearTimeout(TAP.timer)}
+function runRhythm(q,rec){
+  if(TAP.on||G.done)return;stopTap();
+  const sp=60/q.bpm,count=4,beats=rDur(q.tk),ons=rOnsets(q.tk);
+  const btns=[$('#exBtn'),$('#goBtn')];btns.forEach(b=>b.disabled=true);
+  const pad=$('#tapPad'),txt=$('#padTxt');$('#tapRes').innerHTML='';
+  if(S.sound){getAC();for(let b=0;b<count;b++)playNote(0,b*sp,.05,b===0?'tick':'tock',.22);if(!rec)ons.forEach(x=>playNote(0,(count+x)*sp,.1,'wood',.25));for(let b=0;b<beats;b++)playNote(0,(count+b)*sp,.04,'tock',.06)}
+  const lat=S.sound&&AC?(AC.baseLatency||0)+(AC.outputLatency||0)+.05:0;
+  const t0=performance.now()+lat*1000;TAP.t0=t0+count*sp*1000;TAP.taps=[];TAP.q=q;
+  if(rec){TAP.on=true;pad.disabled=false;pad.classList.add('live');pad.focus({preventScroll:true})}
+  const end=(count+beats+.7)*sp*1000;
+  const frame=()=>{const t=performance.now()-t0;const b=t/(sp*1000);
+    if(b<count){txt.innerHTML=`<span class="cnt">${Math.floor(Math.max(0,b))+1}</span>${rec?'¡Prepárate!':'Cuenta…'}`}
+    else{const bb=b-count;txt.innerHTML=rec?'<span class="cnt">¡Toca!</span>':'<span class="cnt">Mira y escucha</span>';
+      $$('#rbox .bt').forEach(c=>c.setAttribute('fill',+c.dataset.b===Math.floor(bb)?'#ff7fb2':'#cdb8ff'));
+      if(!rec){let hi=-1;ons.forEach((x,i)=>{if(bb>=x&&bb<x+.22)hi=i});$('#rbox').innerHTML=rhythmSVG(q.tk,{beats:true,hi})}}
+    if(t<end)TAP.raf=requestAnimationFrame(frame)};
+  TAP.raf=requestAnimationFrame(frame);
+  TAP.timer=setTimeout(()=>{stopTap();pad.classList.remove('live');pad.disabled=true;btns.forEach(b=>b.disabled=false);$('#rbox').innerHTML=rhythmSVG(q.tk,{beats:true});
+    if(rec){q._res=evalTap(q,TAP.taps.map(x=>(x-TAP.t0)/1000));txt.textContent='¡Hecho!';check()}else txt.textContent='Cuando quieras, pulsa «¡Empezar!».'},end+lat*1000);
+}
+function evalTap(q,taps){
+  const sp=60/q.bpm;const E=rOnsets(q.tk).map(x=>x*sp);
+  taps=taps.filter(t=>t>-.35*sp);
+  let minGap=Infinity;for(let i=1;i<E.length;i++)minGap=Math.min(minGap,E[i]-E[i-1]);
+  const tol=Math.min(.15,Math.max(.09,minGap*.45));
+  const near=taps.map(t=>{let d=Infinity;E.forEach(e=>{if(Math.abs(t-e)<Math.abs(d))d=t-e});return d}).filter(d=>Math.abs(d)<.25).sort((a,b)=>a-b);
+  let off=near.length?near[Math.floor(near.length/2)]:0;off=Math.max(-.12,Math.min(.12,off));
+  const T=taps.map(t=>t-off);const used=new Set();const hit=E.map(e=>{let bi=-1,bd=Infinity;T.forEach((t,i)=>{if(!used.has(i)&&Math.abs(t-e)<=tol&&Math.abs(t-e)<bd){bd=Math.abs(t-e);bi=i}});if(bi>=0){used.add(bi);return true}return false});
+  const extra=T.length-used.size;
+  return {ok:hit.every(Boolean)&&extra===0,hit,extra,n:E.length,good:hit.filter(Boolean).length,E,T,used,dur:rDur(q.tk)*sp};
+}
+function tapTimeline(r){
+  const W=320,x=t=>12+t/r.dur*(W-24);let g=`<line x1="10" y1="16" x2="${W-10}" y2="16" stroke="#cdb8ff" stroke-width="2"/><line x1="10" y1="42" x2="${W-10}" y2="42" stroke="#cdb8ff" stroke-width="2"/>`;
+  r.E.forEach((e,i)=>g+=`<circle cx="${x(e)}" cy="16" r="6" fill="${r.hit[i]?'#1f9e6c':'#d93d5e'}"/>`);
+  r.T.forEach((t,i)=>{if(t>=-.3&&t<=r.dur+.5)g+=`<rect x="${x(Math.max(0,Math.min(r.dur,t)))-2}" y="33" width="4" height="18" rx="2" fill="${r.used.has(i)?'#1f9e6c':'#d93d5e'}"/>`});
+  return `<div class="tline">${sv(g,`0 0 ${W} 58`)}<p class="note">Arriba, las notas del ritmo; abajo, tus toques. Verde: a tiempo · rojo: fallo o toque de más.</p></div>`;
+}
+
+/* ---------- tocar con la flauta (micrófono) ---------- */
+function wireMic(q){
+  $('#micGo').onclick=()=>listen(q);
+  $('#micNo').onclick=()=>{micStop();G.noMic=true;G.qs[G.i]=micFallback(q);showQ();toast('Sin problema: haz este reto en la flauta de la pantalla.')};
+}
+async function listen(q){
+  const now=$('#micNow'),go=$('#micGo');go.disabled=true;now.textContent='Pidiendo permiso para usar el micrófono…';
+  try{await micStart()}catch(e){go.disabled=false;now.innerHTML='No se ha podido usar el micrófono. Revisa el permiso del navegador o pulsa «No tengo la flauta aquí…».';return}
+  const sr=AC.sampleRate;const st={idx:0,cand:-9,since:0,last:-9,t0:performance.now(),lastAny:performance.now()};
+  const chips=$$('#micChips .mchip');chips.forEach(c=>c.classList.remove('ok','ko','cur'));if(chips[0])chips[0].classList.add('cur');
+  now.textContent=`Escuchando… toca ${q.ss.length>1?'la melodía':'la nota'}.`;
+  const STABLE=q.ss.length>1?.28:.4,LIMIT=12000+q.ss.length*5000;
+  const finish=(ok,why)=>{micStop();q._res={ok,why};go.disabled=false;check()};
+  const loop=()=>{if(!MIC.on||G.done)return;
+    MIC.an.getFloatTimeDomainData(MIC.buf);const r=detectPitch(MIC.buf,sr);const s=freqToS(r.f);const tnow=performance.now();
+    $('#micLvl').style.width=Math.min(100,r.rms*600)+'%';
+    if(s!==st.cand){st.cand=s;st.since=tnow}
+    now.textContent=r.f?(s>=0?`Oigo: ${flName(s)}`:s===-2?'Oigo una nota que no es de la escala (¿falta tapar bien un agujero?)':'Oigo un sonido… mantén la nota'):'Escuchando…';
+    if(s>=0&&tnow-st.since>STABLE*1000&&s!==st.last){
+      st.last=s;st.lastAny=tnow;const want=q.ss[st.idx];
+      if(s===want){chips[st.idx].classList.remove('cur');chips[st.idx].classList.add('ok');chips[st.idx].textContent=flName(s);st.idx++;sfx.tap();
+        if(st.idx>=q.ss.length)return finish(true,'');chips[st.idx].classList.add('cur')}
+      else if(st.idx===0||s!==q.ss[st.idx-1]){chips[st.idx].classList.add('ko');return finish(false,`Brisa ha oído <b>${flName(s)}</b> en lugar de <b>${flName(want)}</b>.`)}
+    }
+    if(tnow-st.t0>LIMIT){micStop();go.disabled=false;
+      if(st.idx===0){now.textContent='No te he oído bien. Acércate al micrófono y pulsa otra vez «Escuchar mi flauta».';chips.forEach(c=>c.classList.remove('cur'));return}
+      return finish(false,`La melodía se ha quedado a medias (${st.idx} de ${q.ss.length} notas).`)}
+    MIC.raf=requestAnimationFrame(loop)};
+  MIC.raf=requestAnimationFrame(loop);
+}
+function micTest(){
+  showOv(`<h2>Probar el micrófono</h2><p>Toca una nota con tu flauta. Brisa te dirá cuál oye.</p><div class="micpanel"><div class="micmeter"><i id="micLvl"></i></div><p class="micnow big" id="micNow">…</p></div><div class="center"><button class="btn" id="mtClose" type="button">Cerrar</button></div>`);
+  let on=true;$('#mtClose').onclick=()=>{on=false;micRelease();hideOv()};
+  micStart().then(()=>{const sr=AC.sampleRate;const loop=()=>{if(!on||!$('#micNow'))return micRelease();MIC.an.getFloatTimeDomainData(MIC.buf);const r=detectPitch(MIC.buf,sr);const s=freqToS(r.f);$('#micLvl').style.width=Math.min(100,r.rms*600)+'%';$('#micNow').textContent=r.f?(s>=0?flName(s):s===-2?'Nota alterada':'…'):'Silencio';requestAnimationFrame(loop)};loop()}).catch(()=>{const n=$('#micNow');if(n)n.textContent='No se ha podido usar el micrófono: revisa el permiso del navegador.'});
+}
+
+/* ---------- comprobar ---------- */
+function check(){
+  if(G.done)return;const q=G.qs[G.i];const fb=$('#fb');let ok=false;
+  const warn=t=>{fb.className='fb warn';fb.innerHTML=`<div><p class="fbt">Espera…</p><div class="exp">${t}</div></div>`};
+  if(q.t==='mc'||q.t==='multi'||q.t==='aud'){
+    const bs=$$('#qcard .opt');const sel=bs.map(b=>b.getAttribute('aria-checked')==='true');
+    if(q.t==='aud'&&!q._heard&&!q._warned){q._warned=true;return warn('Primero pulsa «Escuchar».')}
+    if(!sel.some(Boolean))return warn(q.t==='multi'?'Marca al menos una respuesta.':'Elige una respuesta.');
+    ok=q._o.every((o,j)=>o.ok===sel[j]);
+    bs.forEach((b,j)=>{b.disabled=true;if(q._o[j].ok)b.classList.add(sel[j]?'right':'missed');else if(sel[j])b.classList.add('wrong')});
+  }
+  if(q.t==='cls'){
+    const rows=$$('#qcard .crow');const ans=rows.map(r=>{const p=r.querySelector('.bin[aria-pressed="true"]');return p?+p.dataset.k:-1});
+    if(ans.some(a=>a<0))return warn('Te falta clasificar alguna tarjeta.');
+    ok=true;rows.forEach((r,i)=>{const good=q._it[i][1];const o=ans[i]===good;if(!o)ok=false;r.classList.add(o?'right':'wrong');r.querySelectorAll('.bin').forEach(b=>b.disabled=true);if(!o)r.querySelector('.sol').innerHTML=`Era: <b>${q.b[good]}</b>`});
+  }
+  if(q.t==='ord'){
+    if(q._src.length)return warn('Coloca todas las tarjetas antes de comprobar.');
+    ok=q._dst.every((t,i)=>t===q.items[i]);
+    $$('#ordDst .chip').forEach((b,i)=>{b.disabled=true;b.classList.add(q._dst[i]===q.items[i]?'right':'wrong')});
+    if(!ok)$('#ordDst').insertAdjacentHTML('afterend',`<p class="note" style="margin-top:6px"><b>Orden correcto:</b> ${q.items.map((t,i)=>(i+1)+'. '+t).join(' · ')}</p>`);
+  }
+  if(q.t==='pos'){
+    if(q._s==null)return warn('Toca el pentagrama para colocar la nota.');
+    ok=nName(q._s)===q.target&&(q.need==null||q._s===q.need);
+    $('#posUp').disabled=true;$('#posDn').disabled=true;
+    const good=q.need!=null?q.need:(()=>{let b=null;for(let s=0;s<=12;s++)if(nName(s)===q.target&&(b==null||Math.abs(s-q._s)<Math.abs(b-q._s)))b=s;return b})();
+    renderPos(q,ok?null:good);
+  }
+  if(q.t==='fing'){
+    ok=sameFing(q._a,q.s);G.done=true;renderFing(q);G.done=false;
+    if(!ok)$('.fside').insertAdjacentHTML('beforeend',`<div class="fsol"><p class="note"><b>Así se toca ${flName(q.s)}:</b></p>${fingSmall(fingArr(q.s))}</div>`);
+    if(S.sound)playNote(fOf(midiOf(q.s)+12),.3,.9,'flute',.18);
+  }
+  if(q.t==='fseq'){
+    const res=q.ss.map((s,i)=>sameFing(q._a[i],s));ok=res.every(Boolean);G.done=true;
+    q.ss.forEach((s,i)=>{renderFseq(q,i);const box=$(`.fsq[data-i="${i}"]`);box.classList.add(res[i]?'right':'wrong');box.querySelector('.sol').innerHTML=res[i]?flName(s):`Era <b>${flName(s)}</b>: ${FING[s].join('-')}`});G.done=false;
+    if(S.sound)playSeq(q.ss,'flute',.6,.5,12);
+  }
+  if(q.t==='tap'){
+    if(!q._res)return warn('Pulsa «¡Empezar!» y toca el ritmo.');
+    ok=q._res.ok;const r=q._res;
+    $('#tapRes').innerHTML=tapTimeline(r)+`<p class="tapsum">${r.good} de ${r.n} notas a tiempo${r.extra?` · ${r.extra} ${r.extra===1?'toque de más':'toques de más'}`:''}.</p>`;
+    $('#rbox').innerHTML=rhythmSVG(q.tk,{beats:true,syl:true,cols:r.hit.map(h=>h?'#1f9e6c':'#d93d5e')});
+    $('#exBtn').disabled=true;$('#goBtn').disabled=true;
+  }
+  if(q.t==='mic'){
+    if(!q._res)return warn('Pulsa «Escuchar mi flauta» y toca.');
+    ok=q._res.ok;$('#micGo').disabled=true;$('#micNo').hidden=true;
+    if(!ok)q.exp=q._res.why+' '+q.exp;
+  }
+  G.done=true;G.res[G.i]=ok;
+  repLog(G.id,q.zone,null,q.id,ok);
+  if(q.zone&&S.seen[q.zone]&&!S.seen[q.zone].includes(q.id))S.seen[q.zone].push(q.id);
+  if(ok){G.correct++;G.streak++;G.best=Math.max(G.best,G.streak);const gg=(G.hint?5:10)+(G.streak>=3?5:0);S.coins+=gg;G.gained+=gg;bump();sfx.ok()}
+  else{G.streak=0;if(G.id==='boss')G.hearts--;sfx.bad()}
+  save();header();$('#mapBtn').hidden=false;
+  const praise=[g('¡Toda una capitana!','¡Todo un capitán!'),'¡A toda vela!','¡Afinadísimo!','¡Exacto!','¡Eso suena de maravilla!','¡Brisa está aplaudiendo con las alas!','¡Tierra a la vista!'];
+  const oops=['¡Casi! Mira la explicación:','Esta ola se resiste. Fíjate:','Uy, a repasar en la bitácora:'];
+  fb.className='fb '+(ok?'good':'bad');
+  fb.innerHTML=`<span class="pip">${ART.brisa(ok?'happy':'oops')}</span><div><p class="fbt">${ok?pick(praise)+(G.streak>=3?' Racha de '+G.streak+': +5 extra.':''):pick(oops)}</p><div class="exp">${personal(q.exp)}</div></div>`;
+  const pr=$('.prog');if(pr)pr.outerHTML=progressBar();
+  if(G.id==='boss'){const h=$('.hearts');if(h)h.innerHTML=[0,1,2].map(k=>ART.heart(k<G.hearts)).join('')}
+  $('#hintBtn').hidden=true;
+  const last=G.i===G.qs.length-1||(G.id==='boss'&&G.hearts<=0);
+  const b=$('#checkBtn');b.hidden=false;b.textContent=last?'Ver resultado':'Siguiente reto';b.onclick=next;b.focus({preventScroll:true});
+  fb.scrollIntoView({behavior:RM()?'auto':'smooth',block:'nearest'});
+}
+function next(){
+  const last=G.i===G.qs.length-1||(G.id==='boss'&&G.hearts<=0);
+  if(last){finish();return}
+  G.i++;showQ();window.scrollTo({top:0,behavior:'auto'});
+}
+function finish(){
+  micRelease();
+  const {id,correct,qs}=G;let stars;
+  if(id==='boss')stars=G.hearts>0?G.hearts:0;
+  else stars=correct>=7?3:correct>=6?2:correct>=PASS?1:0;
+  const bonus=stars*20;S.coins+=bonus;G.gained+=bonus;
+  const firstFind=stars>0&&!S.found[id];const improved=stars>S.stars[id];
+  if(improved)S.stars[id]=stars;if(firstFind)S.found[id]=true;save();header();
+  const z=G.z;
+  const msg=stars===3?'¡Tres estrellas! Navegas como una ola perfecta.':stars===2?'¡Muy bien! Te falta muy poco para las tres estrellas.':stars===1?'¡Conseguido! Vuelve a por más estrellas: los retos no se repiten hasta que los veas todos.':(id==='boss'?'El Cofre del Tesoro es el reto más difícil. Repasa la bitácora y vuelve a intentarlo.':`Necesitas ${PASS} aciertos para conseguir el tesoro. ¡Repasa la bitácora y vuelve a intentarlo!`);
+  const showRes=()=>{
+    if(stars>0)sfx.win();
+    showOv(`<h2>${stars>0?(id==='boss'?'¡Cofre abierto!':'¡Isla conquistada!'):'¡Casi lo tienes!'}</h2>
+    <div class="big-stars">${[0,1,2].map(i=>ART.star(i<stars)).join('')}</div>
+    <p>${id==='boss'?(G.hearts>0?`Has llegado al final con ${G.hearts} ${G.hearts===1?'vida':'vidas'}.`:'Te has quedado sin vidas.'):`Has acertado ${correct} de ${qs.length}.`} Mejor racha: ${G.best}. Doblones: <b class="gain">+${G.gained}</b></p>
+    <p>${msg}${improved&&!firstFind&&stars>0?' ¡Nuevo récord de estrellas!':''}</p>
+    <div class="center"><button class="btn ghost" id="again" type="button">Otra ronda aquí</button>${id==='boss'&&S.stars.boss?'<button class="btn ghost" id="seeC" type="button">Ver mi diploma</button>':''}<button class="btn" id="tomap" type="button">Volver al mapa</button></div>`);
+    $('#again').onclick=()=>{hideOv();start(id)};$('#tomap').onclick=()=>{hideOv();map()};
+    const sc=$('#seeC');if(sc)sc.onclick=carnet;
+  };
+  if(firstFind){
+    showOv(`<div class="disc-art">${treasureSVG(id)}</div><h2>¡Nuevo tesoro: ${z.tname}!</h2><p>${personal(BIO[id])}</p>${SRC[id]?`<p class="note">${SRC[id]}</p>`:''}
+     <div class="center"><button class="btn" id="okfind" type="button">¡Al cofre!</button></div>`);
+    confetti();sfx.win();$('#okfind').onclick=()=>{hideOv();setTimeout(showRes,120)};
+  }else showRes();
+}
+
+/* =========================================================
+   MI COFRE DE TESOROS
+   ========================================================= */
+function atlas(){
+  G=null;micRelease();header();$('#mapBtn').hidden=false;
+  const n=ZID.filter(k=>S.found[k]).length;
+  $('#app').innerHTML=`<section><h1>El cofre de ${NM()}</h1><p class="lead">Tesoros encontrados: ${n} de ${ZID.length}. Doblones: ${S.coins}. Rango: <b>${rank()}</b>.</p>
+  ${S.stars.boss?'<div class="center" style="justify-content:flex-start"><button class="btn" id="carnetBtn" type="button">Ver mi diploma</button></div>':''}
+  <div class="atlas">${ZONES.map(z=>{const f=S.found[z.id];return `<article class="card ${f?'':'sil'}"><div class="disc-art">${treasureSVG(z.id)}</div><h3>${f?z.tname:'¿Qué será?'}</h3>${f?`<span class="tag">${z.name}</span><p>${personal(BIO[z.id])}</p>${SRC[z.id]?`<p class="note">${SRC[z.id]}</p>`:''}`:`<p>Supera ${z.id==='boss'?'el Cofre del Tesoro':'la '+z.name} para descubrirlo.</p>`}</article>`}).join('')}</div>
+  <div class="center"><button class="btn ghost" id="reset" type="button">Borrar mi progreso</button><button class="btn" id="back" type="button">Volver al mapa</button></div></section>`;
+  $('#back').onclick=()=>map();
+  const cb=$('#carnetBtn');if(cb)cb.onclick=carnet;
+  $('#reset').onclick=()=>{showOv(`<h2>¿Borrar el progreso?</h2><p>Se perderán las estrellas, los doblones y los tesoros de ${NM()}. No se puede deshacer.</p><div class="center"><button class="btn ghost" id="no" type="button">No, mejor no</button><button class="btn danger" id="yes" type="button">Sí, borrar</button></div>`);
+    $('#no').onclick=hideOv;$('#yes').onclick=()=>{const nm=S.name,gn=S.gen,snd=S.sound,md=S.modes;S=clone(DEF);S.name=nm;S.gen=gn;S.sound=snd;S.modes=md;save();hideOv();map(true)}};
+}
+function carnet(){
+  const total=ZID.reduce((a,k)=>a+S.stars[k],0);
+  const d=new Date().toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+  showOv(`<div class="carnet"><div class="pipc">${ART.brisa()}</div><h2>Diploma de ${g('Capitana','Capitán')} de la Música</h2><p>La tripulación de «La Clave de Sol» certifica que</p>
+   <p class="who">${NM()}</p><p>es <b>${rank()}</b>, ha navegado por las cinco islas musicales y ha abierto el Cofre del Tesoro con <b>${total}</b> estrellas de ${ZID.length*3}.</p>
+   <p class="note">Firmado: Brisa, dragoncita grumete · ${d}</p></div>
+   <div class="center"><button class="btn ghost" id="prt" type="button">Imprimir</button><button class="btn" id="cls" type="button">Cerrar</button></div>`,true);
+  $('#prt').onclick=()=>window.print();$('#cls').onclick=hideOv;
+}
+
+/* =========================================================
+   CUADERNO DE BITÁCORA
+   ========================================================= */
+const TABN={fig:'Figuras',rit:'Ritmos',voz:'Voces y coros',esc:'Pentagrama y escalas',fla:'Flauta'};
+const bi=(h,c='')=>`<span class="bimg ${c}">${h}</span>`;
+const BOOK={
+ fig:()=>`<h3>Las figuras musicales</h3><p>Las figuras indican <b>cuánto dura</b> un sonido. Se miden en <b>pulsos</b>. Cada figura tiene su <b>silencio</b>, que dura lo mismo pero sin sonar.</p>
+ <div class="tblw"><table class="ftab"><tr><th>Nombre</th><th>Figura</th><th>Se lee</th><th>Duración</th><th>Silencio</th></tr>
+ ${FIGK.map(k=>`<tr><td><b>${capF(FIG[k].n)}</b></td><td>${bi(figSVG(k,false))}</td><td>${k==='S'?'TI-RI':FIG[k].sy}</td><td>${pTxt(FIG[k].d)}</td><td>${bi(figSVG(k,true))}</td></tr>`).join('')}</table></div>
+ <p class="eq">Cada figura dura <b>la mitad</b> que la anterior: 1 redonda = 2 blancas = 4 negras = 8 corcheas = 16 semicorcheas.</p>
+ <p><b>Truco para los silencios de redonda y blanca:</b> el de redonda <b>cuelga</b> de la 4.ª línea; el de blanca <b>se sienta</b> sobre la 3.ª línea.</p>`,
+ rit:()=>`<h3>Grupos que duran 1 pulso</h3><div class="tblw"><table class="ftab"><tr><th>Grupo</th><th>Figuras</th><th>Se lee</th></tr>
+ ${GRP.map(k=>`<tr><td>${capF(TK[k].nm)}</td><td>${bi(grpSVG(k),'w')}</td><td><b>${TK[k].sy}</b></td></tr>`).join('')}</table></div>
+ <p class="eq">Todos estos grupos duran <b>1 pulso</b>, como una negra (TA).</p>
+ <h3>El pulso</h3><p>Es el latido regular de la música, como el tic-tac de un reloj. Para leer un ritmo, cuenta los pulsos y di las sílabas: <b>TA</b> (negra), <b>TOO</b> (blanca), <b>TOOOO</b> (redonda), <b>TI-TI</b>, <b>TI-RI-TI-RI</b>, <b>TI-TIRI</b> y <b>TIRI-TI</b>. En los silencios, no se toca.</p>
+ <h3>Ritmos con toques</h3><p>Primero suena (o se ve) una cuenta de 4. Después, toca el ritmo en la zona grande, con un clic o con la barra espaciadora.</p>`,
+ voz:()=>`<h3>La voz y los coros</h3><p>La <b>voz</b> es nuestro primer instrumento: con ella podemos hablar, cantar, comunicarnos, expresar ideas y sentimientos e imitar sonidos. Es un instrumento de <b>viento</b>, porque usa el aire que sale de los pulmones.</p>
+ <div class="tblw"><table><tr><th>Personas</th><th>Nombre</th></tr><tr><td>1</td><td>Solo o solista</td></tr><tr><td>2</td><td>Dúo</td></tr><tr><td>3</td><td>Trío</td></tr><tr><td>4</td><td>Cuarteto</td></tr><tr><td>De 5 hasta 100 o más</td><td>Coro</td></tr></table></div>
+ <h3>Tipos de coros</h3><p><b>Según quién canta:</b> masculino (chicos), femenino (chicas), infantil (niños y niñas), mixto (chicos y chicas) y de voces iguales (sólo chicos, sólo chicas o sólo niños).</p>
+ <p><b>Según el número de personas:</b> coro de cámara (de 5 a 20 personas) y coro sinfónico o coral (de más de 20 a 100 personas).</p>
+ <p><b>Otros coros:</b> coro a capella (sin instrumentos), coro con instrumentos, escolanía (coro de niños de una escuela) y orfeón (coro sinfónico, a capella y mixto).</p>
+ <p class="eq"><b>¿De dónde viene «a capella»?</b> En italiano, <i>capella</i> es una iglesia pequeña (una capilla). Antiguamente se prohibía cantar con instrumentos en las iglesias porque se creía que distraían de lo religioso. Por eso «a capella» significa «como en la capilla»: sin instrumentos. <span class="note">(En italiano se escribe <i>a cappella</i>; en español también se admite <i>a capela</i>.)</span></p>
+ <h3>El rango vocal</h3><p>Es la cantidad de notas que puede cantar una voz, desde la más grave a la más aguda.</p>
+ <div class="tblw"><table><tr><th></th><th>Voz</th><th>Cómo es</th></tr>
+ <tr><td rowspan="3">Femeninas<br><span class="note">(más agudas)</span></td><td><b>Soprano</b></td><td>Muy aguda</td></tr><tr><td><b>Mezzosoprano</b></td><td>Media</td></tr><tr><td><b>Contralto</b></td><td>La más grave de mujer</td></tr>
+ <tr><td rowspan="3">Masculinas<br><span class="note">(más graves)</span></td><td><b>Tenor</b></td><td>La más aguda de hombre (siempre menos aguda que las de mujer)</td></tr><tr><td><b>Barítono</b></td><td>Media</td></tr><tr><td><b>Bajo</b></td><td>Grave</td></tr></table></div>`,
+ esc:()=>`<h3>El pentagrama y la clave de sol</h3><p>El pentagrama tiene <b>5 líneas y 4 espacios</b>, que se cuentan de abajo arriba. La clave de sol se enrosca en la 2.ª línea: allí va el Sol.</p>
+ <div class="bstaff">${staffSVG([0,1,2,3,4,5,6,7,8,9,10,11,12].map(s=>({s,lab:nName(s)})),{gap:24})}</div>
+ <h3>Líneas adicionales</h3><p>Son líneas que se añaden <b>por encima o por debajo</b> del pentagrama para escribir notas <b>muy agudas o muy graves</b>. El Do grave va en la 1.ª línea adicional de abajo; el La agudo, en la 1.ª de arriba.</p>
+ <h3>Las escalas</h3><p>Una escala es un conjunto de <b>sonidos sucesivos y ordenados</b>. Para que sea una escala debe <b>empezar y acabar por la misma nota</b>.</p>
+ <p><b>Ascendente:</b> de abajo arriba (de grave a agudo). <b>Descendente:</b> de arriba abajo (de agudo a grave).</p>
+ <p class="note">Escala ascendente de Re:</p><div class="bstaff">${staffSVG([1,2,3,4,5,6,7,8].map(s=>({s,lab:nName(s)})),{gap:26})}</div>
+ <p class="note">Escala descendente de Mi:</p><div class="bstaff">${staffSVG([9,8,7,6,5,4,3,2].map(s=>({s,lab:nName(s)})),{gap:26})}</div>`,
+ fla:()=>`<h3>Cómo se coge la flauta</h3><p>La <b>mano izquierda</b> va arriba: el pulgar tapa el agujero de detrás (0) y el índice, el corazón y el anular tapan el 1, el 2 y el 3. La <b>mano derecha</b> va abajo: índice (4), corazón (5), anular (6) y meñique (7).</p>
+ <p>Tapa los agujeros con la <b>yema</b> de los dedos, sopla <b>suave</b> (más suave cuanto más grave es la nota) y empieza cada nota con la <b>lengua</b>, como si dijeras «tu».</p>
+ <h3>Digitación barroca: del Do grave al Re agudo</h3><p class="note">Negro = tapado · blanco = destapado. El primer círculo (0) es el pulgar, por detrás.</p>
+ <div class="fchart">${FL.map(s=>`<div class="fcell"><div class="fcs">${staffSVG([{s}],{minW:96})}</div><div class="fcf">${fingSmall(fingArr(s))}</div><p><b>${flName(s)}</b><br><span class="note">${FING[s].join('-')}</span></p></div>`).join('')}</div>
+ <p class="eq">Cuantos <b>más</b> agujeros tapas, <b>más grave</b> es el sonido. En el <b>Fa</b> barroco se deja abierto el 5 (es una «horquilla»). En el <b>Re agudo</b> se destapa el pulgar.</p>
+ <p class="note">La flauta dulce soprano suena una octava más aguda de lo que se escribe; por eso los sonidos de la flauta de Brisa son más agudos que los de las notas del pentagrama.</p>`
+};
+function book(tab){
+  tab=tab||(G&&G.qs&&G.qs[G.i]&&G.qs[G.i].zone)||'fig';if(!TABN[tab])tab='fig';
+  showOv(`<div class="book"><h2>Cuaderno de bitácora de ${NM()}</h2>
+  <div class="tabs" role="tablist">${QZ.map(k=>`<button class="tab" type="button" role="tab" aria-selected="${k===tab}" data-k="${k}">${TABN[k]}</button>`).join('')}</div>
+  <div class="bookc" role="tabpanel">${BOOK[tab]()}</div>
+  <div class="center"><button class="btn" id="bookClose" type="button">Cerrar la bitácora</button></div></div>`,true);
+  $$('.tab').forEach(t=>t.onclick=()=>book(t.dataset.k));
+  $('#bookClose').onclick=hideOv;
+  const sel=$('.tab[aria-selected="true"]');if(sel){sel.scrollIntoView({block:'nearest',inline:'center'});sel.focus({preventScroll:true})}
+}
+
+/* =========================================================
+   CAPAS, AVISOS Y EFECTOS
+   ========================================================= */
+let lastFocus=null;
+function showOv(html,wide){if(!$('#ovRoot').innerHTML)lastFocus=document.activeElement;$('#ovRoot').innerHTML=`<div class="ov" role="dialog" aria-modal="true"><div class="ov-card ${wide?'wide':''}">${html}</div></div>`;const b=$('#ovRoot').querySelector('button');if(b)b.focus({preventScroll:true})}
+function hideOv(){$('#ovRoot').innerHTML='';if(lastFocus&&document.body.contains(lastFocus))lastFocus.focus({preventScroll:true})}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#ovRoot').innerHTML&&($('#bookClose')||$('#cls')))hideOv()});
+let tT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>el.classList.remove('on'),2800)}
+function confetti(){
+  if(RM())return;const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const cols=['#ffb3d4','#cdb8ff','#9ff0e2','#fff1d6','#ffc93c','#ff7fb2'];
+  const L=Array.from({length:120},()=>({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*14,vy:Math.random()*-14-4,r:Math.random()*7+5,c:pick(cols),a:Math.random()*6}));
+  const t0=performance.now();(function f(now){const t=(now-t0)/16.7;x.clearRect(0,0,c.width,c.height);L.forEach(q=>{q.vy+=.35;q.x+=q.vx;q.y+=q.vy;q.a+=.2;x.save();x.globalAlpha=Math.max(0,1-t/110);x.translate(q.x,q.y);x.beginPath();x.arc(0,0,q.r/2,0,7);x.fillStyle=q.c;x.fill();x.strokeStyle='rgba(43,35,70,.25)';x.stroke();x.restore()});if(now-t0<2000)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})(t0);}
+
+/* =========================================================
+   ARRANQUE
+   ========================================================= */
+const inRound=()=>G&&G.qs&&(G.i>0||G.done)&&!(G.done&&G.i===G.qs.length-1)&&!(G.id==='boss'&&G.hearts<=0);
+function leaveTo(fn,title,btn){if(inRound()){showOv(`<h2>${title}</h2><p>Si sales ahora, perderás esta ronda (los doblones ganados se quedan).</p><div class="center"><button class="btn ghost" id="stay" type="button">Seguir jugando</button><button class="btn" id="leave" type="button">${btn}</button></div>`);$('#stay').onclick=hideOv;$('#leave').onclick=()=>{hideOv();stopTap();fn()}}else{stopTap();fn()}}
+$('#mapBtn').onclick=()=>leaveTo(map,'¿Volver al mapa?','Salir');
+$('#bookBtn').onclick=()=>book();
+$('#atlasBtn').onclick=()=>leaveTo(atlas,'¿Ir a tu cofre?','Ir al cofre');
+$('#soundBtn').onclick=()=>{S.sound=!S.sound;save();header();sfx.tap()};
+if(S.name&&S.gen)map();else welcome();
+
+const REPCFG={
+ title:'La Travesía de las Islas Musicales',subject:'Música',mode:'zone',srcWords:['isla','islas'],
+ zones:ZONES.map(z=>({id:z.id,name:z.name})),
+ kid:()=>`¡${g('Capitana','Capitán')} ${NM()}! Este informe es para tu familia o tu profe: así podrán ver cómo vas y qué conviene repasar. Puedes compartirlo, copiarlo o imprimirlo.`,
+ qText:key=>{const i=key.indexOf(':');const id=key.slice(i+1);const q=(BANK[key.slice(0,i)]||[]).find(x=>x.id===id)||Object.values(LOCK).find(x=>x.id===id);if(!q)return '';let t=repPlain(personal(q.q||''));if(q.t==='cls'&&Array.isArray(q.items))t+=' '+q.items.map(it=>repPlain(personal(String(it[0])))).join(' / ');return t},
+ logros:()=>{const st=ZID.reduce((a,k)=>a+(S.stars[k]||0),0);return [`Tesoros encontrados: ${ZID.filter(k=>S.found[k]).length} de ${ZID.length}`,`Estrellas: ${st} de ${ZID.length*3}`,`Doblones: ${S.coins}`,S.stars.boss?'Cofre del Tesoro abierto: diploma conseguido':'Diploma (Cofre del Tesoro): pendiente',`Tipos de retos elegidos: ${modesTxt()}`]}
+};
+
+/* =========================================================
+   INFORME PARA LA FAMILIA O EL PROFESORADO
+   Registro propio en localStorage (clave aparte): no modifica ni borra el progreso del juego.
+   ========================================================= */
+const REP_KEY=KEY+'-informe';
+const REP_GAP=30*60*1000; // 30 minutos sin responder ningún reto = nueva sesión
+const repNew=()=>({v:1,desde:new Date().toISOString(),first:null,last:null,ses:0,z:{},c:{},q:{}});
+let REP=(()=>{try{const v=JSON.parse(localStorage.getItem(REP_KEY));if(v&&v.v===1&&v.desde)return {...repNew(),...v,z:v.z||{},c:v.c||{},q:v.q||{}}}catch(e){}return repNew()})();
+function repSave(){try{localStorage.setItem(REP_KEY,JSON.stringify(REP))}catch(e){}}
+repSave();
+function repAdd(o,k,ok){const r=o[k]||(o[k]={n:0,ok:0});r.n++;if(ok)r.ok++;return r}
+// zonePlayed: zona en la que se juega · src: zona de la que procede el reto · concept: campo k · qid: identificador del reto
+function repLog(zonePlayed,src,concept,qid,ok){
+  try{
+    const now=new Date();
+    if(!REP.last||now-Date.parse(REP.last)>REP_GAP)REP.ses++;
+    if(!REP.first)REP.first=now.toISOString();
+    REP.last=now.toISOString();
+    repAdd(REP.z,zonePlayed,ok);
+    if(concept)repAdd(REP.c,concept,ok);
+    if(qid){const r=repAdd(REP.q,src+':'+qid,ok);r.s=src}
+    repSave();
+  }catch(e){}
+}
+const repEsc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const repPlain=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<br\s*\/?>/gi,' ');return d.textContent.replace(/\s+/g,' ').trim()};
+const repDate=iso=>new Date(iso).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+const repPct=r=>Math.round(r.ok/r.n*100);
+const repFrac=r=>`${r.ok} de ${r.n} (${repPct(r)} %)`;
+const repStars=n=>n===1?'1 estrella':n+' estrellas';
+const repCut=(s,n)=>s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'…':s;
+function repData(){
+  const C=REPCFG;
+  const tot=Object.keys(REP.z).reduce((a,k)=>({n:a.n+REP.z[k].n,ok:a.ok+REP.z[k].ok}),{n:0,ok:0});
+  const zones=C.zones.map(z=>({name:z.name,r:REP.z[z.id]&&REP.z[z.id].n?REP.z[z.id]:null}));
+  const done=C.zones.filter(z=>S.stars[z.id]>0).map(z=>({name:z.name,stars:S.stars[z.id]}));
+  const D={tot,zones,done,logros:C.logros(),repaso:[],fallados:[]};
+  if(C.mode==='concept'){
+    D.repaso=Object.keys(REP.c).map(k=>({name:k,r:REP.c[k]})).filter(x=>x.r.n>=2&&x.r.ok/x.r.n<.7)
+      .sort((a,b)=>a.r.ok/a.r.n-b.r.ok/b.r.n||b.r.n-a.r.n).slice(0,6);
+  }else{
+    const by={};Object.keys(REP.q).forEach(k=>{const r=REP.q[k];const s=by[r.s]||(by[r.s]={n:0,ok:0});s.n+=r.n;s.ok+=r.ok});
+    D.repaso=C.zones.filter(z=>by[z.id]&&by[z.id].n>=3&&by[z.id].ok/by[z.id].n<.7).map(z=>({name:z.name,r:by[z.id]}))
+      .sort((a,b)=>a.r.ok/a.r.n-b.r.ok/b.r.n);
+    const zn=id=>{const z=C.zones.find(x=>x.id===id);return z?z.name:''};
+    D.fallados=Object.keys(REP.q).map(k=>({k,r:REP.q[k]})).filter(x=>x.r.n>x.r.ok)
+      .sort((a,b)=>(b.r.n-b.r.ok)-(a.r.n-a.r.ok)||a.r.ok/a.r.n-b.r.ok/b.r.n||by[a.r.s].ok/by[a.r.s].n-by[b.r.s].ok/by[b.r.s].n).slice(0,5)
+      .map(x=>({txt:repCut(C.qText(x.k)||'(reto sin enunciado)',170),zone:zn(x.r.s),r:x.r}));
+  }
+  return D;
+}
+function repNoteData(){return `Zonas completadas y logros incluyen todo el progreso guardado en este navegador; los porcentajes cuentan solo los retos respondidos desde el ${repDate(REP.desde)}.`}
+function repHTML(){
+  const C=REPCFG,D=repData(),now=new Date().toISOString();
+  const li=a=>a.length?`<ul>${a.join('')}</ul>`:'';
+  const ses=REP.ses?`${REP.ses} (primera: ${repDate(REP.first)}; última: ${repDate(REP.last)})`:'todavía ninguna';
+  let rep;
+  if(!D.tot.n)rep='<p>Todavía no hay retos respondidos desde que se empezaron a registrar los datos.</p>';
+  else if(C.mode==='concept'){
+    rep=D.repaso.length?`<p>Conceptos con menos del 70 % de aciertos al primer intento (mínimo, 2 retos):</p>${li(D.repaso.map(x=>`<li><b>${repEsc(x.name)}</b>: ${repFrac(x.r)}</li>`))}`
+      :'<p>Con los datos actuales, ningún concepto baja del 70 % de aciertos al primer intento (mínimo, 2 retos).</p>';
+  }else{
+    rep=(D.repaso.length?`<p>${C.srcWords[1].charAt(0).toUpperCase()+C.srcWords[1].slice(1)} con menos del 70 % de aciertos al primer intento (mínimo, 3 retos):</p>${li(D.repaso.map(x=>`<li><b>${repEsc(x.name)}</b>: ${repFrac(x.r)}</li>`))}`
+      :`<p>Con los datos actuales, ninguna ${C.srcWords[0]} baja del 70 % de aciertos al primer intento (mínimo, 3 retos).</p>`)
+      +(D.fallados.length?`<p>Retos más fallados:</p><ol>${D.fallados.map(x=>`<li>«${repEsc(x.txt)}» <span class="rep-mut">(${repEsc(x.zone)}; ${x.r.n-x.r.ok} ${x.r.n-x.r.ok===1?'fallo':'fallos'} en ${x.r.n} ${x.r.n===1?'intento':'intentos'})</span></li>`).join('')}</ol>`:'<p>No hay retos fallados.</p>');
+  }
+  return `<div class="rep-doc">
+  <h2>Informe de progreso</h2>
+  <p class="rep-for">Para la familia o el profesorado de: <b>${repEsc(S.name||'')}</b></p>
+  <table class="rep-meta"><tr><th>Actividad</th><td>${repEsc(C.title)} · ${repEsc(C.subject)}, 5.º de primaria</td></tr>
+  <tr><th>Fecha del informe</th><td>${repDate(now)}</td></tr>
+  <tr><th>Datos</th><td>Datos registrados desde el ${repDate(REP.desde)}</td></tr>
+  <tr><th>Sesiones</th><td>${ses}</td></tr></table>
+  <h3>Zonas completadas: ${D.done.length} de ${C.zones.length}</h3>
+  ${D.done.length?li(D.done.map(x=>`<li>${repEsc(x.name)} (${repStars(x.stars)})</li>`)):'<p>Ninguna todavía.</p>'}
+  <h3>Aciertos al primer intento</h3>
+  <p><b>Total: ${D.tot.n?repFrac(D.tot):'sin datos'}</b></p>
+  <table class="rep-z">${D.zones.map(x=>`<tr><td>${repEsc(x.name)}</td><td class="rep-n">${x.r?repFrac(x.r):'<span class="rep-mut">sin datos</span>'}</td><td class="rep-b">${x.r?`<span class="rep-bar"><i style="width:${repPct(x.r)}%"></i></span>`:''}</td></tr>`).join('')}</table>
+  <h3>Logros</h3>${li(D.logros.map(t=>`<li>${repEsc(t)}</li>`))}
+  <h3>Conviene repasar</h3>${rep}
+  <p class="rep-note">${repEsc(repNoteData())} Una sesión es un periodo de juego; 30 minutos sin actividad inician una nueva.</p>
+  <p class="rep-note"><b>Los resultados se guardan solo en este navegador y no se envían a ningún servidor.</b></p>
+  </div>`;
+}
+function repText(){
+  const C=REPCFG,D=repData(),now=new Date().toISOString();const L=[];
+  L.push('INFORME DE PROGRESO','Para la familia o el profesorado de: '+(S.name||''),
+    'Actividad: '+C.title+' · '+C.subject+', 5.º de primaria','Fecha del informe: '+repDate(now),
+    'Datos registrados desde el '+repDate(REP.desde),
+    'Sesiones: '+(REP.ses?`${REP.ses} (primera: ${repDate(REP.first)}; última: ${repDate(REP.last)})`:'todavía ninguna'),'');
+  L.push(`ZONAS COMPLETADAS: ${D.done.length} de ${C.zones.length}`);
+  D.done.forEach(x=>L.push(`- ${x.name} (${repStars(x.stars)})`));if(!D.done.length)L.push('Ninguna todavía.');
+  L.push('','ACIERTOS AL PRIMER INTENTO','Total: '+(D.tot.n?repFrac(D.tot):'sin datos'));
+  D.zones.forEach(x=>L.push(`- ${x.name}: ${x.r?repFrac(x.r):'sin datos'}`));
+  L.push('','LOGROS');D.logros.forEach(t=>L.push('- '+t));
+  L.push('','CONVIENE REPASAR');
+  if(!D.tot.n)L.push('Todavía no hay retos respondidos desde que se empezaron a registrar los datos.');
+  else if(C.mode==='concept'){
+    if(D.repaso.length){L.push('Conceptos con menos del 70 % de aciertos al primer intento (mínimo, 2 retos):');D.repaso.forEach(x=>L.push(`- ${x.name}: ${repFrac(x.r)}`))}
+    else L.push('Con los datos actuales, ningún concepto baja del 70 % de aciertos al primer intento (mínimo, 2 retos).');
+  }else{
+    if(D.repaso.length){L.push(`${C.srcWords[1].charAt(0).toUpperCase()+C.srcWords[1].slice(1)} con menos del 70 % de aciertos al primer intento (mínimo, 3 retos):`);D.repaso.forEach(x=>L.push(`- ${x.name}: ${repFrac(x.r)}`))}
+    else L.push(`Con los datos actuales, ninguna ${C.srcWords[0]} baja del 70 % de aciertos al primer intento (mínimo, 3 retos).`);
+    if(D.fallados.length){L.push('Retos más fallados:');D.fallados.forEach((x,i)=>L.push(`${i+1}. «${x.txt}» (${x.zone}; ${x.r.n-x.r.ok} ${x.r.n-x.r.ok===1?'fallo':'fallos'} en ${x.r.n} ${x.r.n===1?'intento':'intentos'})`))}
+  }
+  L.push('',repNoteData(),'Los resultados se guardan solo en este navegador y no se envían a ningún servidor.');
+  if(/^https?:/.test(location.protocol))L.push('Actividad en línea: '+location.href.split('#')[0]);
+  return L.join('\n').replace(/ /g,' ');
+}
+function repCopyText(t){
+  const fb=()=>{try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(e){return false}};
+  if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true,()=>fb());
+  return Promise.resolve(fb());
+}
+function repCopy(){repCopyText(repText()).then(ok=>toast(ok?'Informe copiado. Ya puedes pegarlo en un mensaje o en un correo.':'No se ha podido copiar. Prueba con «Imprimir / Guardar PDF».'))}
+function repShare(){
+  const t=repText();
+  if(navigator.share){navigator.share({title:'Informe de progreso · '+REPCFG.title,text:t}).catch(e=>{if(!e||e.name!=='AbortError')repCopy()});return}
+  repCopyText(t).then(ok=>toast(ok?'Este navegador no permite compartir; el informe se ha copiado para que lo pegues donde quieras.':'Este navegador no permite compartir. Prueba con «Imprimir / Guardar PDF».'));
+}
+let repPrintAt=0;
+window.addEventListener('beforeprint',()=>{if(Date.now()-repPrintAt>3000)document.documentElement.classList.remove('rep-printing')});
+function repPrint(){
+  repPrintAt=Date.now();
+  let el=document.getElementById('repPrintBox');
+  if(!el){el=document.createElement('div');el.id='repPrintBox';document.body.appendChild(el)}
+  el.innerHTML=repHTML()+`<p class="rep-foot">${repEsc(REPCFG.title)} · © 2026 NietooteiN · CC BY-NC-SA 4.0</p>`;
+  const root=document.documentElement;root.classList.add('rep-printing');
+  const done=()=>{root.classList.remove('rep-printing');window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  setTimeout(()=>window.print(),30);
+}
+function repOpen(){
+  showOv(`<div class="rep">
+   <p class="rep-kid">${REPCFG.kid()}</p>
+   ${repHTML()}
+   <div class="center rep-acts"><button class="btn" id="repShareB" type="button">Compartir</button><button class="btn ghost" id="repCopyB" type="button">Copiar texto</button><button class="btn ghost" id="repPrintB" type="button">Imprimir / Guardar PDF</button></div>
+   <div class="center"><button class="btn ghost" id="repClose" type="button">Cerrar</button></div>
+   <p class="rep-reset"><button class="rep-link" id="repReset" type="button">Borrar los datos del informe</button></p>
+  </div>`,true);
+  $('#repShareB').onclick=()=>{gcRep('compartido');repShare()};$('#repCopyB').onclick=()=>{gcRep('copiado');repCopy()};$('#repPrintB').onclick=()=>{gcRep('impreso');repPrint()};
+  $('#repClose').onclick=hideOv;
+  $('#repReset').onclick=()=>{
+    showOv(`<div class="rep"><h2>¿Borrar los datos del informe?</h2><p>Se borrarán los intentos, los aciertos y las sesiones registrados desde el ${repDate(REP.desde)}. El progreso del juego (estrellas, logros y nombre) no se toca.</p>
+    <div class="center"><button class="btn ghost" id="repNo" type="button">No, mejor no</button><button class="btn" id="repYes" type="button">Sí, borrar</button></div></div>`,true);
+    $('#repNo').onclick=repOpen;$('#repYes').onclick=()=>{REP=repNew();repSave();repOpen();toast('Datos del informe borrados.')};
+  };
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('repClose'))hideOv()});
+
+/* =========================================================
+   ESTADÍSTICAS DE VISITAS (GoatCounter: anónimas y sin cookies)
+   Solo cuenta en nietootein.github.io (no en archivos locales ni en copias en otras webs).
+   Nunca se envían el nombre ni los resultados.
+   ========================================================= */
+const GC_URL='https://nietootein.goatcounter.com/count',GC_HOST='nietootein.github.io';
+function gcCount(p,t,ev){
+  try{
+    if(location.hostname!==GC_HOST)return;
+    const q=new URLSearchParams({p,t:t||document.title,s:[screen.width,screen.height,window.devicePixelRatio||1].join(','),rnd:Math.random().toString(36).slice(2)});
+    if(ev)q.set('e','true');else if(document.referrer)q.set('r',document.referrer);
+    new Image().src=GC_URL+'?'+q.toString();
+  }catch(e){}
+}
+gcCount(location.pathname);
+function gcRep(a){gcCount('informe-'+a+'-'+KEY.split('-')[0],'Informe '+a+' · '+REPCFG.subject,true)}
+
+</script>
+</body>
+</html>
