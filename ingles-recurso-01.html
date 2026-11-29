@@ -1,0 +1,1579 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pawprint Air: la vuelta al mundo · Inglés 5.º</title>
+<meta name="author" content="NietooteiN">
+<meta name="description" content="Unit 1 «Our World»: countries and flags, nationalities, possessive adjectives, telling the time and reading. Quinto de primaria, Comunidad de Madrid.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%88%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap">
+<style>
+:root{
+  --bg:#f1fbfd;--bg2:#f4efff;--paper:#ffffff;--ink:#2b2346;--muted:#655d88;--line:#e6dcf5;
+  --rosa:#ffb3d4;--rosa2:#ff7fb2;--lila:#cdb8ff;--lila2:#7d5ae6;--agua:#9ff0e2;--agua2:#1fa58f;--crema:#fff1d6;
+  --ok:#1f9e6c;--okbg:#e2f8ee;--ko:#d93d5e;--kobg:#ffe6ec;--gold:#ffc93c;--warnbg:#fff3d1;
+  --display:'Fredoka','Trebuchet MS','Segoe UI',system-ui,sans-serif;--body:'Nunito','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;min-height:100vh;font-family:var(--body);font-weight:700;color:var(--ink);font-size:17px;line-height:1.5;
+  background:radial-gradient(circle at 8% 12%,rgba(159,240,226,.45) 0,transparent 28%),radial-gradient(circle at 92% 6%,rgba(159,240,226,.45) 0,transparent 30%),radial-gradient(circle at 80% 90%,rgba(205,184,255,.35) 0,transparent 32%),var(--bg);background-attachment:fixed;
+  padding-bottom:env(safe-area-inset-bottom,0px)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lila2);outline-offset:3px;border-radius:10px}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.15;margin:0 0 .3em}
+h1{font-size:clamp(1.6rem,4.4vw,2.4rem)}
+h2{font-size:clamp(1.35rem,3.4vw,1.8rem)}
+h3{margin:.2em 0;font-weight:900}
+p{margin:.4em 0}
+.lead{color:var(--muted);max-width:64ch}
+.note{color:var(--muted);font-size:.9rem}
+.center{text-align:center;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.nb{font-variant-numeric:tabular-nums;color:var(--lila2);font-weight:900;white-space:nowrap}
+
+/* cabecera */
+.top{position:sticky;top:0;z-index:20;background:rgba(241,251,253,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:700;font-size:1.15rem;margin-right:auto}
+.brand .bi{width:36px;height:36px;display:inline-block}.brand svg{width:100%;height:100%}
+.pill{display:inline-flex;align-items:center;gap:4px;background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:2px 12px 2px 6px;font-weight:900;font-variant-numeric:tabular-nums}
+.pill span:first-child{width:26px;height:26px;display:inline-block}.pill svg{width:100%;height:100%}
+.pill.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.18)}}
+.icon-btn{background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;font-weight:800;font-size:.92rem}
+.icon-btn:hover{border-color:var(--lila)}
+main{max-width:1080px;margin:0 auto;padding:18px 14px 50px}
+
+/* botones */
+.btn{background:var(--lila2);color:#fff;border:0;border-radius:14px;padding:11px 20px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #5634b8;transition:transform .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #5634b8}
+.btn:disabled{filter:grayscale(.7);opacity:.6;cursor:not-allowed}
+.btn.ghost{background:var(--paper);color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.danger{background:var(--ko);box-shadow:0 4px 0 #94233c}
+.btn.sm{padding:7px 14px;font-size:.92rem;border-radius:11px}
+.linkb{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;padding:4px}
+
+/* bienvenida */
+.welcome{text-align:center;padding:16px 6px 6px;display:flex;flex-direction:column;align-items:center}
+.w-scene{width:min(420px,90vw);margin-bottom:6px}.w-scene svg{width:100%;display:block}
+@media (prefers-reduced-motion:no-preference){.floaty{animation:float 4s ease-in-out infinite}}
+@keyframes float{50%{translate:0 -7px}}
+.welcome h1{font-size:clamp(2rem,6.5vw,3.2rem);color:var(--lila2);text-shadow:0 3px 0 var(--rosa)}
+.namebox{background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:18px;margin:14px auto 6px;max-width:520px;width:100%;box-shadow:0 8px 0 var(--line)}
+.namebox>label{display:block;font-family:var(--display);font-size:1.35rem;margin-bottom:8px}
+.nrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.nrow input{flex:1 1 200px;min-width:0;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-size:1.1rem}
+.gen{border:0;padding:0;margin:14px 0 0;min-width:0}
+.gen legend{font-family:var(--display);font-size:1.2rem;margin:0 auto 8px;padding:0}
+.gen-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gen-row label{position:relative;cursor:pointer;display:inline-block}
+.gen-row input{position:absolute;opacity:0;width:1px;height:1px}
+.gen-row span{display:inline-block;padding:8px 20px;border-radius:999px;background:var(--bg);border:2px solid var(--line);font-weight:900}
+.gen-row input:checked+span{background:var(--lila2);color:#fff;border-color:var(--lila2)}
+.gen-row input:focus-visible+span{outline:3px solid var(--lila2);outline-offset:2px}
+
+/* mapa del laboratorio */
+.maphead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.bench{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:16px;align-items:stretch;background:linear-gradient(180deg,#fff 0,#fff 72%,#d7f4fb 72%);border:2px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 8px 0 var(--line)}
+.bench .speech{align-self:center}
+.bench-art svg{width:100%;height:auto;display:block}
+@media (max-width:640px){.bench{grid-template-columns:1fr}.bench-art{max-width:200px;margin:0 auto}}
+.speech{background:var(--bg2);border:2px solid var(--lila);border-radius:18px;padding:12px 16px;position:relative}
+.speech b{color:var(--lila2)}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.slide{display:flex;gap:12px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:12px;position:relative;box-shadow:0 5px 0 var(--line)}
+.slide.boss{background:linear-gradient(135deg,#fff6e0,#f1ebff 60%,#e6fbf7);border-color:var(--lila)}
+.slide.locked{opacity:.8}
+.lens{flex:0 0 84px;height:84px;border-radius:50%;background:#eaf7f4;border:6px solid #3d3557;overflow:hidden;position:relative}
+.lens svg{width:100%;height:100%;display:block}
+.lens.dim svg{filter:blur(5px) grayscale(.4);opacity:.7}
+.lens .lk{position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:rgba(43,35,70,.45)}
+.lens .lk svg{width:40%;height:40%;filter:none;opacity:1}
+.s-body{flex:1;min-width:0}
+.s-num{font-size:.8rem;color:var(--muted);font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+.s-body h3{font-family:var(--display);font-weight:600;font-size:1.12rem;margin:0;line-height:1.2}
+.s-body p{margin:.15em 0;color:var(--muted);font-size:.9rem}
+.s-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.stars{display:flex;gap:2px}.stars svg{width:22px}
+.left{font-size:.78rem;color:var(--muted);font-weight:800}
+svg.on path{fill:var(--gold);stroke:#9b6b00;stroke-width:1.2}svg.off path{fill:#efe9f7;stroke:#cfc4e4;stroke-width:1.2}
+
+/* juego */
+.playhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.ph-l{display:flex;align-items:center;gap:10px;min-width:0}.ph-ico{width:54px;height:54px;flex:0 0 54px;border-radius:50%;border:4px solid #3d3557;overflow:hidden;background:#eaf7f4}.ph-ico svg{width:100%;height:100%;display:block}
+.playhead h1{font-size:clamp(1.2rem,3.2vw,1.7rem);margin:0}.playhead p{margin:0;color:var(--muted);font-size:.92rem}
+.streak{display:inline-block;margin-left:8px;background:var(--crema);border:2px solid var(--gold);border-radius:999px;padding:0 9px;font-size:.82rem;color:#7a5200}
+.hearts{display:flex;gap:3px}.hearts svg{width:30px}.hearts svg.on path{fill:var(--rosa2);stroke:#a3275a}.hearts svg.off path{fill:#efe9f7;stroke:#cfc4e4}
+.prog{display:flex;gap:5px;margin:6px 0 12px;flex-wrap:wrap}
+.pp{width:clamp(22px,5vw,30px);height:clamp(22px,5vw,30px);border-radius:50%;border:3px solid var(--line);background:var(--paper)}
+.pp.cur{border-color:var(--lila2);box-shadow:0 0 0 3px var(--lila)}
+.pp.ok{background:var(--agua2);border-color:var(--agua2)}.pp.ko{background:var(--rosa2);border-color:var(--rosa2)}
+.qcard{background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 8px 0 var(--line)}
+.qk{display:inline-block;margin:0 0 8px;background:var(--bg2);color:var(--lila2);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:900}
+.qq{font-size:1.1rem;margin-bottom:12px}
+.qq i{color:var(--lila2)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.opt{text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 14px;cursor:pointer;font-weight:800;display:flex;gap:10px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--lila)}
+.opt .bx{flex:0 0 22px;height:22px;border-radius:50%;border:3px solid var(--lila);margin-top:2px;background:#fff}
+.multi .opt .bx{border-radius:6px}
+.opt[aria-checked="true"]{border-color:var(--lila2);background:var(--bg2)}
+.opt[aria-checked="true"] .bx{background:var(--lila2);border-color:var(--lila2);box-shadow:inset 0 0 0 3px #fff}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .bx{border-color:var(--ok)}
+.opt.wrong{border-color:var(--ko);background:var(--kobg)}
+.opt.missed{border-style:dashed;border-color:var(--ok)}
+.opt:disabled{cursor:default}
+
+/* clasificar */
+.cls{display:flex;flex-direction:column;gap:8px}
+.crow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:8px 10px}
+.crow .it{flex:1 1 180px;font-weight:900}
+.crow .bins{display:flex;gap:6px;flex-wrap:wrap}
+.bin{background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;font-weight:800;font-size:.9rem}
+.bin[aria-pressed="true"]{background:var(--lila2);border-color:var(--lila2);color:#fff}
+.crow.right{border-color:var(--ok);background:var(--okbg)}.crow.wrong{border-color:var(--ko);background:var(--kobg)}
+.crow .sol{flex-basis:100%;font-size:.88rem;color:var(--ko)}
+.bin:disabled{cursor:default}
+
+/* ordenar */
+.ordw{display:grid;gap:10px}
+.ord-src,.ord-dst{display:flex;flex-direction:column;gap:6px;min-height:46px;background:var(--bg);border:2px dashed var(--line);border-radius:14px;padding:8px}
+.ord-dst{border-style:solid;background:#fff}
+.ord-lab{font-size:.85rem;color:var(--muted);font-weight:900;margin:2px 0}
+.chip{text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;font-weight:800;display:flex;gap:10px;align-items:center}
+.ord-dst .chip{background:var(--bg2);border-color:var(--lila)}
+.chip .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--lila2);color:#fff;display:grid;place-items:center;font-size:.85rem}
+.chip.right{border-color:var(--ok);background:var(--okbg)}.chip.wrong{border-color:var(--ko);background:var(--kobg)}
+.chip:disabled{cursor:default}
+.ord-empty{color:var(--muted);font-size:.9rem;padding:6px}
+
+/* rotular */
+.lblw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:center}
+@media (max-width:640px){.lblw{grid-template-columns:1fr}}
+.lblart{background:#f7fbff;border:2px solid var(--line);border-radius:18px;padding:6px}
+.lblart svg{width:100%;height:auto;display:block}
+.lblsel{display:flex;flex-direction:column;gap:8px}
+.lrow{display:flex;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px 10px;flex-wrap:wrap}
+.lrow .n{flex:0 0 28px;height:28px;border-radius:50%;background:#3d3557;color:#fff;display:grid;place-items:center;font-weight:900}
+.lrow select{flex:1;min-width:0;padding:7px 8px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:800}
+.lrow.right{border-color:var(--ok);background:var(--okbg)}.lrow.wrong{border-color:var(--ko);background:var(--kobg)}
+.lrow .sol{flex-basis:100%;font-size:.88rem;color:var(--ko);padding-left:38px}
+
+/* microscopio */
+.micw{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-bottom:12px}
+@media (max-width:640px){.micw{grid-template-columns:1fr;justify-items:center}}
+.eyepiece{width:min(240px,64vw);aspect-ratio:1;border-radius:50%;background:#1e1a30;padding:14px;box-shadow:0 0 0 6px #3d3557,0 10px 0 6px #2a2440;position:relative}
+.eyepiece .view{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#eef9f6;position:relative}
+.eyepiece .view svg{width:100%;height:100%;display:block;transition:filter .12s}
+.eyepiece .view::after{content:'';position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 30px 12px rgba(30,26,48,.55);pointer-events:none}
+.eyepiece .zoom{position:absolute;right:-6px;bottom:-6px;background:var(--gold);color:var(--ink);border-radius:999px;padding:2px 10px;font-weight:900;font-size:.85rem;box-shadow:0 3px 0 #b88600}
+.focus{width:100%;max-width:340px}
+.focus label{display:block;font-weight:900;margin-bottom:4px}
+.focus input[type=range]{width:100%;accent-color:var(--lila2);height:30px}
+.fstate{font-size:.9rem;color:var(--muted);min-height:1.5em}
+.fstate.ok{color:var(--ok)}
+.micq{font-size:1.05rem}
+
+/* número */
+.numrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.numrow label{font-weight:900}
+.numin{padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:#fff;font-size:1.15rem;width:12ch;font-variant-numeric:tabular-nums}
+.numin.right{border-color:var(--ok);background:var(--okbg)}.numin.wrong{border-color:var(--ko);background:var(--kobg)}
+.numrow .sol{flex-basis:100%;color:var(--ko);font-size:.92rem}
+.sol:empty{display:none}
+.btn[aria-disabled="true"]{filter:grayscale(.7);opacity:.6}
+.icon-btn svg{width:20px;height:20px;display:block}
+@media (max-width:560px){.brand span:last-child{display:none}.icon-btn{padding:3px 9px;font-size:.86rem}.top-in{gap:6px}}
+@media (max-width:420px){.brand .bi{display:none}.top-in{padding:8px 10px}.pill{padding:2px 10px 2px 4px}}
+
+/* gráfico */
+.chart{max-width:520px;margin:6px auto 12px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px}
+.chart svg{width:100%;height:auto;display:block}
+
+/* pistas y respuestas */
+.hintbox{margin-top:12px;background:var(--warnbg);border:2px solid var(--gold);border-radius:14px;padding:10px 14px}
+.fb{margin-top:14px;border-radius:16px;display:flex;gap:12px;align-items:flex-start}
+.fb:empty{display:none}
+.fb.good,.fb.bad,.fb.warn{padding:12px 14px}
+.fb.good{background:var(--okbg);border:2px solid var(--ok)}
+.fb.bad{background:var(--kobg);border:2px solid var(--ko)}
+.fb.warn{background:var(--warnbg);border:2px solid var(--gold)}
+.fb .pip{flex:0 0 58px}.fb .pip svg{width:100%;display:block}
+.fbt{font-family:var(--display);font-weight:700;font-size:1.15rem;margin:0 0 4px}
+.exp{font-size:.98rem}
+.acts{display:flex;gap:10px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+
+/* capas */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(43,35,70,.55);display:grid;place-items:center;padding:16px;overflow:auto}
+.ov-card{background:var(--paper);border-radius:24px;padding:22px;max-width:560px;width:100%;box-shadow:0 14px 0 rgba(0,0,0,.15);text-align:center;max-height:calc(100vh - 32px);overflow:auto}
+.ov-card.wide{max-width:860px;text-align:left}
+.big-stars{display:flex;gap:6px;justify-content:center;margin:8px 0}.big-stars svg{width:56px}
+.gain{color:var(--lila2)}
+.disc-art{width:170px;height:170px;margin:0 auto 8px;border-radius:50%;border:8px solid #3d3557;overflow:hidden;background:#eaf7f4}
+.disc-art svg{width:100%;height:100%;display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;margin:8px 0}
+.tab{flex:0 0 auto;background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:900}
+.tab[aria-selected="true"]{background:var(--lila2);border-color:var(--lila2);color:#fff}
+.bookc h3{font-family:var(--display);font-weight:600;color:var(--lila2);margin-top:14px}
+.bookc .eq{background:var(--bg2);border-radius:12px;padding:8px 12px}
+.tblw{overflow-x:auto}
+.bookc table{border-collapse:collapse;width:100%;font-size:.92rem;margin:6px 0}
+.bookc th,.bookc td{border:2px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.bookc th{background:var(--bg2)}
+
+/* atlas */
+.atlas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:14px;text-align:center;box-shadow:0 5px 0 var(--line)}
+.card .disc-art{width:120px;height:120px;border-width:6px}
+.card.sil .disc-art svg{filter:blur(7px) grayscale(1);opacity:.5}
+.card h3{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:4px 0}
+.card .tag{display:inline-block;background:var(--agua);border-radius:999px;padding:1px 10px;font-size:.78rem;font-weight:900;margin-bottom:4px}
+.card p{font-size:.9rem;color:var(--muted);margin:.2em 0;text-align:left}
+
+/* carnet */
+.carnet{border:4px solid var(--lila2);border-radius:22px;padding:18px;background:linear-gradient(135deg,#fff0f7,#f1ebff 55%,#e6fbf7);text-align:center}
+.carnet h2{color:var(--lila2)}
+.carnet .who{font-family:var(--display);font-size:2rem;margin:4px 0}
+.carnet .pipc{width:110px;margin:0 auto}
+@media print{body *{visibility:hidden}.carnet,.carnet *{visibility:visible}.carnet{position:absolute;left:0;top:0;width:100%}}
+
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:14px;z-index:60;transition:transform .25s;max-width:90vw;text-align:center}
+#toast:empty{display:none}
+#toast{visibility:hidden}
+#toast.on{transform:translate(-50%,0);visibility:visible}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:70}
+.credit{text-align:center;color:var(--muted);font-size:.85rem;padding:0 14px 20px}
+.credit a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---- Informe para la familia o el profesorado ---- */
+.repbar{display:flex;justify-content:center;margin:22px 0 8px}
+.ov-card:has(.rep){max-width:760px}
+.rep{text-align:left}
+.rep h2{text-align:center}
+.rep-kid{text-align:center;margin:0 0 12px}
+div.rep-doc{background:#fff;color:#1f1f24;border:1px solid #d9d6e3;border-radius:14px;padding:18px 20px;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;font-weight:400;line-height:1.45;text-align:left;box-shadow:none}
+div.rep-doc h2{font-family:inherit;font-size:1.35rem;font-weight:700;color:#1f1f24;margin:0 0 4px;text-align:left;text-shadow:none}
+div.rep-doc h3{font-family:inherit;font-size:1.02rem;font-weight:700;color:#1f1f24;margin:16px 0 6px;padding-bottom:3px;border-bottom:1px solid #e4e2ea;text-shadow:none}
+div.rep-doc p{margin:4px 0;color:#1f1f24;font-weight:400;font-size:1em}
+div.rep-doc b{font-weight:700;color:inherit}
+div.rep-doc ul,div.rep-doc ol{margin:4px 0;padding-left:1.4em}
+div.rep-doc li{margin:2px 0;font-weight:400;color:#1f1f24}
+div.rep-doc table{border-collapse:collapse;width:100%;margin:4px 0;background:none;font-size:1em}
+div.rep-doc th,div.rep-doc td{border:0;border-bottom:1px solid #eeecf3;padding:4px 6px;text-align:left;vertical-align:top;font-weight:400;color:#1f1f24;background:none}
+div.rep-doc .rep-meta th{width:9.5em;font-weight:700;white-space:nowrap}
+div.rep-doc .rep-n{white-space:nowrap;text-align:right}
+div.rep-doc .rep-b{width:96px}
+div.rep-doc .rep-bar{display:inline-block;width:90px;height:9px;border-radius:5px;background:#e9e7ef;overflow:hidden;vertical-align:middle}
+div.rep-doc .rep-bar i{display:block;height:100%;background:#5b6fd6}
+div.rep-doc .rep-mut{color:#6a6676}
+div.rep-doc .rep-for{font-size:1.05em}
+div.rep-doc .rep-note{font-size:.86em;color:#55515f;margin-top:10px}
+.rep-acts{margin-top:14px}
+.rep-reset{text-align:center;margin:10px 0 0}
+.rep-link{background:none;border:0;padding:2px 0;font:inherit;font-size:.85rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:inherit;opacity:.8}
+#repPrintBox{display:none}
+@media (max-width:520px){div.rep-doc{padding:14px 12px}div.rep-doc .rep-b{display:none}div.rep-doc .rep-meta th{width:auto;white-space:normal}}
+@media print{
+  html.rep-printing,html.rep-printing body{background:#fff!important;min-height:0!important}
+  html.rep-printing body::before,html.rep-printing body::after{display:none!important}
+  html.rep-printing body>*:not(#repPrintBox){display:none!important}
+  html.rep-printing #repPrintBox{display:block!important;position:static!important}
+  html.rep-printing #repPrintBox,html.rep-printing #repPrintBox *{visibility:visible!important}
+  html.rep-printing div.rep-doc{border:0;padding:0;font-size:11.5pt}
+  html.rep-printing div.rep-doc .rep-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html.rep-printing .rep-foot{font:9pt system-ui,Arial,sans-serif;color:#666;margin-top:14px}
+}
+
+/* ---- Inglés: tema del cielo ---- */
+:root{--bg:#eef7ff;--sky:#cfe9ff;--sky2:#3b8fd9;--navy:#27407a;--line:#dbe4f5}
+body{background:radial-gradient(circle at 8% 12%,rgba(255,255,255,.95) 0,transparent 16%),radial-gradient(circle at 14% 16%,rgba(255,255,255,.8) 0,transparent 12%),radial-gradient(circle at 88% 8%,rgba(255,241,214,.9) 0,transparent 22%),radial-gradient(circle at 80% 92%,rgba(205,184,255,.3) 0,transparent 30%),linear-gradient(180deg,#e3f2ff,#f4f0ff);background-attachment:fixed}
+.top{background:rgba(238,247,255,.9)}
+.lens{background:#dff0ff;border-color:var(--navy);box-shadow:inset 0 0 0 3px #fff}
+.ph-ico{border-color:var(--navy);background:#dff0ff}
+.bench{background:linear-gradient(180deg,#fff 0,#fff 74%,#dff0ff 74%)}
+.disc-art{border-color:var(--navy);background:#fff6e4}
+.welcome h1{color:var(--navy);text-shadow:0 3px 0 var(--lila)}
+.qq{font-size:1.15rem}
+.es{display:block;margin-top:6px;background:#fff7e6;border:2px dashed var(--gold);border-radius:12px;padding:6px 10px;font-size:.95rem;color:#6b4a00}
+.es[hidden]{display:none}
+.trbtn{background:none;border:2px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:900;color:var(--muted);cursor:pointer;margin-left:6px;vertical-align:middle}
+.trbtn:hover{border-color:var(--gold)}
+.qkrow{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin-bottom:8px}.qkrow .qk{margin:0}
+/* banderas */
+.flag{display:inline-block;line-height:0}.flag svg{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 0 0 2px rgba(39,64,122,.25)}
+.bigflag{width:min(240px,62vw);margin:0 auto 12px}
+.opts.flags{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.opts.flags .opt{align-items:center;justify-content:center}.opts.flags .flag{width:110px}
+.flagrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 auto 12px}
+.flagrow figure{margin:0;text-align:center;width:min(130px,28vw)}.flagrow figcaption{font-weight:900;font-size:.9rem;margin-top:4px}
+/* reloj */
+.clockbig{width:min(220px,60vw);margin:0 auto 12px}.clockbig svg{width:100%;display:block}
+.opts.clocks{grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))}
+.opts.clocks .opt{justify-content:center;align-items:center}.opts.clocks .oclk{width:110px;display:block}.opts.clocks .oclk svg{width:100%;display:block}
+.digital{display:inline-block;font-family:'Courier New',ui-monospace,monospace;font-weight:900;font-size:2.4rem;letter-spacing:.08em;color:#ff5f6d;background:#22243a;border-radius:14px;padding:6px 18px;box-shadow:inset 0 0 0 3px #3b3e5e,0 5px 0 #11121f;font-variant-numeric:tabular-nums}
+.digital.sm{font-size:1.25rem;padding:3px 10px;border-radius:9px}
+.digiwrap{text-align:center;margin:0 auto 12px}
+.clkw{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+.clkw .clockbig{margin:0}
+.clkbtns{display:grid;grid-template-columns:auto auto;gap:8px}
+.clkbtns .lab{grid-column:1/-1;text-align:center;font-weight:900;color:var(--muted);font-size:.85rem;margin-top:4px}
+/* panel de salidas */
+.board{background:#1d2033;color:#ffd75e;border-radius:14px;padding:10px 12px;margin:0 auto 12px;max-width:460px;font-family:'Courier New',ui-monospace,monospace;font-weight:900;box-shadow:0 6px 0 #0d0f1a}
+.board table{width:100%;border-collapse:collapse}.board th{color:#9fb4ff;text-align:left;font-size:.8rem;padding:2px 6px}.board td{padding:3px 6px;border-top:1px solid #33375a;font-size:1rem}
+.board td.st{color:#7cf0b0}.board td.st.del{color:#ff8a8a}
+/* huecos */
+.gapline{font-size:1.15rem;line-height:2.4;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:6px 12px;margin:6px 0}
+.gapin{font:inherit;font-weight:800;border:0;border-bottom:3px solid var(--lila2);background:#fff;border-radius:8px 8px 0 0;padding:2px 8px;min-width:6ch;color:var(--ink)}
+.gapin:focus{outline:3px solid var(--lila);outline-offset:1px}
+.gapin.right{border-color:var(--ok);background:var(--okbg)}.gapin.wrong{border-color:var(--ko);background:var(--kobg)}
+select.gapin{padding:3px 6px;cursor:pointer}
+.gapsol{display:inline-block;color:var(--ko);font-size:.85rem;line-height:1.3;margin:0 6px 0 4px;vertical-align:middle}
+.gapsol:empty{display:none}
+.wordbank{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.wordbank span{background:var(--bg2);border:2px solid var(--lila);border-radius:999px;padding:1px 10px;font-weight:900;font-size:.92rem}
+/* emparejar */
+.mrow{display:flex;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px 10px;margin:6px 0;flex-wrap:wrap}
+.mrow .it{flex:1 1 140px;font-weight:900;display:flex;align-items:center;gap:8px}.mrow .it .flag{width:44px}
+.mrow select{flex:1 1 160px;min-width:0;padding:7px 8px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:800}
+.mrow.right{border-color:var(--ok);background:var(--okbg)}.mrow.wrong{border-color:var(--ko);background:var(--kobg)}
+.mrow .sol{flex-basis:100%;font-size:.88rem;color:var(--ko)}
+/* letras */
+.ordw.letters .ord-src,.ordw.letters .ord-dst,.ordw.words .ord-src,.ordw.words .ord-dst{flex-direction:row;flex-wrap:wrap}
+.ordw.letters .chip{font-family:var(--display);font-size:1.3rem;padding:6px 12px;min-width:44px;justify-content:center}
+.ordw.letters .chip .n,.ordw.words .chip .n{display:none}
+/* pintar bandera */
+.paintw{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+.paintflag{width:min(260px,70vw)}.paintflag svg{width:100%;display:block;border-radius:6px;box-shadow:0 0 0 3px var(--navy)}
+.paintflag .stripe{cursor:pointer}.paintflag .stripe:focus-visible{outline:none;stroke:#ff7fb2;stroke-width:3}
+.palette{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.sw{display:flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--line);border-radius:999px;padding:3px 10px 3px 4px;cursor:pointer;font-weight:900;font-size:.92rem}
+.sw i{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.sw[aria-pressed="true"]{border-color:var(--lila2);box-shadow:0 0 0 3px var(--lila)}
+/* textos */
+.txtcard{background:#fffdf6;border:2px solid #f0d59a;border-radius:16px;padding:10px 14px;margin:0 0 12px;font-size:1rem}
+.txtcard h4{font-family:var(--display);margin:0 0 4px;color:var(--navy);font-size:1.1rem}
+.txtcard p{margin:.3em 0}
+.txtcard.mail{background:#f7fbff;border-color:#b9d4f5}
+.txtcard .facts{display:grid;grid-template-columns:auto 1fr;gap:2px 10px}.txtcard .facts b{white-space:nowrap}
+.kidcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-bottom:12px}
+.kidcard{background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px 12px;font-size:.95rem}
+.kidcard h4{margin:0 0 4px;font-family:var(--display);display:flex;align-items:center;gap:8px}.kidcard .flag{width:40px}
+.kidcard p{margin:1px 0}
+.transcript{background:#f4f0ff;border:2px dashed var(--lila);border-radius:12px;padding:6px 12px;margin:0 0 10px}
+.speechnote{font-size:.85rem;color:var(--muted);text-align:center;margin:-6px 0 10px}
+.fb .es{margin-top:8px}
+.speech .trbtn{margin:6px 0 0}
+.maptip{margin:8px 0 0}
+.btn.play{flex-direction:row;white-space:nowrap}
+/* guía */
+.bookc .flagtab td .flag{width:46px}
+.natgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+.natgrid div{display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:10px;padding:4px 8px;font-size:.92rem}.natgrid .flag{width:38px;flex:0 0 38px}
+.clockrow{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.clockrow figure{margin:0;width:120px;text-align:center}.clockrow svg{width:100%}.clockrow figcaption{font-size:.85rem;font-weight:900}
+.carnet{border-color:var(--navy);background:linear-gradient(135deg,#e3f2ff,#f1ebff 55%,#fff6e4)}
+.carnet h2{color:var(--navy)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand" id="brand"></div>
+  <span class="pill" title="Air miles (millas)"><span id="coinIco"></span><span id="coins">0</span></span>
+  <button class="icon-btn" id="mapBtn" type="button" hidden>Map</button>
+  <button class="icon-btn" id="atlasBtn" type="button" hidden>Suitcase</button>
+  <button class="icon-btn" id="bookBtn" type="button" hidden>Travel guide</button>
+  <button class="icon-btn" id="soundBtn" type="button" aria-pressed="true" aria-label="Efectos de sonido" title="Efectos de sonido"></button>
+</div></header>
+<main id="app"></main>
+<footer class="credit">© 2026 NietooteiN · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a></footer>
+<div id="ovRoot"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script>
+/* =========================================================
+   UTILIDADES
+   ========================================================= */
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const uniq=a=>[...new Set(a)];
+const capF=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const INK='#2b2346';
+const sv=(inner,vb)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">${inner}</svg>`;
+
+/* =========================================================
+   PAÍSES, NACIONALIDADES Y CAPITALES
+   b: aparece en el libro (Student's Book / Activity Book). El resto, en el mapa mental del cuaderno
+   (y Ireland, Singapore: Word Work y Culture del libro).
+   ========================================================= */
+const C=[
+ {k:'brazil',n:'Brazil',es:'Brasil',nat:'Brazilian',cap:'Brasília',b:1,d:'green with a yellow diamond and a blue circle',cols:['green','yellow','blue','white']},
+ {k:'china',n:'China',es:'China',nat:'Chinese',cap:'Beijing',b:1,d:'red with five yellow stars',cols:['red','yellow']},
+ {k:'france',n:'France',es:'Francia',nat:'French',cap:'Paris',b:1,d:'three vertical stripes: blue, white and red',cols:['blue','white','red']},
+ {k:'germany',n:'Germany',es:'Alemania',nat:'German',cap:'Berlin',b:1,d:'three horizontal stripes: black, red and yellow',cols:['black','red','yellow']},
+ {k:'india',n:'India',es:'India',nat:'Indian',cap:'New Delhi',b:1,d:'orange, white and green stripes with a blue wheel in the centre',cols:['orange','white','green','blue']},
+ {k:'japan',n:'Japan',es:'Japón',nat:'Japanese',cap:'Tokyo',b:1,d:'white with a red circle in the centre',cols:['white','red']},
+ {k:'mexico',n:'Mexico',es:'México',nat:'Mexican',cap:'Mexico City',b:1,d:'green, white and red vertical stripes with an eagle eating a snake',cols:['green','white','red']},
+ {k:'morocco',n:'Morocco',es:'Marruecos',nat:'Moroccan',cap:'Rabat',b:1,d:'red with a green star',cols:['red','green']},
+ {k:'russia',n:'Russia',es:'Rusia',nat:'Russian',cap:'Moscow',b:1,d:'three horizontal stripes: white, blue and red',cols:['white','blue','red']},
+ {k:'sweden',n:'Sweden',es:'Suecia',nat:'Swedish',cap:'Stockholm',b:1,d:'blue with a yellow cross',cols:['blue','yellow']},
+ {k:'singapore',n:'Singapore',es:'Singapur',nat:'Singaporean',cap:'Singapore',b:1,d:'red and white with a white moon and five white stars',cols:['red','white']},
+ {k:'ireland',n:'Ireland',es:'Irlanda',nat:'Irish',cap:'Dublin',b:1,d:'three vertical stripes: green, white and orange',cols:['green','white','orange']},
+ {k:'spain',n:'Spain',es:'España',nat:'Spanish',cap:'Madrid',d:'red, yellow and red horizontal stripes (the yellow stripe is very wide)',cols:['red','yellow']},
+ {k:'netherlands',n:'the Netherlands',es:'Países Bajos',nat:'Dutch',cap:'Amsterdam',d:'three horizontal stripes: red, white and blue',cols:['red','white','blue'],alt:['Netherlands','Holland']},
+ {k:'uruguay',n:'Uruguay',es:'Uruguay',nat:'Uruguayan',cap:'Montevideo',d:'white and blue stripes with a yellow sun in the corner',cols:['white','blue','yellow']},
+ {k:'argentina',n:'Argentina',es:'Argentina',nat:'Argentinian',cap:'Buenos Aires',d:'light blue, white and light blue stripes with a yellow sun in the centre',cols:['blue','white','yellow'],natAlt:['Argentine']},
+ {k:'skorea',n:'South Korea',es:'Corea del Sur',nat:'South Korean',cap:'Seoul',d:'white with a red and blue circle and four black symbols',cols:['white','red','blue','black'],natAlt:['Korean']},
+ {k:'nkorea',n:'North Korea',es:'Corea del Norte',nat:'North Korean',cap:'Pyongyang',d:'blue, red and blue stripes with a red star in a white circle',cols:['blue','red','white']},
+ {k:'colombia',n:'Colombia',es:'Colombia',nat:'Colombian',cap:'Bogotá',d:'yellow, blue and red horizontal stripes (the yellow stripe is very wide)',cols:['yellow','blue','red'],capAlt:['Bogota']},
+ {k:'uk',n:'the UK',es:'Reino Unido',nat:'British',cap:'London',d:'blue with red and white crosses',cols:['blue','red','white'],alt:['UK','the United Kingdom','United Kingdom','Great Britain','Britain']},
+ {k:'italy',n:'Italy',es:'Italia',nat:'Italian',cap:'Rome',d:'three vertical stripes: green, white and red',cols:['green','white','red']},
+ {k:'venezuela',n:'Venezuela',es:'Venezuela',nat:'Venezuelan',cap:'Caracas',d:'yellow, blue and red stripes with white stars',cols:['yellow','blue','red','white']},
+ {k:'peru',n:'Peru',es:'Perú',nat:'Peruvian',cap:'Lima',d:'three vertical stripes: red, white and red',cols:['red','white']},
+ {k:'portugal',n:'Portugal',es:'Portugal',nat:'Portuguese',cap:'Lisbon',d:'green and red with a yellow circle',cols:['green','red','yellow']},
+ {k:'usa',n:'the USA',es:'Estados Unidos',nat:'American',cap:'Washington, D.C.',d:'red and white stripes with white stars on blue',cols:['red','white','blue'],alt:['USA','US','the US','America','the United States','United States','the United States of America','United States of America'],capAlt:['Washington','Washington DC','Washington D.C']},
+ {k:'belgium',n:'Belgium',es:'Bélgica',nat:'Belgian',cap:'Brussels',d:'three vertical stripes: black, yellow and red',cols:['black','yellow','red']}
+];
+const CK=k=>C.find(c=>c.k===k);
+const BOOKC=C.filter(c=>c.b);
+const cName=c=>c.n;                      // con «the» cuando lo lleva
+const cBare=c=>c.n.replace(/^the /,'');   // sin «the» (para tablas)
+const cNameCap=c=>capF(c.n);
+const cAnswers=c=>uniq([c.n,cBare(c),...(c.alt||[])]);
+const natAnswers=c=>uniq([c.nat,...(c.natAlt||[])]);
+
+/* colores (nombres en inglés) */
+const COL={red:'#e0303b',white:'#ffffff',blue:'#2f5fbf',green:'#1f9d55',yellow:'#ffd23f',black:'#222222',orange:'#ff8c2a'};
+const COLES={red:'rojo',white:'blanco',blue:'azul',green:'verde',yellow:'amarillo',black:'negro',orange:'naranja'};
+
+/* =========================================================
+   BANDERAS (dibujos simplificados, 3:2)
+   ========================================================= */
+function starPath(cx,cy,r,rot=-90){let d='';for(let i=0;i<10;i++){const rr=i%2?r*.4:r;const a=(rot+i*36)*Math.PI/180;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(2)+' '+(cy+rr*Math.sin(a)).toFixed(2)}return d+'Z'}
+const tv=(a,b,c)=>`<rect width="20" height="40" fill="${a}"/><rect x="20" width="20" height="40" fill="${b}"/><rect x="40" width="20" height="40" fill="${c}"/>`;
+const th=(a,b,c)=>`<rect width="60" height="13.4" fill="${a}"/><rect y="13.3" width="60" height="13.4" fill="${b}"/><rect y="26.6" width="60" height="13.4" fill="${c}"/>`;
+const FLAGS={
+ japan:()=>`<rect width="60" height="40" fill="#fff"/><circle cx="30" cy="20" r="12" fill="#bc002d"/>`,
+ france:()=>tv('#0055a4','#fff','#ef4135'),
+ italy:()=>tv('#009246','#fff','#ce2b37'),
+ ireland:()=>tv('#169b62','#fff','#ff883e'),
+ belgium:()=>tv('#111','#fdda24','#ef3340'),
+ peru:()=>tv('#d91023','#fff','#d91023'),
+ germany:()=>th('#111','#dd0000','#ffce00'),
+ netherlands:()=>th('#ae1c28','#fff','#21468b'),
+ russia:()=>th('#fff','#0039a6','#d52b1e'),
+ spain:()=>`<rect width="60" height="40" fill="#c60b1e"/><rect y="10" width="60" height="20" fill="#ffc400"/>`,
+ colombia:()=>`<rect width="60" height="20" fill="#fcd116"/><rect y="20" width="60" height="10" fill="#003893"/><rect y="30" width="60" height="10" fill="#ce1126"/>`,
+ sweden:()=>`<rect width="60" height="40" fill="#006aa7"/><rect x="17" width="7.5" height="40" fill="#fecc00"/><rect y="16.25" width="60" height="7.5" fill="#fecc00"/>`,
+ mexico:()=>tv('#006847','#fff','#ce1126')+`<path d="M23.5 23 Q30 30 36.5 23" fill="none" stroke="#3a7d2c" stroke-width="1.6"/><path d="M25 16 Q27 12 30 13 Q33 12 35 16 Q33 15 31.5 17 L31 22 Q30 24 29 22 L28.5 17 Q27 15 25 16Z" fill="#8a5a2b"/><circle cx="30.4" cy="12.6" r="1.6" fill="#8a5a2b"/><path d="M26.5 21 q2 -2 3.5 0 t3.5 0" fill="none" stroke="#5fae3a" stroke-width="1"/>`,
+ india:()=>th('#ff9933','#fff','#138808')+`<circle cx="30" cy="20" r="5" fill="none" stroke="#000080" stroke-width=".9"/>${Array.from({length:12},(_,i)=>{const a=i*15*Math.PI/180;return `<line x1="${(30-5*Math.cos(a)).toFixed(2)}" y1="${(20-5*Math.sin(a)).toFixed(2)}" x2="${(30+5*Math.cos(a)).toFixed(2)}" y2="${(20+5*Math.sin(a)).toFixed(2)}" stroke="#000080" stroke-width=".35"/>`}).join('')}<circle cx="30" cy="20" r="1" fill="#000080"/>`,
+ china:()=>`<rect width="60" height="40" fill="#de2910"/><path d="${starPath(10,10,6)}" fill="#ffde00"/>${[[20,4,-60],[24,8,-80],[24,14,-100],[20,18,-120]].map(([x,y,r])=>`<path d="${starPath(x,y,2,r)}" fill="#ffde00"/>`).join('')}`,
+ brazil:()=>`<rect width="60" height="40" fill="#009c3b"/><path d="M5 20 L30 4 L55 20 L30 36Z" fill="#ffdf00"/><circle cx="30" cy="20" r="8.5" fill="#002776"/><path d="M21.8 18 Q30 15.5 38.4 21.6 L38.1 23 Q30 17.3 21.6 19.5Z" fill="#fff"/>`,
+ morocco:()=>`<rect width="60" height="40" fill="#c1272d"/><path d="${(()=>{let d='';for(let i=0;i<5;i++){const a=(-90+i*144)*Math.PI/180;d+=(i?'L':'M')+(30+9*Math.cos(a)).toFixed(2)+' '+(21+9*Math.sin(a)).toFixed(2)}return d+'Z'})()}" fill="none" stroke="#006233" stroke-width="1.6" stroke-linejoin="round"/>`,
+ argentina:()=>th('#74acdf','#fff','#74acdf')+`<g stroke="#f6b40e" stroke-width=".8">${Array.from({length:12},(_,i)=>{const a=i*30*Math.PI/180;return `<line x1="30" y1="20" x2="${(30+5.6*Math.cos(a)).toFixed(2)}" y2="${(20+5.6*Math.sin(a)).toFixed(2)}"/>`}).join('')}</g><circle cx="30" cy="20" r="3.2" fill="#f6b40e" stroke="#85340a" stroke-width=".4"/>`,
+ uruguay:()=>`<rect width="60" height="40" fill="#fff"/>${[1,3,5,7].map(i=>`<rect y="${(i*40/9).toFixed(2)}" width="60" height="${(40/9).toFixed(2)}" fill="#0038a8"/>`).join('')}<rect width="22" height="22.2" fill="#fff"/><g stroke="#fcd116" stroke-width=".9">${Array.from({length:12},(_,i)=>{const a=i*30*Math.PI/180;return `<line x1="11" y1="11" x2="${(11+7*Math.cos(a)).toFixed(2)}" y2="${(11+7*Math.sin(a)).toFixed(2)}"/>`}).join('')}</g><circle cx="11" cy="11" r="3.8" fill="#fcd116" stroke="#7b3f00" stroke-width=".4"/>`,
+ venezuela:()=>th('#ffcc00','#00247d','#cf142b')+Array.from({length:8},(_,i)=>{const a=(200+i*20)*Math.PI/180;return `<path d="${starPath(30+9*Math.cos(a),26+9*Math.sin(a),1.4)}" fill="#fff"/>`}).join(''),
+ portugal:()=>`<rect width="60" height="40" fill="#ff0000"/><rect width="24" height="40" fill="#006600"/><circle cx="24" cy="20" r="7" fill="none" stroke="#ffcc00" stroke-width="2"/><path d="M20.5 16 H27.5 V21.5 Q24 25.5 20.5 21.5Z" fill="#fff" stroke="#ff0000" stroke-width="1"/>`,
+ uk:()=>`<rect width="60" height="40" fill="#012169"/><path d="M0 0 L60 40 M60 0 L0 40" stroke="#fff" stroke-width="7"/><path d="M0 0 L60 40 M60 0 L0 40" stroke="#c8102e" stroke-width="2.4"/><path d="M30 0 V40 M0 20 H60" stroke="#fff" stroke-width="11"/><path d="M30 0 V40 M0 20 H60" stroke="#c8102e" stroke-width="6.5"/>`,
+ usa:()=>`<rect width="60" height="40" fill="#fff"/>${Array.from({length:7},(_,i)=>`<rect y="${(i*2*40/13).toFixed(2)}" width="60" height="${(40/13).toFixed(2)}" fill="#b22234"/>`).join('')}<rect width="25" height="21.6" fill="#3c3b6e"/><g fill="#fff">${Array.from({length:30},(_,i)=>`<circle cx="${2.4+(i%6)*4}" cy="${2.4+Math.floor(i/6)*4.2}" r=".9"/>`).join('')}</g>`,
+ skorea:()=>`<rect width="60" height="40" fill="#fff"/><g transform="rotate(33.7 30 20)"><path d="M22 20 A8 8 0 0 1 38 20 A4 4 0 0 1 30 20 A4 4 0 0 0 22 20Z" fill="#cd2e3a"/><path d="M22 20 A8 8 0 0 0 38 20 A4 4 0 0 0 30 20 A4 4 0 0 1 22 20Z" fill="#0047a0"/></g>${[[11,8,-56.3],[49,32,-56.3],[49,8,56.3],[11,32,56.3]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="#000"><rect x="-1.2" y="-4" width="2" height="8"/><rect x="1.6" y="-4" width="2" height="8"/><rect x="-4" y="-4" width="2" height="8"/></g>`).join('')}`,
+ nkorea:()=>`<rect width="60" height="40" fill="#024fa2"/><rect y="7" width="60" height="26" fill="#fff"/><rect y="8.6" width="60" height="22.8" fill="#ed1c27"/><circle cx="21" cy="20" r="7.4" fill="#fff"/><path d="${starPath(21,20.6,7)}" fill="#ed1c27"/>`,
+ singapore:()=>`<rect width="60" height="40" fill="#fff"/><rect width="60" height="20" fill="#ef3340"/><circle cx="11" cy="10" r="6" fill="#fff"/><circle cx="13.4" cy="10" r="5.6" fill="#ef3340"/>${[[18,5.6],[21,8],[20,11.6],[16,11.6],[15,8]].map(([x,y])=>`<path d="${starPath(x,y,1.3)}" fill="#fff"/>`).join('')}`
+};
+const flagSVG=k=>`<span class="flag">${sv(FLAGS[k](),'0 0 60 40')}</span>`;
+/* banderas de tres franjas iguales (para pintar) */
+const TRI={france:['v','blue','white','red'],italy:['v','green','white','red'],ireland:['v','green','white','orange'],belgium:['v','black','yellow','red'],peru:['v','red','white','red'],germany:['h','black','red','yellow'],netherlands:['h','red','white','blue'],russia:['h','white','blue','red']};
+
+/* =========================================================
+   LA HORA
+   ========================================================= */
+const NUMW=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+const MINW={5:'five',10:'ten',15:'quarter',20:'twenty',25:'twenty-five',30:'half'};
+const h12=h=>((h%12)+12)%12||12;
+function timeWords(h,m){
+  if(m===0)return `${NUMW[h12(h)]} o'clock`;
+  if(m===30)return `half past ${NUMW[h12(h)]}`;
+  if(m<30)return `${MINW[m]} past ${NUMW[h12(h)]}`;
+  return `${MINW[60-m]} to ${NUMW[h12(h+1)]}`;
+}
+function timeAnswers(h,m){const w=timeWords(h,m);const out=[w,"it's "+w,'it is '+w];if(m===15||m===45){out.push(w.replace('quarter','a quarter'),"it's "+w.replace('quarter','a quarter'))}if(m===0){out.push(NUMW[h12(h)],"it's "+NUMW[h12(h)])}return out}
+const pad=n=>String(n).padStart(2,'0');
+const digi=(h,m,o={})=>`${o.p?pad(h):h}:${pad(m)}`;
+function clockSVG(h,m,o={}){
+  const ha=((h%12)+m/60)*30,ma=m*6;
+  let t='';for(let i=0;i<60;i++){const a=i*6*Math.PI/180;const r1=i%5?84:78;t+=`<line x1="${(100+r1*Math.sin(a)).toFixed(1)}" y1="${(100-r1*Math.cos(a)).toFixed(1)}" x2="${(100+88*Math.sin(a)).toFixed(1)}" y2="${(100-88*Math.cos(a)).toFixed(1)}" stroke="${INK}" stroke-width="${i%5?1.4:3.4}"/>`}
+  const nums=Array.from({length:12},(_,i)=>{const a=(i+1)*30*Math.PI/180;return `<text x="${(100+64*Math.sin(a)).toFixed(1)}" y="${(100-64*Math.cos(a)+7).toFixed(1)}" text-anchor="middle" font-family="Fredoka,Nunito,Arial,sans-serif" font-weight="700" font-size="20" fill="${INK}">${i+1}</text>`}).join('');
+  return sv(`<circle cx="100" cy="100" r="96" fill="${o.rim||'#ff7fb2'}" stroke="${INK}" stroke-width="3"/><circle cx="100" cy="100" r="90" fill="#fffdf6" stroke="${INK}" stroke-width="2"/>${t}${nums}
+   <line x1="100" y1="100" x2="${(100+44*Math.sin(ha*Math.PI/180)).toFixed(1)}" y2="${(100-44*Math.cos(ha*Math.PI/180)).toFixed(1)}" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>
+   <line x1="100" y1="100" x2="${(100+72*Math.sin(ma*Math.PI/180)).toFixed(1)}" y2="${(100-72*Math.cos(ma*Math.PI/180)).toFixed(1)}" stroke="${o.mcol||'#3b8fd9'}" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="100" cy="100" r="6" fill="${INK}"/>`,'0 0 200 200');
+}
+const rndTime=(lv=2)=>{const ms=lv===1?[0,30]:lv===2?[0,15,30,45]:[5,10,20,25,35,40,50,55];return [R(1,12),pick(ms)]};
+
+/* =========================================================
+   DIBUJOS
+   ========================================================= */
+const ART={
+ star:on=>`<svg viewBox="0 0 24 24" class="${on?'on':'off'}" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>`,
+ heart:on=>`<svg viewBox="0 0 24 24" class="${on?'on':'off'}" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.6 7.8 4 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.3 0 5.7 3.3 4.5 6.7-1.7 4.7-9.2 9.3-9.2 9.3z" stroke-width="1.4"/></svg>`,
+ lock:()=>`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>`,
+ plane:(c='#3b8fd9')=>`<path d="M10 34 Q8 28 16 27 L44 26 Q56 26 58 31 Q56 36 44 36 L16 36 Q10 37 10 34Z" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/><path d="M28 27 L20 12 H26 L38 26.5Z" fill="${c}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M28 36 L22 46 H28 L37 36Z" fill="${c}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 28 L8 19 H13 L18 27Z" fill="#ff7fb2" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>${[30,36,42].map(x=>`<circle cx="${x}" cy="31" r="2" fill="#cfe9ff" stroke="${INK}" stroke-width="1.3"/>`).join('')}<path d="M50 29 Q55 29 56 31 H50Z" fill="#cfe9ff" stroke="${INK}" stroke-width="1.3"/>`,
+ brandIco:()=>sv(ART.plane(),'4 8 58 42'),
+ coin:()=>`<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#ffc93c" stroke="${INK}" stroke-width="1.8"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#c98a00" stroke-width="1.4"/><path d="M8.5 17.5 L23.5 13.5 L24.5 15.5 L9.5 19.5Z M14 15.8 L12 10.5 L14.5 10 L18 14.6Z M13.6 18.3 L13 22 L15.4 21.6 L17.2 17.4Z" fill="${INK}"/></svg>`,
+ /* Maple: conejita crema de peluche, auxiliar de vuelo con gorra azul marino y pañuelo rosa (personaje original) */
+ maple:(mood='happy')=>`<svg viewBox="0 0 200 200" aria-hidden="true">
+  <path d="M64 196 L74 144 Q100 132 126 144 L136 196Z" fill="#27407a" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M86 140 L100 162 L114 140Z" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M82 142 Q100 154 118 142 L112 152 Q100 160 88 152Z" fill="#ff7fb2" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="100" cy="174" r="3" fill="#ffc93c" stroke="${INK}" stroke-width="1.4"/><circle cx="100" cy="186" r="3" fill="#ffc93c" stroke="${INK}" stroke-width="1.4"/>
+  <ellipse cx="62" cy="160" rx="11" ry="17" transform="rotate(${mood==='happy'?'30':'12'} 62 160)" fill="#f6ead2" stroke="${INK}" stroke-width="2.6"/>
+  <ellipse cx="140" cy="${mood==='happy'?136:160}" rx="11" ry="17" transform="rotate(${mood==='happy'?'-150':'-12'} 140 ${mood==='happy'?136:160})" fill="#f6ead2" stroke="${INK}" stroke-width="2.6"/>
+  <ellipse cx="78" cy="44" rx="15" ry="40" transform="rotate(-10 78 44)" fill="#f6ead2" stroke="${INK}" stroke-width="3"/><ellipse cx="78" cy="48" rx="7" ry="28" transform="rotate(-10 78 48)" fill="#ffc6da"/>
+  <ellipse cx="124" cy="44" rx="15" ry="40" transform="rotate(${mood==='happy'?14:30} 124 70)" fill="#f6ead2" stroke="${INK}" stroke-width="3"/><ellipse cx="124" cy="48" rx="7" ry="28" transform="rotate(${mood==='happy'?14:30} 124 70)" fill="#ffc6da"/>
+  <ellipse cx="100" cy="100" rx="52" ry="45" fill="#f6ead2" stroke="${INK}" stroke-width="3"/>
+  <path d="M66 64 Q100 46 134 64 L130 74 Q100 62 70 74Z" fill="#27407a" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M68 72 Q100 64 132 72" fill="none" stroke="#ffc93c" stroke-width="2.4"/>
+  <path d="M93 62 L100 56 L107 62 L100 66Z" fill="#ffc93c" stroke="${INK}" stroke-width="1.6"/>
+  <ellipse cx="100" cy="120" rx="20" ry="14" fill="#fffaf0" stroke="#e3d2b0" stroke-width="1.6"/>
+  ${mood==='oops'?`<path d="M74 98 Q80 92 86 98 M114 98 Q120 92 126 98" fill="none" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="100" cy="126" rx="4" ry="5" fill="${INK}"/>`:`<circle cx="80" cy="98" r="6.5" fill="${INK}"/><circle cx="120" cy="98" r="6.5" fill="${INK}"/><circle cx="82.5" cy="95.5" r="2.2" fill="#fff"/><circle cx="122.5" cy="95.5" r="2.2" fill="#fff"/><path d="M92 122 Q96 128 100 122 Q104 128 108 122" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`}
+  <path d="M95 112 Q100 109 105 112 Q103 117 100 118 Q97 117 95 112Z" fill="#ff7fb2" stroke="${INK}" stroke-width="1.6"/>
+  <ellipse cx="66" cy="114" rx="8" ry="5" fill="#ffb3d4" opacity=".7"/><ellipse cx="134" cy="114" rx="8" ry="5" fill="#ffb3d4" opacity=".7"/>
+  </svg>`
+};
+/* caritas de pasajeros (animalitos originales) */
+const FACE={
+ bear:(x,y)=>`<g transform="translate(${x} ${y})"><circle cx="-8" cy="-9" r="5" fill="#b9825a" stroke="${INK}" stroke-width="1.6"/><circle cx="8" cy="-9" r="5" fill="#b9825a" stroke="${INK}" stroke-width="1.6"/><circle r="11" fill="#b9825a" stroke="${INK}" stroke-width="1.8"/><ellipse cy="4" rx="5" ry="4" fill="#f2dcc4"/><circle cx="-4" cy="-2" r="1.6" fill="${INK}"/><circle cx="4" cy="-2" r="1.6" fill="${INK}"/><ellipse cy="2.5" rx="1.8" ry="1.3" fill="${INK}"/></g>`,
+ cat:(x,y)=>`<g transform="translate(${x} ${y})"><path d="M-10 -4 L-9 -15 L-2 -9Z M10 -4 L9 -15 L2 -9Z" fill="#c9c9cf" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/><circle r="11" fill="#c9c9cf" stroke="${INK}" stroke-width="1.8"/><circle cx="-4" cy="-1" r="1.6" fill="${INK}"/><circle cx="4" cy="-1" r="1.6" fill="${INK}"/><path d="M-1.5 3 L1.5 3 L0 4.8Z" fill="#ff7fb2"/><path d="M-11 3 H-5 M11 3 H5" stroke="${INK}" stroke-width=".8"/></g>`,
+ mouse:(x,y)=>`<g transform="translate(${x} ${y})"><circle cx="-9" cy="-8" r="6" fill="#e9dccb" stroke="${INK}" stroke-width="1.6"/><circle cx="9" cy="-8" r="6" fill="#e9dccb" stroke="${INK}" stroke-width="1.6"/><circle cx="-9" cy="-8" r="3" fill="#ffc6da"/><circle cx="9" cy="-8" r="3" fill="#ffc6da"/><circle r="10" fill="#e9dccb" stroke="${INK}" stroke-width="1.8"/><circle cx="-3.5" cy="-1" r="1.6" fill="${INK}"/><circle cx="3.5" cy="-1" r="1.6" fill="${INK}"/><circle cy="3.5" r="1.6" fill="#ff7fb2"/></g>`,
+ hedgehog:(x,y)=>`<g transform="translate(${x} ${y})"><path d="M-12 2 L-14 -6 L-9 -8 L-8 -15 L-2 -12 L2 -17 L5 -11 L11 -13 L10 -6 L14 -3 L12 2Z" fill="#8a6a4e" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/><circle cy="2" r="9" fill="#f1d9bd" stroke="${INK}" stroke-width="1.8"/><circle cx="-3.5" cy="0" r="1.5" fill="${INK}"/><circle cx="3.5" cy="0" r="1.5" fill="${INK}"/><circle cy="4.5" r="1.6" fill="${INK}"/></g>`
+};
+/* emblemas de cada puerta de embarque (también son los recuerdos de la maleta) */
+const EMB={
+ cty:()=>`<g><circle cx="96" cy="108" r="58" fill="#7cc8ff" stroke="${INK}" stroke-width="4"/><path d="M60 82 Q74 66 92 74 Q100 86 88 96 Q76 100 78 112 Q66 112 60 98Z M104 70 Q126 64 140 84 Q134 96 120 92 Q110 100 116 116 Q126 130 112 146 Q100 140 102 124 Q92 112 104 100 Q100 84 104 70Z M70 128 Q82 124 88 136 Q82 150 72 146Z" fill="#8ddc9a" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/><path d="M60 64 Q96 40 132 64" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/><line x1="148" y1="40" x2="148" y2="120" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><g transform="translate(150 42) scale(.75)">${FLAGS.japan()}<rect width="60" height="40" fill="none" stroke="${INK}" stroke-width="2.6"/></g></g>`,
+ nat:()=>`<g><path d="M30 40 H118 Q128 40 128 50 V90 Q128 100 118 100 H62 L44 116 L48 100 H30 Q20 100 20 90 V50 Q20 40 30 40Z" fill="#fff6e4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><text x="74" y="80" text-anchor="middle" font-family="Fredoka,Nunito,Arial,sans-serif" font-weight="700" font-size="26" fill="#27407a">Hello!</text><path d="M84 112 H170 Q180 112 180 122 V156 Q180 166 170 166 H156 L160 182 L140 166 H84 Q74 166 74 156 V122 Q74 112 84 112Z" fill="#ffd6e7" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><text x="127" y="148" text-anchor="middle" font-family="Fredoka,Nunito,Arial,sans-serif" font-weight="700" font-size="24" fill="#a3275a">¡Hola!</text></g>`,
+ pos:()=>`<g><rect x="34" y="44" width="132" height="112" rx="10" fill="#cdb8ff" stroke="${INK}" stroke-width="4"/><rect x="48" y="58" width="104" height="72" rx="6" fill="#dff0ff" stroke="${INK}" stroke-width="3"/><path d="M48 116 Q80 100 104 116 T152 112 V130 H48Z" fill="#8ddc9a"/>${FACE.bear(78,102)}${FACE.mouse(122,104)}<rect x="62" y="136" width="76" height="14" rx="7" fill="#fff" stroke="${INK}" stroke-width="2.4"/><text x="100" y="147" text-anchor="middle" font-family="Fredoka,Nunito,Arial,sans-serif" font-weight="700" font-size="11" fill="${INK}">OUR FAMILY</text></g>`,
+ time:()=>`<g><circle cx="62" cy="50" r="16" fill="#ffc93c" stroke="${INK}" stroke-width="4"/><circle cx="138" cy="50" r="16" fill="#ffc93c" stroke="${INK}" stroke-width="4"/><path d="M66 160 L56 176 M134 160 L144 176" stroke="${INK}" stroke-width="6" stroke-linecap="round"/><g transform="translate(40 50) scale(.6)">${clockSVG(9,50,{rim:'#ff7fb2'}).replace(/<\/?svg[^>]*>/g,'')}</g></g>`,
+ read:()=>`<g><circle cx="58" cy="58" r="22" fill="#ff7fb2" opacity=".75"/><circle cx="146" cy="52" r="20" fill="#ffd23f" opacity=".8"/><circle cx="150" cy="150" r="18" fill="#9ff0e2" opacity=".85"/><circle cx="46" cy="148" r="16" fill="#cdb8ff" opacity=".9"/><path d="M100 64 Q70 50 36 58 V146 Q70 138 100 152 Q130 138 164 146 V58 Q130 50 100 64Z" fill="#fff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M100 64 V152" stroke="${INK}" stroke-width="3"/><g stroke="#b7aecf" stroke-width="3" stroke-linecap="round"><path d="M50 78 Q70 72 88 78 M50 92 Q70 86 88 92 M50 106 Q70 100 88 106 M50 120 Q70 114 88 120"/><path d="M112 78 Q130 72 150 78 M112 92 Q130 86 150 92 M112 106 Q130 100 150 106 M112 120 Q130 114 150 120"/></g></g>`,
+ boss:()=>`<g><path d="M100 84 Q60 66 16 74 Q34 82 30 88 Q52 88 54 96 Q70 94 76 102 Q90 100 100 108Z M100 84 Q140 66 184 74 Q166 82 170 88 Q148 88 146 96 Q130 94 124 102 Q110 100 100 108Z" fill="#ffc93c" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/><circle cx="100" cy="94" r="22" fill="#27407a" stroke="${INK}" stroke-width="4"/><g transform="translate(76 76) scale(.8)">${ART.plane('#ffc93c')}</g><path d="M80 120 H120 L112 150 H88Z" fill="#ff7fb2" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/></g>`
+};
+function zoneSVG(id){
+  return sv(`<defs><linearGradient id="sk${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#f1ebff"/></linearGradient></defs>
+   <rect width="200" height="200" fill="url(#sk${id})"/>
+   <g fill="#fff" opacity=".9"><ellipse cx="36" cy="40" rx="26" ry="9"/><ellipse cx="52" cy="34" rx="16" ry="9"/><ellipse cx="166" cy="168" rx="26" ry="9"/></g>
+   <g transform="translate(100 100) scale(.78) translate(-100 -100)">${EMB[id]()}</g>`,'0 0 200 200');
+}
+const treasureSVG=id=>sv(`<rect width="200" height="200" fill="#fff6e4"/><circle cx="100" cy="100" r="86" fill="#eef7ff" stroke="#b9d4f5" stroke-width="4"/>${EMB[id]()}`,'0 0 200 200');
+function sceneSVG(){
+  const maple=ART.maple().replace(/<\/?svg[^>]*>/g,'');
+  return sv(`<defs><clipPath id="scClip"><rect width="420" height="240" rx="26"/></clipPath><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#f4efff"/></linearGradient></defs>
+  <g clip-path="url(#scClip)"><rect width="420" height="240" fill="url(#sky)"/>
+  <circle cx="362" cy="46" r="24" fill="#fff1a8" stroke="#ffc93c" stroke-width="3"/>
+  <g fill="#fff"><ellipse cx="70" cy="50" rx="36" ry="12"/><ellipse cx="94" cy="42" rx="22" ry="12"/><ellipse cx="250" cy="30" rx="30" ry="10"/><ellipse cx="330" cy="200" rx="60" ry="16"/><ellipse cx="60" cy="214" rx="70" ry="18"/></g>
+  <g class="floaty">
+   <path d="M60 120 Q52 96 84 92 L300 88 Q352 88 362 112 Q352 136 300 136 L84 136 Q60 138 60 120Z" fill="#fff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M170 92 L132 30 H160 L218 90Z" fill="#3b8fd9" stroke="${INK}" stroke-width="3.6" stroke-linejoin="round"/>
+   <path d="M170 136 L140 186 H168 L216 136Z" fill="#3b8fd9" stroke="${INK}" stroke-width="3.6" stroke-linejoin="round"/>
+   <path d="M66 100 L48 60 H72 L96 96Z" fill="#ff7fb2" stroke="${INK}" stroke-width="3.4" stroke-linejoin="round"/>
+   <path d="M318 98 Q346 98 352 110 H318Z" fill="#cfe9ff" stroke="${INK}" stroke-width="2.6"/>
+   <path d="M80 124 H330" stroke="#ff7fb2" stroke-width="5"/>
+   ${[[120,'bear'],[168,'cat'],[216,'mouse'],[264,'hedgehog']].map(([x,a])=>`<circle cx="${x}" cy="110" r="15" fill="#cfe9ff" stroke="${INK}" stroke-width="2.6"/>${FACE[a](x,112).replace('translate(','translate(').replace(/\)">/,') scale(.85)">')}`).join('')}
+   <text x="96" y="133" font-family="Fredoka,Nunito,Arial,sans-serif" font-weight="700" font-size="10" fill="#27407a">PAWPRINT AIR</text>
+  </g>
+  <g transform="translate(300 128) scale(.55)">${maple}</g></g>`,'0 0 420 240');
+}
+
+/* =========================================================
+   SONIDO Y VOZ
+   ========================================================= */
+let AC=null;
+function getAC(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return AC}catch(e){return null}}
+function tone(f,d,t=0,type='sine',v=.12){if(!S.sound)return;try{const a=getAC();if(!a)return;const o=a.createOscillator(),gn=a.createGain();o.type=type;o.frequency.value=f;gn.gain.setValueAtTime(0,a.currentTime+t);gn.gain.linearRampToValueAtTime(v,a.currentTime+t+.02);gn.gain.exponentialRampToValueAtTime(.001,a.currentTime+t+d);o.connect(gn);gn.connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+d+.05)}catch(e){}}
+const sfx={ok(){tone(660,.15);tone(990,.22,.1)},bad(){tone(240,.25,0,'triangle');tone(180,.3,.12,'triangle')},win(){[523,659,784,1047].forEach((f,i)=>tone(f,.25,i*.12))},tap(){tone(880,.05,0,'sine',.05)},ding(){tone(784,.35,0,'sine',.1);tone(587,.5,.28,'sine',.1)}};
+/* voz del navegador (inglés británico si existe) */
+const TTS={ok:typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined',voice:null};
+function ttsVoice(){
+  if(!TTS.ok)return null;if(TTS.voice)return TTS.voice;
+  const vs=speechSynthesis.getVoices()||[];
+  TTS.voice=vs.find(v=>/^en[-_]GB/i.test(v.lang)&&/female|Serena|Kate|Libby|Sonia|Google UK English Female/i.test(v.name))||vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en[-_](US|IE|AU)/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null;
+  return TTS.voice;
+}
+if(TTS.ok){try{speechSynthesis.onvoiceschanged=()=>{TTS.voice=null;ttsVoice()};ttsVoice()}catch(e){TTS.ok=false}}
+const hasEnVoice=()=>TTS.ok&&(!!ttsVoice()||(speechSynthesis.getVoices()||[]).length===0);
+function speak(text,slow){
+  if(!TTS.ok)return false;
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);const v=ttsVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=slow?.62:.86;u.pitch=1.05;speechSynthesis.speak(u);return true}catch(e){return false}
+}
+const spellOut=w=>w.replace(/^the /i,'').toUpperCase().split('').map(ch=>ch===' '?'…':ch).join(', ');
+
+/* =========================================================
+   CONCEPTOS (para el informe: «Conviene repasar»)
+   ========================================================= */
+const K={
+ pais:'Países (vocabulario)',band:'Banderas y colores',spell:'Deletrear (spelling)',capi:'Capitales',preg:'Preguntas: orden de las palabras',
+ nat:'Nacionalidades',may:'Mayúsculas en países y nacionalidades',natc:'Nacionalidad de cosas (a Chinese lamp)',
+ ppro:'Pronombres y posesivos (I → my…)',pmy:'Posesivos: my / your',phh:'Posesivos: his / her',pot:'Posesivos: our / their',
+ hpunto:"La hora: o'clock y half past",hcuarto:'La hora: quarter past / quarter to',hpast:'La hora: … past …',hto:'La hora: … to …',htake:'Duración: It takes … minutes',hvuelo:'Horarios: What time does … leave?',
+ lec:'Comprensión lectora',lis:'Comprensión oral (listening)',mail:'Escribir un e-mail',life:'Life Skills: no rendirse'
+};
+/* nota en español para cada concepto (se muestra al pulsar «En español» en la explicación) */
+const KES={
+ pais:'Los nombres de los países en inglés se escriben con mayúscula. Algunos llevan «the»: the UK, the USA, the Netherlands.',
+ band:'Colores: red (rojo), white (blanco), blue (azul), green (verde), yellow (amarillo), black (negro), orange (naranja). Las franjas pueden ser vertical stripes (verticales) u horizontal stripes (horizontales).',
+ spell:'Para deletrear se dice cada letra en inglés: J-A-P-A-N. «How do you spell…?» = «¿Cómo se deletrea…?».',
+ capi:'«Capital city» = capital. Ojo: la capital de Brasil es Brasília (no Río de Janeiro) y la de la India, Nueva Delhi.',
+ preg:'En las preguntas con «What», el verbo va detrás: What\'s the capital city? What colour is the flag?',
+ nat:'La nacionalidad sirve para personas y cosas: Sweden → Swedish. Terminaciones frecuentes: -ish (Spanish), -ese (Japanese), -an / -ian (Mexican, Brazilian). Hay excepciones: French, Dutch.',
+ may:'En inglés, los países y las nacionalidades se escriben SIEMPRE con mayúscula: Spain, Spanish, Japan, Japanese.',
+ natc:'Para decir de dónde es una cosa, la nacionalidad va delante del nombre: a Chinese lamp (una lámpara china).',
+ ppro:'I → my · you → your · he → his · she → her · we → our · you → your · they → their.',
+ pmy:'my = mi, mis · your = tu, tus (y también vuestro, vuestra, su de ustedes).',
+ phh:'his = su (de él) · her = su (de ella). Depende de quién es el dueño, no de la cosa: Sakura has got a cat. HER cat…',
+ pot:'our = nuestro, nuestra · their = su, sus (de ellos o de ellas).',
+ hpunto:"o'clock = en punto · half past = y media: half past three = las tres y media.",
+ hcuarto:'quarter past = y cuarto · quarter to = menos cuarto: quarter to eight = las ocho menos cuarto.',
+ hpast:'past = y: twenty past nine = las nueve y veinte. Se usa del minuto 5 al 30.',
+ hto:'to = menos: twenty-five to six = las seis menos veinticinco. Se usa después de y media, y la hora es la SIGUIENTE.',
+ htake:'«It takes ten minutes to have a shower» = «Tardo diez minutos en ducharme». Resta la hora de inicio a la de final.',
+ hvuelo:'«What time does the flight to Paris leave?» = «¿A qué hora sale el vuelo a París?». Respuesta: It leaves at…',
+ lec:'Lee el texto con calma y busca la información. A veces la respuesta está escrita con otras palabras.',
+ lis:'Puedes escuchar las veces que quieras. Prueba también «Más despacio».',
+ mail:'Un e-mail: 1) Say hello (saludo), 2) Introduce yourself (preséntate), 3) Give more information (cuenta más), 4) Say goodbye (despedida). Cada tema, en un párrafo nuevo.',
+ life:'Consejos para no rendirse: set goals (ponte metas), ask for help (pide ayuda), talk to your friends (habla con tus amigos), keep trying (sigue intentándolo), keep positive (sé positiva/o), believe in yourself (cree en ti).'
+};
+const tK=m=>m===0||m===30?'hpunto':m===15||m===45?'hcuarto':m<30?'hpast':'hto';
+
+/* =========================================================
+   TEXTOS (resúmenes propios de los textos del tema)
+   ========================================================= */
+const TXT={
+ daisy:{t:'Daisy\'s fact card',h:`<div class="facts"><b>Name:</b><span>Daisy</span><b>Home:</b><span>a flat in London (the UK), with a big balcony and tomato plants</span><b>Family:</b><span>mum, dad, a brother and a sister. Her mum is from Germany.</span><b>Food:</b><span>tomato salad every day in summer</span><b>School:</b><span>she walks to school with her brother and sister. School starts at nine o'clock; they go home at half past three.</span><b>Free time:</b><span>riding bikes and listening to music</span></div>`},
+ cousins:{t:'Greta and Lukas: Daisy\'s cousins',h:`<div class="facts"><b>Country:</b><span>Germany</span><b>Home:</b><span>a small village in Bavaria. Their house is made of wood.</span><b>Garden:</b><span>apple trees. In autumn they eat a lot of apple pie!</span><b>School:</b><span>by bus in the morning. School starts at eight o'clock; they go home at half past one.</span><b>Free time:</b><span>horse riding and playing computer games</span></div>`},
+ china:{t:'School Fact File: Yang and Lin (China)',h:`<div class="facts"><b>School day:</b><span>eight o'clock to four o'clock</span><b>Students in class:</b><span>forty</span><b>Uniform:</b><span>white and blue</span><b>Saturday:</b><span>classes in the morning</span><b>Lunch:</b><span>half past twelve</span><b>Typical lunch:</b><span>meat, rice and vegetables</span><b>Summer holidays:</b><span>July</span><b>Clubs:</b><span>football, table tennis, music</span></div>`},
+ holi:{t:'A Festival of Colour (the story, scene by scene)',h:`<p><b>1.</b> Anders and Kirsten are from Stockholm, in Sweden. They're on holiday in India with their parents. Their dad is a photographer. They ride an elephant, visit temples, walk in the jungle and eat delicious food.</p><p><b>2.</b> It's their last day. The plane leaves at six o'clock, so they get a taxi to the airport.</p><p><b>3.</b> But today is Holi, the festival of colour! At twenty-five to five, the square is full of people and the taxi can't move. They walk across the square to get another taxi.</p><p><b>4.</b> People throw coloured powder at each other. They sing, dance and play drums. Happy Holi!</p><p><b>5.</b> It's ten to five. They're in a hurry! They get in the new taxi and fasten their seat belts.</p><p><b>6.</b> It's five to five, but a cow is sitting in the road. Dad is worried, but Kirsten thinks it's funny.</p><p><b>7.</b> It's ten to six. They're on the plane… and it takes off in ten minutes. Happy Holi!</p>`},
+ sing:{t:'Lee\'s blog: My Singapore',h:`<p>Hi! I'm Lee and I'm from <b>Singapore</b>, a small country in Asia. More than six million people live here.*</p><p>Our flag is red and white, with five stars and a moon. Singapore is near the equator: the weather is hot and rainy and we haven't got seasons.</p><p>There are four official languages: English, Malay, Mandarin Chinese and Tamil. My family speaks English and Mandarin Chinese.</p><p>People love going to restaurants: you can eat rice and noodles in Chinatown, or curry and delicious Indian cakes in Little India. On 1st October it's Children's Day: there's no school and parents give presents to their children.</p><p>My favourite place is the Supertree Grove. The Supertrees aren't real trees: they're made of metal and concrete, with flowers and plants on them. They're 25 to 50 metres tall and solar panels on them make electricity. At night, there are lights on the Supertrees. I think they're beautiful!</p><p class="note">* 6,21 millones en junio de 2026 (el libro dice «menos de seis millones», un dato ya superado). Fuente: Population in Brief 2026, Gobierno de Singapur (population.gov.sg). Supertrees: 18 árboles de 25 a 50 m (Gardens by the Bay).</p>`},
+ axel:{t:'An e-mail from Axel',mail:1,h:`<p>Hi Haruki,</p><p>My name's Axel. I'm eleven years old and I'm from Sweden. I've got a sister, Alva. She's nine. Our parents are Marcus and Minna, and we've got two dogs: Max and Kira.</p><p>In my free time, I like playing football, drawing and walking my dogs. I like watching quiz shows on TV, too.</p><p>Sweden is in the north of Europe and the capital city is Stockholm. Our flag is blue with a yellow cross. My favourite place in Sweden is Liseberg, a funfair in Gothenburg. I love the spinning carousel at night!</p><p>Please write and tell me about your family, your hobbies and your country.</p><p>Your friend,<br>Axel</p>`},
+ life:{t:'Life Skills: Don\'t give up!',h:`<p><b>Tips:</b> Set goals. · Ask the teacher for help. · Talk to your friends. · Keep trying. · Keep positive. · Believe in yourself.</p><p><b>Julien (France):</b> I'm learning Spanish, but I can't understand my teacher. My friends know lots of Spanish words. In class, I sit next to a friend and I copy his answers.</p><p><b>Irene (Brazil):</b> I'm doing an exercise challenge: 30 minutes every day after school. Today is day 15 and I'm bored. I want to stop, but I like exercise. My friends Rose and Charlie are doing the challenge too.</p>`}
+};
+const txt=k=>`<div class="txtcard ${TXT[k].mail?'mail':''}"><h4>${TXT[k].t}</h4>${TXT[k].h}</div>`;
+
+/* =========================================================
+   FUNCIONES PARA GENERAR RETOS
+   ========================================================= */
+const others=(c,n,pool,f)=>shuffle(pool.filter(x=>x!==c&&(!f||f(x)))).slice(0,n);
+const bigFlag=k=>`<div class="bigflag">${flagSVG(k)}</div>`;
+const capKey=c=>c.cap;
+/* personas para los posesivos: [nombre, he/she] */
+const KIDS=[['Lukas','he'],['Greta','she'],['Daisy','she'],['Anders','he'],['Kirsten','she'],['Axel','he'],['Alva','she'],['Lee','he'],['Sakura','she'],['David','he'],['Amal','he'],['Ying','she'],['Julien','he'],['Irene','she'],['Karla','she'],['Tom','he']];
+const THINGS=['dog','cat','bike','house','school','teacher','favourite sport','birthday','pet','flat','mum','dad'];
+const POSS=['my','your','his','her','our','their'];
+const PRON={I:'my',you:'your',he:'his',she:'her',we:'our',they:'their'};
+const capWord=w=>w.charAt(0).toUpperCase()+w.slice(1);
+/* hueco escrito o desplegable */
+const B=(a,o={})=>({a:Array.isArray(a)?a:[a],...o});
+const NATTH=[['china','lamp'],['russia','doll'],['france','cake'],['mexico','guitar'],['japan','car'],['brazil','parrot'],['italy','pizza'],['spain','fan'],['uk','bus'],['india','curry'],['morocco','teapot'],['germany','clock'],['netherlands','bike'],['sweden','funfair']];
+const kidSets=[
+ {a:{n:'Anton',p:'he',k:'russia',f:{'home city':'Moscow','birthday':'21st February','favourite season':'spring','pet':'a rabbit','favourite sport':'gymnastics','hobby':'playing computer games'}},
+  b:{n:'Raquel',p:'she',k:'brazil',f:{'home city':'São Paulo','birthday':'5th August','favourite season':'spring','pet':'a dog','favourite sport':'gymnastics','hobby':'playing the guitar'}}},
+ {a:{n:'Sakura',p:'she',k:'japan',f:{'home city':'Tokyo','birthday':'19th November','favourite season':'autumn','pet':'a cat (Maxi)','favourite sport':'football','hobby':'drawing'}},
+  b:{n:'David',p:'he',k:'germany',f:{'home city':'Berlin','birthday':'7th March','favourite season':'autumn','pet':'a fish (Nemo)','favourite sport':'football','hobby':'taking photos'}}}
+];
+const kidCard=x=>`<div class="kidcard"><h4>${flagSVG(x.k)} ${x.n}</h4>${Object.entries(x.f).map(([a,b])=>`<p><b>${capF(a)}:</b> ${b}</p>`).join('')}</div>`;
+/* panel de salidas */
+const BOARDC=['Paris','Berlin','Tokyo','Madrid','Rome','Moscow','Beijing','Stockholm','Dublin','Lisbon','Mexico City','London','Casablanca','New Delhi','Singapore','Amsterdam'];
+function genBoard(n=6){const cities=shuffle(BOARDC).slice(0,n);let t=R(6,8)*60+R(0,3)*5;const rows=cities.map(c=>{t+=R(1,4)*5;return {c,h:Math.floor(t/60),m:t%60,st:pick(['ON TIME','ON TIME','BOARDING','DELAYED'])}});return rows}
+const boardHTML=rows=>`<div class="board"><table><tr><th>Flight</th><th>Destination</th><th>Time</th><th>Status</th></tr>${rows.map((r,i)=>`<tr><td>PA ${101+i*7}</td><td>${r.c.toUpperCase()}</td><td>${pad(r.h)}:${pad(r.m)}</td><td class="st ${r.st==='DELAYED'?'del':''}">${r.st}</td></tr>`).join('')}</table></div>`;
+const ACTS=[['have a shower',10],['have breakfast',15],['walk to school',20],['have lunch',30],['get dressed',5],['brush my teeth',5],['do my homework',25],['walk the dog',20],['read a book',30],['tidy my room',15],['play a computer game',25],['ride my bike to the park',10]];
+const timeOpts=(h,m,lv)=>{const w=timeWords(h,m);const c=new Set([w]);const tries=[[h,(m+30)%60],[h+1,m],[h-1,m],[h,60-m===60?0:60-m],[h,(m+5)%60],[h,(m+55)%60],[h+1,60-m===60?0:60-m]];shuffle(tries).forEach(([a,b])=>{if(c.size<4)c.add(timeWords(a,b))});while(c.size<4){const [a,b]=rndTime(lv);c.add(timeWords(a,b))}return [...c]};
+const clockOpt=(h,m)=>`<span class="oclk">${clockSVG(h,m)}</span>`;
+const numW=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty','twenty-one','twenty-two','twenty-three','twenty-four','twenty-five','twenty-six','twenty-seven','twenty-eight','twenty-nine','thirty','thirty-one','thirty-two','thirty-three','thirty-four','thirty-five','thirty-six','thirty-seven','thirty-eight','thirty-nine','forty','forty-one','forty-two','forty-three','forty-four','forty-five'];
+
+const GEN={
+ /* ---------- PAÍSES Y BANDERAS ---------- */
+ flagName(q){const pool=q.lv===1?BOOKC:C;const c=pick(pool);return {t:'mc',img:bigFlag(c.k),o:[cNameCap(c),...others(c,3,pool).map(cNameCap)],exp:`It's the flag of <b>${c.n}</b>: ${c.d}.`,expEs:`Es la bandera de ${c.es}.`}},
+ nameFlag(q){const pool=q.lv===1?BOOKC:C;const c=pick(pool);return {t:'mc',q:`Find the flag of <b>${c.n}</b>.`,oc:'flags',o:[flagSVG(c.k),...others(c,3,pool).map(x=>flagSVG(x.k))],exp:`The flag of ${c.n} is ${c.d}.`,expEs:`Así es la bandera de ${c.es}.`}},
+ esEn(q){const c=pick(C);return {t:'mc',q:`How do you say «<i>${c.es}</i>» in English?`,o:[cNameCap(c),...others(c,3,C).map(cNameCap)],exp:`${c.es} = <b>${c.n}</b>.`}},
+ enEs(q){const c=pick(C);return {t:'mc',q:`What's «<i>${cNameCap(c)}</i>» in Spanish?`,o:[c.es,...others(c,3,C).map(x=>x.es)],exp:`${cNameCap(c)} = <b>${c.es}</b>.`}},
+ esEnW(q){const c=pick(C);return {t:'gap',q:`Write the country in English. Remember the capital letter!`,parts:[`«${c.es}» in English: `,B(cAnswers(c),{cap:1,w:14})],exp:`${c.es} = <b>${c.n}</b>.`}},
+ flagW(q){const c=pick(q.lv===1?BOOKC:C);return {t:'gap',img:bigFlag(c.k),q:'Which country is this? Write it.',parts:["It's ",B(cAnswers(c),{cap:1,w:14}),'.'],exp:`It's the flag of <b>${c.n}</b>.`,expEs:`Es la bandera de ${c.es}.`}},
+ flagDesc(q){const c=pick(C);return {t:'mc',q:`Which country is it? <i>«The flag is ${c.d}.»</i>`,o:[cNameCap(c),...others(c,3,C,x=>x.cols.some(k=>c.cols.includes(k))).map(cNameCap)],exp:`${flagSVG(c.k).replace('class="flag"','class="flag" style="width:60px;vertical-align:middle;margin-right:6px"')} It's <b>${c.n}</b>.`,expEs:`Es la bandera de ${c.es}.`}},
+ flagDescW(q){const c=pick(BOOKC);return {t:'gap',q:`Read and write the country.`,parts:[`«The flag is ${c.d}.» It's `,B(cAnswers(c),{cap:1,w:12}),'.'],exp:`${flagSVG(c.k).replace('class="flag"','class="flag" style="width:60px;vertical-align:middle;margin-right:6px"')} It's <b>${c.n}</b>.`}},
+ colours(q){const c=CK(pick(['japan','sweden','china','spain','colombia','morocco','france','italy','germany','ireland','belgium','netherlands','russia','peru']));const all=['red','white','blue','green','yellow','black','orange'];return {t:'multi',img:bigFlag(c.k),q:`What colours are in the flag of <b>${c.n}</b>? Mark all the colours.`,o:shuffle(all).map(k=>[`<span style="display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid ${INK};background:${COL[k]};vertical-align:-2px;margin-right:6px"></span>${k}`,c.cols.includes(k)]),exp:`The flag of ${c.n} is ${c.d}.`,expEs:`Colores: ${c.cols.map(k=>k+' ('+COLES[k]+')').join(', ')}.`}},
+ paint(q){const k=pick(Object.keys(TRI));const c=CK(k);const [d,...cs]=TRI[k];return {t:'paint',fk:k,dir:d,cols:cs,q:q.lv===1?`Paint the flag: <i>«The flag of ${c.n} has got three ${d==='v'?'vertical':'horizontal'} stripes: ${cs[0]}, ${cs[1]} and ${cs[2]}.»</i>`:`Paint the flag of <b>${c.n}</b>.`,es:q.lv===1?`Pinta la bandera siguiendo la descripción (las franjas, de ${d==='v'?'izquierda a derecha':'arriba abajo'}). Elige un color y toca una franja.`:`Pinta la bandera de ${c.es}. Elige un color y toca una franja.`,exp:`The flag of ${c.n}: ${cs.join(', ')} (${d==='v'?'vertical':'horizontal'} stripes).`,hint:d==='v'?'Vertical stripes go from left to right (de izquierda a derecha).':'Horizontal stripes go from top to bottom (de arriba abajo).'}},
+ spellOrd(q){const c=pick(C.filter(x=>!/ /.test(cBare(x))&&cBare(x).length>=4&&cBare(x).length<=9));const w=cBare(c).toUpperCase();return {t:'ord',lay:'letters',img:bigFlag(c.k),items:w.split(''),exp:`${w.split('').join('-')}: <b>${cBare(c)}</b>.`}},
+ spellMC(q){const c=pick(C.filter(x=>!/ /.test(cBare(x))&&cBare(x).length>=5));const w=cBare(c).toUpperCase();const wr=new Set();const L='ABCDEGILMNORSTUY';let guard=0;while(wr.size<3&&guard++<50){const a=w.split('');const i=R(1,a.length-1);a[i]=pick(L.split('').filter(x=>x!==a[i]));const s=a.join('');if(s!==w)wr.add(s)}return {t:'mc',q:`How do you spell <b>${cBare(c)}</b>?`,o:[w,...wr].map(s=>s.split('').join('-')),exp:`${cBare(c)}: <b>${w.split('').join('-')}</b>.`}},
+ spellAud(q){const c=pick(C.filter(x=>!/ /.test(cBare(x))));return {t:'mc',say:spellOut(c.n),slow:1,q:'Listen to the spelling. Which country is it?',o:[cNameCap(c),...others(c,3,C,x=>x.n[0]===c.n[0]||x.n.length===c.n.length).concat(others(c,3,C)).filter((x,i,a)=>a.indexOf(x)===i).slice(0,3).map(cNameCap)],exp:`${cBare(c).toUpperCase().split('').join('-')}: <b>${c.n}</b>.`}},
+ spellAudW(q){const c=pick(C.filter(x=>!/ /.test(cBare(x))));return {t:'gap',say:spellOut(c.n),slow:1,q:'Listen to the spelling and write the country.',parts:[B(cAnswers(c),{cap:1,w:14})],exp:`${cBare(c).toUpperCase().split('').join('-')}: <b>${c.n}</b>.`}},
+ sayFlag(q){const c=pick(C);return {t:'mc',say:cNameCap(c),q:'Listen. Find the flag.',oc:'flags',o:[flagSVG(c.k),...others(c,3,C).map(x=>flagSVG(x.k))],exp:`You heard «${c.n}». ${c.n}: ${c.d}.`}},
+ capital(q){const c=pick(C.filter(x=>x.k!=='singapore'));return {t:'mc',q:`What's the capital city of <b>${c.n}</b>?`,o:[c.cap,...others(c,3,C,x=>x.k!=='singapore').map(capKey)],exp:`The capital city of ${c.n} is <b>${c.cap}</b>.`,expEs:`La capital de ${c.es} es ${c.cap}.`}},
+ capMatch(q){const cs=shuffle(C.filter(x=>x.k!=='singapore')).slice(0,4);return {t:'match',rows:cs.map(c=>[flagSVG(c.k)+' '+cNameCap(c),c.cap]),opts:shuffle(cs.map(capKey)),q:'Match each country with its capital city.',exp:cs.map(c=>`${c.n} → <b>${c.cap}</b>`).join(' · ')}},
+ wordOrd(q){const L=[["What's",'the','capital','city','?'],["What's",'the','weather','like','?'],['What','colour','is','the','flag','?'],["What's",'a','typical','food','?'],["What's",'a','popular','sport','?'],['Where','are','you','from','?'],['How','do','you','spell','Japan','?'],['Which','country','is','this','?'],['Where','does','Daisy','live','?'],['What','time','does','the','plane','leave','?']];const it=pick(L);return {t:'ord',lay:'words',items:it,exp:`<b>${it.join(' ').replace(' ?','?')}</b>`}},
+ notNat(q){const cs=shuffle(C).slice(0,4);return {t:'mc',q:'Which word is <b>NOT</b> a nationality?',o:[cs[0].n.replace(/^the /,''),...cs.slice(1).map(c=>c.nat)],exp:`<b>${cBare(cs[0])}</b> is a country. The nationality is <b>${cs[0].nat}</b>.`}},
+ /* ---------- NACIONALIDADES ---------- */
+ natMC(q){const c=pick(q.lv===1?BOOKC:C);return {t:'mc',q:`People and things from <b>${c.n}</b> are…`,o:[c.nat,...others(c,3,C).map(x=>x.nat)],exp:`${cNameCap(c)} → <b>${c.nat}</b>.`,expEs:`De ${c.es}: ${c.nat}.`}},
+ natRev(q){const c=pick(C);return {t:'mc',q:`<b>${c.nat}</b> people are from…`,o:[cNameCap(c),...others(c,3,C).map(cNameCap)],exp:`${c.nat} → <b>${c.n}</b>.`}},
+ natFlag(q){const c=pick(C);return {t:'mc',img:bigFlag(c.k),q:"It's a ___ flag.",o:[c.nat,...others(c,3,C).map(x=>x.nat)],exp:`It's a <b>${c.nat}</b> flag: the flag of ${c.n}.`}},
+ natW(q){const c=pick(q.lv===1?BOOKC:C);const [n,p]=pick(KIDS);return {t:'gap',q:'Write the nationality. Remember the capital letter!',parts:[`${n} is from ${c.n}. ${capF(p)}'s `,B(natAnswers(c),{cap:1,w:12}),'.'],exp:`${cNameCap(c)} → <b>${c.nat}</b>. Nationalities start with a capital letter.`}},
+ natFlagW(q){const c=pick(C);return {t:'gap',img:bigFlag(c.k),q:'Write the nationality.',parts:["It's a ",B(natAnswers(c),{cap:1,w:12})," flag."],exp:`It's a <b>${c.nat}</b> flag (${c.n}).`}},
+ thing(q){const [k,o]=pick(NATTH);const c=CK(k);return {t:'mc',q:`It's a ${o} from ${c.n}. It's a ___ ${o}.`,o:[c.nat,...others(c,3,C).map(x=>x.nat)],exp:`a ${o} from ${c.n} = a <b>${c.nat}</b> ${o}.`}},
+ thingW(q){const [k,o]=pick(NATTH);const c=CK(k);return {t:'gap',q:'Complete with the nationality.',parts:[`a ${o} from ${c.n} = a `,B(natAnswers(c),{cap:1,w:11}),` ${o}`],exp:`a <b>${c.nat}</b> ${o}.`}},
+ natMatch(q){const cs=shuffle(C).slice(0,5);return {t:'match',rows:cs.map(c=>[flagSVG(c.k)+' '+cNameCap(c),c.nat]),opts:shuffle(cs.map(c=>c.nat)),q:'Match the country and the nationality.',exp:cs.map(c=>`${cBare(c)} → <b>${c.nat}</b>`).join(' · ')}},
+ natCls(q){const groups=[['Spanish','Swedish','British','Irish'],['Chinese','Japanese','Portuguese'],['Mexican','Moroccan','American','Brazilian','Russian','Italian','Indian','Colombian','Peruvian','Argentinian','Venezuelan','Belgian','Singaporean','Uruguayan'],['French','Dutch']];const it=[...shuffle(groups[0]).slice(0,2).map(w=>[w,0]),...shuffle(groups[1]).slice(0,2).map(w=>[w,1]),...shuffle(groups[2]).slice(0,2).map(w=>[w,2]),[pick(groups[3]),3]];return {t:'cls',b:['-ish','-ese','-an / -ian','other'],items:shuffle(it),q:'Classify the nationalities by their ending.',exp:'-ish: Spanish, Swedish, British, Irish · -ese: Chinese, Japanese, Portuguese · -an/-ian: Mexican, Brazilian, Italian… · Other: French, Dutch.'}},
+ natSel(q){const c=pick(C);const [n,p]=pick(KIDS);return {t:'gap',q:'Choose the correct word.',parts:[`${n} is from ${c.n}. ${capF(p)}'s `,B([c.nat],{opt:shuffle([c.nat,c.nat.toLowerCase(),cBare(c),pick(others(c,1,C)).nat])}),'.'],exp:`${capF(p)}'s <b>${c.nat}</b>: nationality, with a capital letter.`}},
+ capSent(q){const c=pick(C);const [n,p]=pick(KIDS);const ok=`${n} is from ${cBare(c)}. ${capF(p)}'s ${c.nat}.`;return {t:'mc',q:'Which sentence is correct?',o:[ok,`${n} is from ${cBare(c)}. ${capF(p)}'s ${c.nat.toLowerCase()}.`,`${n} is from ${cBare(c).toLowerCase()}. ${capF(p)}'s ${c.nat}.`,`${n.toLowerCase()} is from ${cBare(c).toLowerCase()}. ${p}'s ${c.nat.toLowerCase()}.`],exp:`<b>${ok}</b> Names, countries and nationalities start with a capital letter.`}},
+ capFix(q){const c=pick(BOOKC);const [n,p]=pick(KIDS);const s=`${n} is from ${cBare(c)}. ${capF(p)}'s ${c.nat}.`;return {t:'gap',q:'Write the sentence again with the correct capital letters.',img:`<p class="gapline" style="text-align:center"><i>${s.toLowerCase()}</i></p>`,parts:[B([s,s.replace(/\.$/,'')],{cs:1,w:30,full:1})],exp:`<b>${s}</b>`}},
+ capMulti(q){const w=[...shuffle(C).slice(0,2).map(c=>[c.nat.toLowerCase(),1]),[cBare(pick(C)).toLowerCase(),1],...shuffle(['lamp','guitar','summer','flag','school','red','cousin','balcony']).slice(0,3).map(x=>[x,0])];return {t:'multi',q:'Which words need a capital letter in English?',o:shuffle(w),exp:'Countries and nationalities always start with a capital letter: '+w.filter(x=>x[1]).map(x=>'<b>'+capF(x[0])+'</b>').join(', ')+'.'}},
+ natAud(q){const c=pick(C);return {t:'mc',say:c.nat,q:'Listen. Which flag is it?',oc:'flags',o:[flagSVG(c.k),...others(c,3,C).map(x=>flagSVG(x.k))],exp:`You heard «${c.nat}»: from ${c.n}.`}},
+ natAudW(q){const c=pick(BOOKC);const [n,p]=pick(KIDS);return {t:'gap',say:`${n} is ${c.nat}.`,q:'Listen and write the nationality.',parts:[`${n} is `,B(natAnswers(c),{cap:1,w:12}),'.'],exp:`${n} is <b>${c.nat}</b> (from ${c.n}).`}},
+ /* ---------- POSESIVOS ---------- */
+ ppMC(q){const p=pick(Object.keys(PRON));return {t:'mc',q:`<b>${p}</b> → ?`,o:[PRON[p],...shuffle(POSS.filter(x=>x!==PRON[p])).slice(0,3)],exp:`${p} → <b>${PRON[p]}</b>.`}},
+ ppMatch(q){const ps=['I','you','he','she','we','they'];return {t:'match',rows:ps.map(p=>[p,PRON[p]]),opts:shuffle(POSS),q:'Match the pronoun and the possessive adjective.',exp:ps.map(p=>`${p} → <b>${PRON[p]}</b>`).join(' · ')}},
+ ppCls(q){const sp=shuffle(['I','he','she','we','they']).slice(0,3),pa=shuffle(['my','his','her','our','their']).slice(0,3);return {t:'cls',b:['pronoun (I, he…)','possessive (my, his…)'],items:shuffle([...sp.map(w=>[w,0]),...pa.map(w=>[w,1])]),q:'Classify the words.',exp:'Pronouns: I, you, he, she, we, they. Possessive adjectives: my, your, his, her, our, their.'}},
+ hh(q){const [n,p]=pick(KIDS);const th=pick(THINGS);const a=p==='he'?'His':'Her';const typed=q.w;return {t:'gap',q:typed?'Write his or her.':'Choose the correct word.',parts:[`This is ${n}. `,B([a],typed?{w:6,ci:1}:{opt:shuffle(['His','Her','Their','Our'])}),` ${th} is ${pick(['great','fantastic','new','big','small','cool'])}.`],exp:`${n} is a ${p==='he'?'boy':'girl'} (${p}) → <b>${a.toLowerCase()}</b>.`}},
+ ot(q){const we=Math.random()<.5;const th=pick(['house','flat','dog','school','teacher','garden','mum','dad']);const who=we?pick(['My sister and I','My brother and I','My friends and I','We']):pick(['Greta and Lukas','Yang and Lin','Anders and Kirsten','My cousins','Juliette and Axel']);const a=we?'Our':'Their';const typed=q.w;const verb=who==='We'?'are':'are';return {t:'gap',q:typed?'Write our or their.':'Choose the correct word.',parts:[`${who} ${pick(['live in London','are from Germany','are on holiday','are in my class','like music'])}. `,B([a],typed?{w:6,ci:1}:{opt:shuffle(['Our','Their','His','My'])}),` ${th} is ${pick(['great','new','big','small','fantastic'])}.`],exp:`${who} = ${we?'we → <b>our</b>':'they → <b>their</b>'}.`}},
+ my(q){const L=[[`I've got a cat. `,'My',' cat is grey.','I → my'],[`Hi! `,'My',' name\'s Ying. What\'s your name?','I → my'],['Have you got a pet? What\'s ','your',' pet\'s name?','you → your'],['I live in a flat. ','My',' flat has got a big balcony.','I → my'],['You\'ve got a new bike! Is ','your',' bike fast?','you → your'],['What are ','your',' hobbies, Amal?','you → your']];const [a,b,c,e]=pick(L);return {t:'gap',q:'Choose the correct word.',parts:[a,B([b],{opt:shuffle(b[0]===b[0].toUpperCase()?['My','Your','His','Our']:['your','my','her','their'])}),c],exp:`${e}: <b>${b}</b>.`}},
+ kids(q){const S2=pick(kidSets);const f=pick(Object.keys(S2.a.f));const same=S2.a.f[f]===S2.b.f[f];const who=same?null:pick([S2.a,S2.b]);const ans=same?'Their':who.p==='he'?'His':'Her';const val=same?S2.a.f[f]:who.f[f];const vv=f==='birthday'?'on '+val:val;return {t:'gap',img:`<div class="kidcards">${kidCard(S2.a)}${kidCard(S2.b)}</div>`,q:q.w?'Look at the cards and write the possessive.':'Look at the cards and choose.',parts:[B([ans],q.w?{w:6,ci:1}:{opt:['His','Her','Their']}),` ${f} is ${vv}.`],exp:same?`${S2.a.n} and ${S2.b.n} have got the same ${f} → <b>their</b>.`:`It's ${who.n}'s ${f} (${who.p}) → <b>${ans.toLowerCase()}</b>.`}},
+ posErr(q){const [n,p]=pick(KIDS);const th=pick(['cat','dog','bike','school','sister','brother']);const ok=p==='he'?'His':'Her',ko=p==='he'?'Her':'His';return {t:'mc',q:'Which sentence is correct?',o:[`${n} has got a ${th}. ${ok} ${th} is great.`,`${n} has got a ${th}. ${ko} ${th} is great.`,`${n} has got a ${th}. Their ${th} is great.`,`${n} has got a ${th}. ${capF(p)} ${th} is great.`],exp:`${n} → ${p} → <b>${ok.toLowerCase()}</b>.`}},
+ posAud(q){const L=[['Their new song is number one.','Their'],['Our mum\'s from Germany.','Our'],['Your photo is on the internet.','Your'],['Her dad\'s from Brazil.','Her'],['His cousin\'s a singer.','His'],['My favourite group is from France.','My'],['Our flat has got a balcony.','Our'],['Their house is made of wood.','Their']];const [s,a]=pick(L);return {t:'mc',say:s,q:'Listen. Which word do you hear?',o:[a,...shuffle(['My','Your','His','Her','Our','Their'].filter(x=>x!==a)).slice(0,3)],exp:`«${s.replace(a,'<b>'+a+'</b>')}»`}},
+ posAudW(q){const L=[['Their new song is number one.','Their'],['Our mum\'s from Germany.','Our'],['Her dad\'s from Brazil.','Her'],['His cousin\'s a singer.','His'],['Your photo is on the internet.','Your'],['Their school starts at eight o\'clock.','Their']];const [s,a]=pick(L);return {t:'gap',say:s,q:'Listen and write the missing word.',parts:[B([a],{w:6,ci:1}),s.slice(a.length)],exp:`«<b>${a}</b>${s.slice(a.length)}»`}},
+ schools(q){const L=[['school day starts at','eight o\'clock','nine o\'clock','School day starts at'],['lunch is at','half past twelve','two o\'clock','Lunch is at'],['summer holidays are in','July','July and August','Summer holidays are in'],['uniform is','white and blue','green','Uniform:'],['class has got','forty students','twenty-five students','Students in class:']];const [f,a,b,lab]=pick(L);const th=Math.random()<.5;return {t:'gap',img:`<div class="kidcards"><div class="kidcard"><h4>${flagSVG('china')} Yang and Lin's school</h4><p>${lab} <b>${a}</b></p></div><div class="kidcard"><h4>${flagSVG('spain')} Our school</h4><p>${lab} <b>${b}</b></p></div></div>`,q:'We\'re Carmen and Pablo, from Spain. Compare the schools.',parts:[B([th?'Their':'Our'],{opt:['Our','Their']}),` ${f} ${th?a:b}.`],exp:th?'Yang and Lin (they) → <b>their</b> school.':'Carmen and Pablo (we) → <b>our</b> school.'}},
+ meaning(q){const L=[['Our mum\'s from Germany.','La madre de nosotros es de Alemania.',['Mi madre es de Alemania.','La madre de ellos es de Alemania.','Su madre (de él) es de Alemania.']],['Their dog is small.','El perro de ellos es pequeño.',['Nuestro perro es pequeño.','Su perro (de ella) es pequeño.','Tu perro es pequeño.']],['Her cousin\'s a singer.','Su primo (de ella) es cantante.',['Su primo (de él) es cantante.','Mi primo es cantante.','Su primo (de ellos) es cantante.']],['His dad\'s a pilot.','Su padre (de él) es piloto.',['Su padre (de ella) es piloto.','Nuestro padre es piloto.','Tu padre es piloto.']],['Your photo is on the internet.','Tu foto (o vuestra foto) está en internet.',['Mi foto está en internet.','Su foto (de ellos) está en internet.','Nuestra foto está en internet.']]];const [s,a,w]=pick(L);return {t:'mc',q:`What does it mean? <i>«${s}»</i>`,o:[a,...w],exp:`«${s}» = <b>${a}</b>`}}
+};
+
+/* =========================================================
+   BANCO DE RETOS
+   t: mc, multi, cls, ord, gap, match, clk, paint · g: generador · m: modo (aud = escuchar, wri = escribir; sin m = ver y pensar)
+   k: concepto (informe) · es: instrucción en español
+   ========================================================= */
+const BANK={
+/* ---------------- 1. COUNTRIES AND FLAGS ---------------- */
+cty:[
+ {id:'c01',t:'gen',g:'flagName',lv:1,k:'band',q:'Which country is this?',es:'¿De qué país es esta bandera?'},
+ {id:'c02',t:'gen',g:'flagName',lv:2,k:'band',q:'Which country is this?',es:'¿De qué país es esta bandera?'},
+ {id:'c03',t:'gen',g:'nameFlag',lv:1,k:'band',es:'Busca la bandera de este país.'},
+ {id:'c04',t:'gen',g:'nameFlag',lv:2,k:'band',es:'Busca la bandera de este país.'},
+ {id:'c05',t:'gen',g:'esEn',k:'pais',es:'¿Cómo se dice este país en inglés?'},
+ {id:'c06',t:'gen',g:'enEs',k:'pais',es:'¿Cómo se dice este país en español?'},
+ {id:'c07',t:'gen',g:'flagDesc',k:'band',es:'Lee la descripción de la bandera. ¿De qué país es?'},
+ {id:'c08',t:'gen',g:'colours',k:'band',es:'¿Qué colores tiene la bandera? Marca todos los colores.'},
+ {id:'c09',t:'gen',g:'paint',lv:1,k:'band',q:'Paint the flag.'},
+ {id:'c10',t:'gen',g:'paint',lv:2,k:'band',q:'Paint the flag.'},
+ {id:'c11',t:'gen',g:'spellOrd',k:'spell',q:'Put the letters in order to write the country.',es:'Ordena las letras para escribir el nombre del país de la bandera.'},
+ {id:'c12',t:'gen',g:'spellMC',k:'spell',es:'¿Cómo se deletrea el país? Elige la opción correcta.'},
+ {id:'c13',t:'gen',g:'capital',k:'capi',es:'¿Cuál es la capital de este país?'},
+ {id:'c14',t:'gen',g:'capMatch',k:'capi',es:'Une cada país con su capital.'},
+ {id:'c15',t:'mc',k:'capi',q:'Rio de Janeiro is a very big city in Brazil. Is it the capital city?',es:'Río de Janeiro es una ciudad muy grande de Brasil. ¿Es la capital?',o:['No. The capital city of Brazil is Brasília.','Yes. Rio de Janeiro is the capital city.','No. The capital city of Brazil is São Paulo.','No. The capital city of Brazil is Buenos Aires.'],exp:'The capital city of Brazil is <b>Brasília</b>. Rio de Janeiro and São Paulo are very big cities, but they aren\'t the capital.'},
+ {id:'c16',t:'mc',k:'band',q:'Daisy: <i>«My mum\'s flag is black, red and yellow, and the capital city is Berlin.»</i> Where\'s Daisy\'s mum from?',es:'Daisy da dos pistas: la bandera y la capital. ¿De dónde es su madre?',o:['Germany','Belgium','Spain','Colombia'],exp:'Black, red and yellow + Berlin = <b>Germany</b>. (Belgium is black, yellow and red too, but the capital is Brussels.)'},
+ {id:'c17',t:'multi',k:'pais',q:'Which country names have got <b>«the»</b>?',es:'¿Qué nombres de países llevan «the» delante?',o:[['the UK',1],['the USA',1],['the Netherlands',1],['the Spain',0],['the Japan',0],['the Mexico',0]],exp:'We say <b>the UK</b> (the United Kingdom), <b>the USA</b> (the United States of America) and <b>the Netherlands</b>. We don\'t say «the» with Spain, Japan or Mexico.'},
+ {id:'c18',t:'mc',k:'band',q:'Look at the two flags. Which one is <b>South Korea</b>?',img:`<div class="flagrow"><figure>${flagSVG('skorea')}<figcaption>A</figcaption></figure><figure>${flagSVG('nkorea')}<figcaption>B</figcaption></figure></div>`,es:'Mira las dos banderas. ¿Cuál es la de Corea del Sur?',o:['A: white with a red and blue circle','B: blue, red and blue with a red star'],exp:'South Korea: <b>white with a red and blue circle and four black symbols</b>. North Korea: blue, red and blue with a red star.'},
+ {id:'c19',t:'gen',g:'wordOrd',k:'preg',q:'Put the words in order to make a question.',es:'Ordena las palabras para formar una pregunta.'},
+ {id:'c20',t:'gen',g:'wordOrd',k:'preg',q:'Put the words in order to make a question.',es:'Ordena las palabras para formar una pregunta.'},
+ {id:'c21',t:'mc',k:'preg',q:'<i>«What\'s the weather like in Singapore?»</i> Choose the best answer.',es:'¿Qué tiempo hace en Singapur? Elige la mejor respuesta.',o:['It\'s hot and rainy.','It\'s red and white.','It\'s Singapore.','It\'s ten o\'clock.'],exp:'«What\'s the weather like?» = ¿Qué tiempo hace? In Singapore, <b>it\'s hot and rainy</b>.'},
+ {id:'c22',t:'mc',k:'band',q:'<i>«Her shirt\'s got a blue flag with a yellow cross. She\'s wearing glasses.»</i> Where\'s she from?',es:'Lee la descripción de la camiseta. ¿De dónde es la niña?',o:['Sweden','Brazil','Japan','Colombia'],exp:'A blue flag with a yellow cross is the flag of <b>Sweden</b>.'},
+ {id:'c23',t:'gen',g:'flagW',lv:1,k:'band',m:'wri',es:'¿De qué país es la bandera? Escríbelo en inglés, con mayúscula.'},
+ {id:'c24',t:'gen',g:'flagW',lv:2,k:'band',m:'wri',es:'¿De qué país es la bandera? Escríbelo en inglés, con mayúscula.'},
+ {id:'c25',t:'gen',g:'esEnW',k:'pais',m:'wri',es:'Escribe el país en inglés. ¡Con mayúscula!'},
+ {id:'c26',t:'gen',g:'flagDescW',k:'band',m:'wri',es:'Lee la descripción de la bandera y escribe el país.'},
+ {id:'c27',t:'gen',g:'spellAud',k:'spell',m:'aud',es:'Escucha cómo se deletrea. ¿Qué país es?'},
+ {id:'c28',t:'gen',g:'spellAudW',k:'spell',m:['aud','wri'],es:'Escucha cómo se deletrea y escribe el país.'},
+ {id:'c29',t:'gen',g:'sayFlag',k:'pais',m:'aud',es:'Escucha el país y busca su bandera.'},
+ {id:'c30',t:'gen',g:'sayFlag',k:'pais',m:'aud',es:'Escucha el país y busca su bandera.'}
+],
+/* ---------------- 2. NATIONALITIES ---------------- */
+nat:[
+ {id:'n01',t:'gen',g:'natMC',lv:1,k:'nat',es:'¿Cuál es la nacionalidad de las personas y las cosas de este país?'},
+ {id:'n02',t:'gen',g:'natMC',lv:2,k:'nat',es:'¿Cuál es la nacionalidad de las personas y las cosas de este país?'},
+ {id:'n03',t:'gen',g:'natRev',k:'nat',es:'¿De qué país son las personas con esta nacionalidad?'},
+ {id:'n04',t:'gen',g:'natFlag',k:'nat',es:'Es una bandera… ¿qué nacionalidad?'},
+ {id:'n05',t:'gen',g:'thing',k:'natc',es:'¿Cómo se dice que una cosa es de ese país?'},
+ {id:'n06',t:'gen',g:'thing',k:'natc',es:'¿Cómo se dice que una cosa es de ese país?'},
+ {id:'n07',t:'gen',g:'natMatch',k:'nat',es:'Une cada país con su nacionalidad.'},
+ {id:'n08',t:'gen',g:'natCls',k:'nat',es:'Clasifica las nacionalidades según cómo terminan.'},
+ {id:'n09',t:'gen',g:'natSel',k:'may',es:'Elige la palabra correcta (fíjate en la mayúscula).'},
+ {id:'n10',t:'gen',g:'capSent',k:'may',es:'¿Qué frase está bien escrita? Fíjate en las mayúsculas.'},
+ {id:'n11',t:'gen',g:'capMulti',k:'may',es:'¿Qué palabras se escriben con mayúscula en inglés?'},
+ {id:'n12',t:'gen',g:'notNat',k:'nat',es:'¿Qué palabra NO es una nacionalidad?'},
+ {id:'n13',t:'mc',k:'nat',q:'Anders and Kirsten are from Stockholm. They\'re…',es:'Anders y Kirsten son de Estocolmo. Son…',o:['Swedish','Sweden','Swiss','Stockholmish'],exp:'Stockholm is the capital city of Sweden, so they\'re <b>Swedish</b>.'},
+ {id:'n14',t:'mc',k:'nat',q:'«<i>Swedish</i>» is…',es:'«Swedish» es…',o:['the nationality and the country adjective of Sweden','a country in the north of Europe','the capital city of Sweden','the language of Germany'],exp:'An e-friend from Sweden is <b>Swedish</b>: Swedish is the nationality and the country adjective of Sweden.'},
+ {id:'n15',t:'mc',k:'may',q:'Remember! Nationalities and country adjectives…',es:'¡Recuerda! Las nacionalidades y los adjetivos de país…',o:['start with a capital letter','start with a small letter','have got «the»','end in -ese'],exp:'Nationalities and country adjectives <b>start with a capital letter</b>: Spanish, French, Japanese.'},
+ {id:'n16',t:'mc',k:'nat',q:'Lee is from Singapore. He\'s…',es:'Lee es de Singapur. Es…',o:['Singaporean','Singaporese','Singapish','Singapore'],exp:'Singapore → <b>Singaporean</b>.'},
+ {id:'n17',t:'mc',k:'nat',q:'People and things from <b>the Netherlands</b> are…',es:'Las personas y las cosas de los Países Bajos son…',o:['Dutch','Netherlandish','Hollandese','Danish'],exp:'The Netherlands → <b>Dutch</b>. It\'s a special one! (Danish is from Denmark.)'},
+ {id:'n18',t:'mc',k:'nat',q:'People and things from <b>the UK</b> are…',es:'Las personas y las cosas del Reino Unido son…',o:['British','English','UKish','Britain'],exp:'The UK → <b>British</b>. (English is the language, and people from England are English too.)'},
+ {id:'n19',t:'gen',g:'natW',lv:1,k:'nat',m:'wri',es:'Escribe la nacionalidad. ¡Con mayúscula!'},
+ {id:'n20',t:'gen',g:'natW',lv:2,k:'nat',m:'wri',es:'Escribe la nacionalidad. ¡Con mayúscula!'},
+ {id:'n21',t:'gen',g:'natFlagW',k:'nat',m:'wri',es:'Escribe la nacionalidad de la bandera.'},
+ {id:'n22',t:'gen',g:'thingW',k:'natc',m:'wri',es:'Completa con la nacionalidad.'},
+ {id:'n23',t:'gen',g:'capFix',k:'may',m:'wri',es:'Vuelve a escribir la frase con las mayúsculas correctas.'},
+ {id:'n24',t:'gen',g:'natAud',k:'nat',m:'aud',es:'Escucha la nacionalidad y busca la bandera.'},
+ {id:'n25',t:'gen',g:'natAudW',k:'nat',m:['aud','wri'],es:'Escucha y escribe la nacionalidad.'}
+],
+/* ---------------- 3. POSSESSIVE ADJECTIVES ---------------- */
+pos:[
+ {id:'p01',t:'gen',g:'ppMatch',k:'ppro',es:'Une cada pronombre con su adjetivo posesivo.'},
+ {id:'p02',t:'gen',g:'ppMC',k:'ppro',es:'¿Qué adjetivo posesivo corresponde a este pronombre?'},
+ {id:'p03',t:'gen',g:'ppCls',k:'ppro',es:'Clasifica: ¿pronombre o adjetivo posesivo?'},
+ {id:'p04',t:'gen',g:'hh',k:'phh',es:'Elige la palabra correcta: his (de él), her (de ella)…'},
+ {id:'p05',t:'gen',g:'hh',k:'phh',es:'Elige la palabra correcta: his (de él), her (de ella)…'},
+ {id:'p06',t:'gen',g:'ot',k:'pot',es:'Elige la palabra correcta: our (nuestro), their (de ellos)…'},
+ {id:'p07',t:'gen',g:'ot',k:'pot',es:'Elige la palabra correcta: our (nuestro), their (de ellos)…'},
+ {id:'p08',t:'gen',g:'my',k:'pmy',es:'Elige la palabra correcta: my (mi), your (tu)…'},
+ {id:'p09',t:'gen',g:'kids',k:'phh',es:'Mira las fichas y elige: his, her o their (si los dos tienen lo mismo).'},
+ {id:'p10',t:'gen',g:'kids',k:'pot',es:'Mira las fichas y elige: his, her o their (si los dos tienen lo mismo).'},
+ {id:'p11',t:'gen',g:'posErr',k:'phh',es:'¿Qué frase es correcta?'},
+ {id:'p12',t:'gen',g:'schools',k:'pot',es:'Somos Carmen y Pablo, de España. Compara los colegios: our (el nuestro) o their (el de ellos).'},
+ {id:'p13',t:'gen',g:'meaning',k:'ppro',es:'¿Qué significa la frase?'},
+ {id:'p14',t:'gap',k:'pmy',q:'Read the chat and choose.',es:'Lee el chat y elige el posesivo correcto en cada hueco.',parts:['<b>Mei:</b> Hi! ',B(['My'],{opt:['My','Your','Her']}),' name\'s Mei. What\'s ',B(['your'],{opt:['your','my','his']}),' name?<br><b>Omar:</b> I\'m Omar. I\'ve got a sister. ',B(['Her'],{opt:['Her','His','Their']}),' name\'s Nadia.<br><b>Mei:</b> I\'ve got a brother. ',B(['His'],{opt:['His','Her','Our']}),' name\'s Leo.'],exp:'I → <b>my</b> · you → <b>your</b> · a sister (she) → <b>her</b> · a brother (he) → <b>his</b>.'},
+ {id:'p15',t:'gap',k:'pot',q:'Read Hugo and Florence\'s message and choose.',es:'Hugo y Florence hablan de sus amigos por carta. Elige our (nuestro) o their (de ellos).',parts:['We\'re Hugo and Florence, from France. These are our e-friends, Jamal and Amira. ',B(['Our'],{opt:['Our','Their']}),' house has got a garden, but ',B(['their'],{opt:['our','their']}),' flat has got a balcony. ',B(['Our'],{opt:['Our','Their']}),' dad is a doctor, but ',B(['their'],{opt:['our','their']}),' dad is a firefighter.'],exp:'Hugo and Florence (we) → <b>our</b>. Jamal and Amira (they) → <b>their</b>.'},
+ {id:'p16',t:'mc',k:'pmy',q:'«<i>Your</i>» is for…',es:'«Your» sirve para…',o:['one person and for two or more people','only one person','only two or more people','only boys'],exp:'<b>Your</b> = tu, tus (one person) and vuestro, vuestra (two or more people).'},
+ {id:'p17',t:'mc',k:'phh',q:'Greta has got a horse. ___ name\'s Flash.',es:'Greta tiene un caballo. ¿Cómo se dice «su nombre» (del caballo, que es macho)?',o:['His','Her','Their','Our'],exp:'The horse is a boy (he) → <b>his</b> name. (Flash is the horse, not Greta!)'},
+ {id:'p18',t:'mc',k:'ppro',q:'Which sentence is correct?',es:'¿Qué frase es correcta?',o:['Juliette and Axel have got a dog. Their dog\'s name is Buster.','Juliette and Axel have got a dog. There dog\'s name is Buster.','Juliette and Axel have got a dog. They dog\'s name is Buster.','Juliette and Axel have got a dog. Our dog\'s name is Buster.'],exp:'Juliette and Axel = they → <b>their</b>. (<i>There</i> sounds the same, but it means «allí».)'},
+ {id:'p19',t:'gen',g:'hh',w:1,k:'phh',m:'wri',es:'Escribe his (de él) o her (de ella).'},
+ {id:'p20',t:'gen',g:'ot',w:1,k:'pot',m:'wri',es:'Escribe our (nuestro) o their (de ellos).'},
+ {id:'p21',t:'gen',g:'kids',w:1,k:'phh',m:'wri',es:'Mira las fichas y escribe his, her o their.'},
+ {id:'p22',t:'gap',k:'pmy',m:'wri',q:'Write the possessive adjectives.',es:'Escribe los adjetivos posesivos que faltan.',parts:['I\'m Amal. ',B(['My'],{w:5,ci:1}),' favourite day is Saturday. I go to a riding club with my brother. ',B(['His'],{w:5,ci:1}),' horse is black and ',B(['my'],{w:5,ci:1}),' horse is white. What about you? What are ',B(['your'],{w:5,ci:1}),' hobbies?'],exp:'I → <b>my</b> · my brother (he) → <b>his</b> · I → <b>my</b> · you → <b>your</b>.'},
+ {id:'p23',t:'gen',g:'posAud',k:'lis',m:'aud',es:'Escucha la frase. ¿Qué posesivo oyes?'},
+ {id:'p24',t:'gen',g:'posAud',k:'lis',m:'aud',es:'Escucha la frase. ¿Qué posesivo oyes?'},
+ {id:'p25',t:'gen',g:'posAudW',k:'lis',m:['aud','wri'],es:'Escucha y escribe la palabra que falta.'}
+],
+/* ---------------- 4. WHAT TIME IS IT? ---------------- */
+time:[
+ {id:'t01',t:'gen',g:'clockRead',lv:2,es:'¿Qué hora marca el reloj?'},
+ {id:'t02',t:'gen',g:'clockRead',lv:3,es:'¿Qué hora marca el reloj?'},
+ {id:'t03',t:'gen',g:'clockRead',lv:3,es:'¿Qué hora marca el reloj?'},
+ {id:'t04',t:'gen',g:'digiRead',lv:3,es:'¿Cómo se dice en inglés la hora del reloj digital?'},
+ {id:'t05',t:'gen',g:'digiRead',lv:2,es:'¿Cómo se dice en inglés la hora del reloj digital?'},
+ {id:'t06',t:'gen',g:'wordsClock',lv:3,es:'Busca el reloj que marca esta hora.'},
+ {id:'t07',t:'gen',g:'setClock',lv:2,es:'Pon el reloj en esta hora con los botones.'},
+ {id:'t08',t:'gen',g:'setClock',lv:3,es:'Pon el reloj en esta hora con los botones.'},
+ {id:'t09',t:'gen',g:'takes',k:'htake',es:'Mira a qué hora empieza y acaba. ¿Cuántos minutos se tarda?'},
+ {id:'t10',t:'gen',g:'board',k:'hvuelo',es:'Mira el panel de salidas. ¿A qué hora sale el vuelo?'},
+ {id:'t11',t:'gen',g:'boardCity',k:'hvuelo',es:'Mira el panel de salidas. ¿Qué vuelo sale a esa hora?'},
+ {id:'t12',t:'gen',g:'world',k:'hto',es:'Mira los relojes de cada país. ¿Qué hora es en ese país?'},
+ {id:'t13',t:'gen',g:'ordTimes',k:'hpast',es:'Ordena las horas de la más temprana a la más tarde.'},
+ {id:'t14',t:'mc',k:'hto',q:'When do we use «<b>to</b>»?',es:'¿Cuándo usamos «to» para decir la hora?',o:['After half past: from :35 to :55','Before half past: from :05 to :25','Only at o\'clock','Only with quarter'],exp:'From :05 to :30 we use <b>past</b> (twenty past nine). After half past we use <b>to</b> and the next hour: 5:35 = twenty-five <b>to</b> six.'},
+ {id:'t15',t:'mc',k:'hto',q:'<span class="digital sm">5:35</span> In English, we say…',es:'¿Cómo se dice 5:35 en inglés?',o:['twenty-five to six','twenty-five to five','thirty-five past five','twenty-five past six'],exp:'5:35 → 25 minutes to 6 → <b>twenty-five to six</b>. With «to», use the <b>next</b> hour!'},
+ {id:'t16',t:'mc',k:'htake',q:'<i>«It\'s ten to five now. The plane leaves at six o\'clock.»</i> How long is it until the plane leaves?',es:'Son las cinco menos diez y el avión sale a las seis. ¿Cuánto falta?',o:['one hour and ten minutes','ten minutes','fifty minutes','one hour'],exp:'From 4:50 to 5:00 = 10 minutes. From 5:00 to 6:00 = 1 hour. Total: <b>one hour and ten minutes</b>.'},
+ {id:'t17',t:'mc',k:'hcuarto',q:'«<i>Quarter to eight</i>» is…',es:'«Quarter to eight» es…',o:['7:45','8:15','8:45','7:15'],exp:'Quarter to eight = 15 minutes before 8 = <b>7:45</b> (las ocho menos cuarto).'},
+ {id:'t18',t:'gen',g:'timeW',lv:2,m:'wri',es:'Escribe la hora en inglés con palabras.'},
+ {id:'t19',t:'gen',g:'timeW',lv:3,m:'wri',es:'Escribe la hora en inglés con palabras.'},
+ {id:'t20',t:'gen',g:'takesW',k:'htake',m:'wri',es:'¿Cuántos minutos se tarda? Escribe el número.'},
+ {id:'t21',t:'gen',g:'boardW',k:'hvuelo',m:'wri',es:'Mira el panel de salidas y escribe la hora con palabras.'},
+ {id:'t22',t:'gen',g:'timeAud',lv:3,m:'aud',es:'Escucha la hora y elige el reloj digital.'},
+ {id:'t23',t:'gen',g:'timeAudClock',lv:3,m:'aud',es:'Escucha la hora y elige el reloj.'},
+ {id:'t24',t:'gen',g:'boardAud',k:'lis',m:'aud',es:'Escucha el aviso del aeropuerto. ¿Qué vuelo es?'},
+ {id:'t25',t:'gen',g:'timeAudW',lv:3,m:['aud','wri'],es:'Escucha la hora y escríbela con números (por ejemplo, 6:40).'}
+],
+/* ---------------- 5. STORIES FROM AROUND THE WORLD ---------------- */
+read:[
+ {id:'r01',t:'mc',k:'lec',txt:'daisy',q:'Where does Daisy live?',es:'¿Dónde vive Daisy?',o:['In a flat in London','In a house in Bavaria','In a small village in Germany','In a flat in Berlin'],exp:'Daisy lives <b>in a flat in London</b>, with a big balcony.'},
+ {id:'r02',t:'mc',k:'lec',txt:'daisy',q:'What do Daisy\'s family eat in summer?',es:'¿Qué come la familia de Daisy en verano?',o:['Tomato salad','Apple pie','Rice and noodles','Curry'],exp:'They\'ve got tomato plants on the balcony, so they eat <b>tomato salad</b> every day in summer.'},
+ {id:'r03',t:'mc',k:'lec',txt:'daisy',q:'What time does Daisy start school?',es:'¿A qué hora empieza Daisy el colegio?',o:['At nine o\'clock','At eight o\'clock','At half past three','At half past one'],exp:'Daisy\'s school starts <b>at nine o\'clock</b>.'},
+ {id:'r04',t:'mc',k:'lec',txt:'cousins',q:'Where do Greta and Lukas live?',es:'¿Dónde viven Greta y Lukas?',o:['In a small village in Bavaria, Germany','In a flat in London','In Stockholm, Sweden','In a big city in Germany'],exp:'They live <b>in a small village in Bavaria</b>, in Germany.'},
+ {id:'r05',t:'mc',k:'lec',txt:'cousins',q:'How do Greta and Lukas go to school?',es:'¿Cómo van Greta y Lukas al colegio?',o:['By bus','On foot','By bike','By taxi'],exp:'They go to school <b>by bus</b> in the morning.'},
+ {id:'r06',t:'multi',k:'lec',txt:'cousins',q:'What are Greta and Lukas\' hobbies? Mark two.',es:'¿Cuáles son las aficiones de Greta y Lukas? Marca dos.',o:[['horse riding',1],['playing computer games',1],['riding bikes',0],['listening to music',0],['playing football',0]],exp:'Their hobbies are <b>horse riding</b> and <b>playing computer games</b>. (Riding bikes and listening to music are Daisy\'s hobbies.)'},
+ {id:'r07',t:'cls',k:'lec',q:'Who is it: Daisy or her cousins (Greta and Lukas)?',es:'¿De quién se habla: de Daisy o de sus primos?',img:txt('daisy')+txt('cousins'),b:['Daisy','Greta and Lukas'],items:[['They eat a lot of apple pie in autumn.',1],['Her school starts at nine o\'clock.',0],['Their house is made of wood.',1],['She walks to school.',0],['They go home at half past one.',1]],exp:'Daisy: London, tomato salad, walks to school, 9:00 to 3:30. Greta and Lukas: Bavaria, wood house, apple pie, bus, 8:00 to 1:30.'},
+ {id:'r08',t:'mc',k:'lec',txt:'china',q:'True or false? <i>«Yang and Lin have got classes on Saturday morning.»</i>',es:'¿Verdadero o falso? «Yang y Lin tienen clase el sábado por la mañana».',o:['True','False'],exp:'<b>True</b>: on Saturday they\'ve got classes in the morning.'},
+ {id:'r09',t:'mc',k:'lec',txt:'china',q:'How many students are in Yang and Lin\'s class?',es:'¿Cuántos alumnos hay en la clase de Yang y Lin?',o:['forty','fourteen','twenty-eight','four'],exp:'There are <b>forty</b> (40) students in their class.'},
+ {id:'r10',t:'mc',k:'lec',txt:'china',q:'True or false? <i>«Their school uniform is red and yellow.»</i>',es:'¿Verdadero o falso? «Su uniforme es rojo y amarillo».',o:['False','True'],exp:'<b>False</b>: their uniform is white and blue. (Red and yellow are the colours of the Chinese flag!)'},
+ {id:'r11',t:'mc',k:'lec',txt:'holi',q:'What\'s Dad\'s job?',es:'¿En qué trabaja el padre?',o:['He\'s a photographer.','He\'s a taxi driver.','He\'s a pilot.','He\'s a doctor.'],exp:'Their dad is <b>a photographer</b>.'},
+ {id:'r12',t:'mc',k:'lec',txt:'holi',q:'What animal do Anders and Kirsten ride?',es:'¿En qué animal montan Anders y Kirsten?',o:['An elephant','A horse','A cow','A camel'],exp:'They ride <b>an elephant</b>. (Remember: <i>an</i> elephant, because «elephant» starts with a vowel sound.)'},
+ {id:'r13',t:'mc',k:'lec',txt:'holi',q:'What time does the plane leave?',es:'¿A qué hora sale el avión?',o:['At six o\'clock','At five o\'clock','At ten to five','At ten to six'],exp:'The plane leaves <b>at six o\'clock</b>.'},
+ {id:'r14',t:'mc',k:'lec',txt:'holi',q:'Why can\'t the first taxi move?',es:'¿Por qué no puede avanzar el primer taxi?',o:['The square is full of people celebrating Holi.','A cow is sitting in the road.','The taxi driver is in a hurry.','It hasn\'t got seat belts.'],exp:'At twenty-five to five, <b>the square is full of people celebrating Holi</b>. (The cow is later, in the second taxi!)'},
+ {id:'r15',t:'ord',k:'lec',q:'Put the story in order.',es:'Ordena lo que pasa en la historia.',items:['They get a taxi to the airport.','The square is full of people and the taxi can\'t move.','They walk across the square to get another taxi.','A cow is sitting in the road.','The plane takes off.'],exp:'Taxi → Holi in the square → walk → second taxi and the cow → the plane takes off.'},
+ {id:'r16',t:'mc',k:'lec',txt:'holi',q:'What do people throw at each other at Holi?',es:'¿Qué se lanzan unos a otros en Holi?',o:['Coloured powder','Water balloons','Flowers','Tomatoes'],exp:'Holi is the festival of colour: people throw <b>coloured powder</b> at each other.'},
+ {id:'r17',t:'mc',k:'lec',txt:'sing',q:'What colour is the flag of Singapore?',es:'¿De qué color es la bandera de Singapur?',o:['Red and white','Blue and white','Red and yellow','Green and white'],exp:`It's <b>red and white</b>, with five stars and a moon. ${flagSVG('singapore').replace('class="flag"','class="flag" style="width:54px;vertical-align:middle"')}`},
+ {id:'r18',t:'mc',k:'lec',txt:'sing',q:'What\'s the weather like in Singapore?',es:'¿Qué tiempo hace en Singapur?',o:['It\'s hot and rainy.','It\'s cold and snowy.','It\'s hot and dry.','It changes with the four seasons.'],exp:'Singapore is near the equator: <b>it\'s hot and rainy</b> and there aren\'t any seasons.'},
+ {id:'r19',t:'mc',k:'lec',txt:'sing',q:'Where can you eat curry and cakes?',es:'¿Dónde puedes comer curry y pasteles?',o:['In Little India','In Chinatown','At the Supertree Grove','At school'],exp:'You can eat curry and delicious Indian cakes <b>in Little India</b>. In Chinatown you can eat rice and noodles.'},
+ {id:'r20',t:'multi',k:'lec',txt:'sing',q:'What are the Supertrees made of? Mark two.',es:'¿De qué están hechos los Supertrees? Marca dos.',o:[['metal',1],['concrete',1],['wood',0],['glass',0],['plastic',0]],exp:'The Supertrees aren\'t real trees: they\'re made of <b>metal</b> and <b>concrete</b>, with plants on them.'},
+ {id:'r21',t:'multi',k:'lec',txt:'sing',q:'Which are official languages in Singapore? Mark all.',es:'¿Cuáles son lenguas oficiales de Singapur? Márcalas todas.',o:[['English',1],['Malay',1],['Mandarin Chinese',1],['Tamil',1],['Spanish',0],['French',0]],exp:'There are four: <b>English, Malay, Mandarin Chinese and Tamil</b>.'},
+ {id:'r22',t:'mc',k:'mail',txt:'axel',q:'Which paragraph is about Axel\'s free time?',es:'¿Qué párrafo habla del tiempo libre de Axel?',o:['The second paragraph','The first paragraph','The third paragraph','The last line'],exp:'Paragraph 2: «In my free time, I like playing football, drawing…»'},
+ {id:'r23',t:'mc',k:'mail',txt:'axel',q:'What does Axel write about in the third paragraph?',es:'¿De qué escribe Axel en el tercer párrafo?',o:['His country','His family','His dogs','His school'],exp:'Paragraph 3 is about <b>his country</b>: Sweden, the capital city, the flag and Liseberg.'},
+ {id:'r24',t:'ord',k:'mail',q:'Put the parts of an e-mail in order.',es:'Ordena las partes de un e-mail.',items:['Say hello: «Hi Haruki,»','Introduce yourself: «My name\'s Axel…»','Give more information: «In my free time…»','Say goodbye: «Your friend, Axel»'],exp:'Say hello → Introduce yourself → Give more information (a new paragraph for each topic) → Say goodbye.'},
+ {id:'r25',t:'mc',k:'lec',txt:'axel',q:'Who are Max and Kira?',es:'¿Quiénes son Max y Kira?',o:['Axel\'s dogs','Axel\'s parents','Axel\'s sisters','Axel\'s friends'],exp:'«We\'ve got two dogs: <b>Max and Kira</b>.» His parents are Marcus and Minna.'},
+ {id:'r26',t:'multi',k:'life',txt:'life',q:'Julien copies his friend\'s answers. What can he do? Mark the good ideas.',es:'Julien copia las respuestas de su amigo. ¿Qué puede hacer? Marca las buenas ideas.',o:[['Ask the teacher for help.',1],['Set goals: learn ten new words every week.',1],['Keep trying and believe in himself.',1],['Copy more answers.',0],['Give up Spanish.',0]],exp:'Copying doesn\'t help him learn. He can <b>ask for help</b>, <b>set goals</b> and <b>keep trying</b>.'},
+ {id:'r27',t:'mc',k:'life',txt:'life',q:'Irene is bored with her exercise challenge. Which is a good idea?',es:'Irene se aburre con su reto de ejercicio. ¿Cuál es una buena idea?',o:['Talk to her friends Rose and Charlie and do the exercise together.','Stop the challenge today.','Do the exercise alone at night.','Don\'t tell anybody.'],exp:'Rose and Charlie are doing the challenge too. <b>Talk to your friends</b>: together it\'s more fun!'},
+ {id:'r28',t:'gen',g:'tipMatch',k:'life',es:'Une cada situación con su consejo.'},
+ {id:'r29',t:'mc',k:'life',q:'Karla: «<i>I\'m learning to write computer code. It\'s really difficult and sometimes I want to give up.</i>» What\'s the best advice?',es:'Karla aprende a programar y a veces quiere rendirse. ¿Cuál es el mejor consejo?',o:['Keep positive and believe in yourself!','Give up: it\'s too difficult.','Ask a friend to write the code for you.','Only do easy things.'],exp:'It\'s important to <b>keep positive and believe in yourself</b>. You can also ask your teacher for help.'},
+ {id:'r30',t:'gap',k:'mail',m:'wri',q:'Use Lee\'s card to complete his e-mail.',es:'Usa la ficha de Lee para completar su e-mail.',img:`<div class="kidcards"><div class="kidcard"><h4>${flagSVG('singapore')} Lee</h4><p><b>Age:</b> 11</p><p><b>Country:</b> Singapore</p><p><b>Family:</b> parents and a sister</p><p><b>Favourite place:</b> the Supertree Grove</p></div></div>`,parts:['Hi Daisy,<br>My name\'s ',B(['Lee'],{cap:1,w:6}),'. I\'m eleven years old and I\'m from ',B(['Singapore'],{cap:1,w:10}),'. I\'m ',B(['Singaporean'],{cap:1,w:11}),'. I live with my parents and my sister.<br>My favourite place is the ',B(['Supertree Grove','Supertree grove','supertree grove'],{w:14}),'.<br>Your ',B(['friend'],{w:7,ci:1}),',<br>Lee'],exp:'Hi Daisy, My name\'s <b>Lee</b>. I\'m from <b>Singapore</b>. I\'m <b>Singaporean</b>… Your <b>friend</b>, Lee.'},
+ {id:'r31',t:'gap',k:'lec',m:'wri',txt:'cousins',q:'Answer with a word from the text.',es:'Responde con una palabra del texto.',parts:['Greta and Lukas\' house is made of ',B(['wood'],{w:6,ci:1}),'. In autumn they eat a lot of ',B(['apple pie','apple pies'],{w:9,ci:1}),'.'],exp:'Their house is made of <b>wood</b>, and they eat <b>apple pie</b> in autumn.'},
+ {id:'r32',t:'gap',k:'lec',m:'wri',txt:'holi',q:'Complete the sentences about the story.',es:'Completa las frases sobre la historia.',parts:['The children are from the capital of ',B(['Sweden'],{cap:1,w:8}),'. The taxi driver tells Dad that it\'s ',B(['Holi'],{w:6,ci:1}),' today. The plane takes off in ten ',B(['minutes'],{w:8,ci:1}),'.'],exp:'They\'re from Stockholm, the capital of <b>Sweden</b>. It\'s <b>Holi</b> today. The plane takes off in ten <b>minutes</b>.'},
+ {id:'r33',t:'gen',g:'listenText',k:'lis',m:'aud',es:'Escucha a la niña o al niño que se presenta y responde.'},
+ {id:'r34',t:'gen',g:'listenText',k:'lis',m:'aud',es:'Escucha a la niña o al niño que se presenta y responde.'},
+ {id:'r35',t:'gen',g:'listenText',k:'lis',m:'aud',es:'Escucha a la niña o al niño que se presenta y responde.'}
+]
+};
+
+/* generadores de la hora, la lectura y la escucha */
+Object.assign(GEN,{
+ clockRead(q){const [h,m]=rndTime(q.lv);return {t:'mc',k:tK(m),q:'What time is it?',img:`<div class="clockbig">${clockSVG(h,m)}</div>`,o:timeOpts(h,m,q.lv).map(w=>"It's "+w+'.'),exp:`The short hand is the hour and the long hand is the minutes: <b>it's ${timeWords(h,m)}</b>.`}},
+ digiRead(q){const [h,m]=rndTime(q.lv);return {t:'mc',k:tK(m),q:'What time is it?',img:`<div class="digiwrap"><span class="digital">${digi(h,m)}</span></div>`,o:timeOpts(h,m,q.lv).map(w=>"It's "+w+'.'),exp:`${digi(h,m)} → <b>${timeWords(h,m)}</b>.`}},
+ wordsClock(q){const [h,m]=rndTime(q.lv);const ws=timeOpts(h,m,q.lv);const tm=w=>{for(let a=1;a<=12;a++)for(let b=0;b<60;b+=5)if(timeWords(a,b)===w)return [a,b]};return {t:'mc',k:tK(m),q:`Find the clock: <b>it's ${timeWords(h,m)}</b>.`,oc:'clocks',o:ws.map(w=>{const [a,b]=tm(w);return clockOpt(a,b)}),exp:`${timeWords(h,m)} = <b>${digi(h,m)}</b>.`}},
+ setClock(q){const [h,m]=rndTime(q.lv);return {t:'clk',k:tK(m),h,m,q:`Set the clock: <b>it's ${timeWords(h,m)}</b>.`,exp:`${timeWords(h,m)} = <b>${digi(h,m)}</b>: the long hand points to the ${m?NUMW[m/5]||12:12}${m?'':' (o\'clock)'}.`}},
+ timeW(q){const [h,m]=rndTime(q.lv);return {t:'gap',k:tK(m),q:'Write the time in words.',img:`<div class="digiwrap"><span class="digital">${digi(h,m)}</span></div>`,parts:["It's ",B(timeAnswers(h,m),{w:20,time:1}),'.'],exp:`${digi(h,m)} → <b>it's ${timeWords(h,m)}</b>.`}},
+ takes(q){const [a,n]=pick(ACTS);const st=R(7,17)*60+R(0,11)*5;const fn=st+n;const f=t=>`${pad(Math.floor(t/60))}:${pad(t%60)}`;return {t:'mc',q:`START <span class="digital sm">${f(st)}</span> FINISH <span class="digital sm">${f(fn)}</span><br>It takes ___ minutes to ${a}.`,o:(()=>{const s=new Set([n]);[n+5,n-5,n+10,n*2,n+15,n+20].forEach(x=>{if(s.size<4&&x>0&&x<=45)s.add(x)});return [...s]})().map(x=>numW[x]),exp:`From ${f(st)} to ${f(fn)}: <b>it takes ${numW[n]} minutes</b> to ${a}.`}},
+ takesW(q){const [a,n]=pick(ACTS);const st=R(7,17)*60+R(0,11)*5;const fn=st+n;const f=t=>`${pad(Math.floor(t/60))}:${pad(t%60)}`;return {t:'gap',q:`START <span class="digital sm">${f(st)}</span> FINISH <span class="digital sm">${f(fn)}</span>`,parts:['It takes ',B([numW[n],String(n)],{w:11,ci:1}),` minutes to ${a}.`],exp:`It takes <b>${numW[n]}</b> (${n}) minutes to ${a}.`}},
+ board(q){const rows=genBoard();const r=pick(rows);return {t:'mc',k:'hvuelo',img:boardHTML(rows),q:`What time does the flight to <b>${capF(r.c)}</b> leave?`,o:uniq([timeWords(r.h,r.m),...rows.filter(x=>x!==r).map(x=>timeWords(x.h,x.m))]).slice(0,4).map((w,i)=>`It leaves at ${w}.`),exp:`${pad(r.h)}:${pad(r.m)} → it leaves at <b>${timeWords(r.h,r.m)}</b>.`}},
+ boardCity(q){const rows=genBoard();const r=pick(rows);return {t:'mc',img:boardHTML(rows),q:`Which flight leaves at <b>${timeWords(r.h,r.m)}</b>?`,o:[`The flight to ${r.c}`,...shuffle(rows.filter(x=>x!==r)).slice(0,3).map(x=>`The flight to ${x.c}`)],exp:`${timeWords(r.h,r.m)} = ${pad(r.h)}:${pad(r.m)}: <b>the flight to ${r.c}</b>.`}},
+ boardW(q){const rows=genBoard();const r=pick(rows);return {t:'gap',img:boardHTML(rows),q:`What time does the flight to ${r.c} leave? Write it in words.`,parts:['It leaves at ',B(timeAnswers(r.h,r.m),{w:20,time:1}),'.'],exp:`${pad(r.h)}:${pad(r.m)} → <b>${timeWords(r.h,r.m)}</b>.`}},
+ boardAud(q){const rows=genBoard(4);const r=pick(rows);return {t:'mc',say:`Attention, please. The flight to ${r.c} leaves at ${timeWords(r.h,r.m)}.`,q:'Listen to the airport announcement. Which flight is it and when does it leave?',o:[`${r.c}: ${pad(r.h)}:${pad(r.m)}`,...shuffle(rows.filter(x=>x!==r)).slice(0,2).map(x=>`${x.c}: ${pad(x.h)}:${pad(x.m)}`),`${r.c}: ${pad(r.m===0?r.h:r.h)}:${pad((r.m+30)%60)}`],exp:`«The flight to <b>${r.c}</b> leaves at <b>${timeWords(r.h,r.m)}</b>» (${pad(r.h)}:${pad(r.m)}).`}},
+ world(q){const cs=shuffle(['japan','france','mexico','brazil','india','china','sweden','germany','morocco','russia']).slice(0,3).map(CK);const ts=cs.map(()=>rndTime(3));const i=R(0,2);const [h,m]=ts[i];return {t:'mc',k:tK(m),img:`<div class="flagrow">${cs.map((c,j)=>`<figure>${flagSVG(c.k)}<div style="width:96px;margin:6px auto 0">${clockSVG(...ts[j])}</div></figure>`).join('')}</div>`,q:`What time is it in <b>${cs[i].n}</b>?`,o:timeOpts(h,m,3).map(w=>"It's "+w+'.'),exp:`Look at the clock under the flag of ${cs[i].n}: <b>it's ${timeWords(h,m)}</b>.`}},
+ ordTimes(q){let ts=[];while(ts.length<4){const t=[R(6,11),pick([0,5,10,15,20,25,30,35,40,45,50,55])];if(!ts.some(x=>x[0]===t[0]&&x[1]===t[1]))ts.push(t)}ts.sort((a,b)=>a[0]*60+a[1]-(b[0]*60+b[1]));return {t:'ord',q:'Put the times in order, from the earliest to the latest.',items:ts.map(([h,m])=>`It's ${timeWords(h,m)}.`),exp:ts.map(([h,m])=>`${digi(h,m)} = ${timeWords(h,m)}`).join(' → ')}},
+ timeAud(q){const [h,m]=rndTime(q.lv);const opts=uniq([digi(h,m),digi(h,(m+30)%60),digi(h12(h+1),60-m===60?0:60-m),digi(h12(h-1),m),digi(h,60-m===60?0:60-m)]).slice(0,4);return {t:'mc',k:tK(m),say:`It's ${timeWords(h,m)}.`,q:'Listen. What time is it?',o:opts.map(s=>`<span class="digital sm">${s}</span>`),exp:`«It's ${timeWords(h,m)}» = <b>${digi(h,m)}</b>.`}},
+ timeAudClock(q){const [h,m]=rndTime(q.lv);const tm=w=>{for(let a=1;a<=12;a++)for(let b=0;b<60;b+=5)if(timeWords(a,b)===w)return [a,b]};return {t:'mc',k:tK(m),say:`It's ${timeWords(h,m)}.`,q:'Listen. Find the clock.',oc:'clocks',o:timeOpts(h,m,q.lv).map(w=>{const [a,b]=tm(w);return clockOpt(a,b)}),exp:`«It's ${timeWords(h,m)}» = <b>${digi(h,m)}</b>.`}},
+ timeAudW(q){const [h,m]=rndTime(q.lv);return {t:'gap',k:tK(m),say:`It's ${timeWords(h,m)}.`,q:'Listen and write the time in numbers.',parts:[B([digi(h,m),digi(h,m,{p:1}),digi(h+12,m),digi(h,m).replace(':','.'),digi(h,m,{p:1}).replace(':','.')],{w:6})],exp:`«It's ${timeWords(h,m)}» = <b>${digi(h,m)}</b>.`}},
+ tipMatch(q){const L=[['I want to learn ten new words this week.','Set goals.'],['I can\'t understand the homework.','Ask the teacher for help.'],['My friends are doing the same challenge.','Talk to your friends.'],['I can\'t do it… yet!','Keep trying.'],['I think I\'m not good at this.','Believe in yourself.']];const rows=shuffle(L).slice(0,4);return {t:'match',q:'Match each situation with a tip.',rows:rows.map(([a,b])=>[`<i>«${a}»</i>`,b]),opts:shuffle(L.map(x=>x[1])),exp:rows.map(([a,b])=>`«${a}» → <b>${b}</b>`).join('<br>')}},
+ listenText(q){const L=[
+   {s:"Hi! I'm Hugo. I'm from France. I live in Paris with my sister, Florence. Our school starts at half past eight. Our favourite sport is tennis.",qs:[['Where is Hugo from?','France',['Germany','Sweden','Brazil']],['What time does Hugo\'s school start?','At half past eight',['At eight o\'clock','At nine o\'clock','At half past nine']],['What\'s their favourite sport?','Tennis',['Football','Basketball','Gymnastics']]]},
+   {s:"Hello! My name's Yuki and I'm Japanese. I live in Tokyo. I've got a brother. His name's Kenji. My hobby is drawing and my birthday is on the tenth of May.",qs:[['What nationality is Yuki?','Japanese',['Chinese','Korean','Singaporean']],['What\'s Yuki\'s brother\'s name?','Kenji',['Kai','Ken','Leo']],['What\'s Yuki\'s hobby?','Drawing',['Taking photos','Horse riding','Playing the guitar']]]},
+   {s:"Hi, I'm Sofia. I'm from Mexico. I've got two cats. Their names are Luna and Coco. Every day, it takes twenty minutes to walk to my school.",qs:[['Where is Sofia from?','Mexico',['Morocco','Spain','Peru']],['What are the cats\' names?','Luna and Coco',['Max and Kira','Maxi and Nemo','Buster and Gizmo']],['How long does it take to walk to school?','Twenty minutes',['Ten minutes','Twelve minutes','Thirty minutes']]]},
+   {s:"Hello! I'm Oliver and I'm British. I live in London. My dad is a pilot and my mum is a doctor. Our flat has got a big balcony.",qs:[['What nationality is Oliver?','British',['Irish','American','Swedish']],['What\'s Oliver\'s dad\'s job?','He\'s a pilot.',['He\'s a doctor.','He\'s a photographer.','He\'s a firefighter.']],['What has their flat got?','A big balcony',['A big garden','Apple trees','A wooden door']]]},
+   {s:"Hi! I'm Amira. I'm Moroccan. The flag of Morocco is red with a green star. I get up at seven o'clock and I have breakfast at quarter past seven.",qs:[['What colour is the flag of Morocco?','Red with a green star',['Green with a red star','Red and white','Green, white and red']],['What time does Amira get up?','At seven o\'clock',['At quarter past seven','At half past seven','At quarter to seven']]]}
+  ];const T=pick(L);const [qq,a,w]=pick(T.qs);return {t:'mc',say:T.s,q:`Listen. ${qq}`,o:[a,...w],exp:`«${T.s}»`}}
+});
+
+/* =========================================================
+   PUERTAS DE EMBARQUE (ZONAS)
+   ========================================================= */
+const ZONES=[
+ {id:'cty',name:'Gate 1 · Countries and flags',es:'Países y banderas',topic:'Countries, flags and colours, spelling and capital cities',tname:'Mini globe'},
+ {id:'nat',name:'Gate 2 · Nationalities',es:'Nacionalidades',topic:'Nationalities, country adjectives and capital letters',tname:'Friendship bracelet'},
+ {id:'pos',name:'Gate 3 · Possessive adjectives',es:'Adjetivos posesivos',topic:'my, your, his, her, our, their',tname:'Family photo album'},
+ {id:'time',name:'Gate 4 · What time is it?',es:'La hora',topic:"o'clock, half past, quarter, past and to · How long does it take?",tname:'Golden pocket watch'},
+ {id:'read',name:'Gate 5 · Stories from around the world',es:'Lecturas y Life Skills',topic:'Daisy, the Festival of Colour, Singapore, an e-mail and Don\'t give up!',tname:'Holi colour pot'},
+ {id:'boss',name:'The Final Flight',es:'El vuelo final',topic:'Challenges from all the gates. Only 3 lives!',tname:'Pilot wings'}
+];
+const BIO={
+ cty:['There are 193 member states in the United Nations. How many countries can you say in English?','En las Naciones Unidas hay 193 Estados miembros. ¿Cuántos países sabes decir en inglés?'],
+ nat:['A Swedish friend, a Japanese friend, a Mexican friend… Your bracelet has got friends from all over the world. And remember: nationalities always start with a capital letter!','Una amiga sueca, un amigo japonés, una amiga mexicana… ¡Y recuerda: las nacionalidades siempre empiezan con mayúscula!'],
+ pos:['This is our album: my photos, your photos, his photos, her photos… and their photos too!','Este es nuestro álbum: mis fotos, tus fotos, sus fotos… ¡y las de ellos también!'],
+ time:['When it\'s twelve o\'clock in Madrid, it\'s eight o\'clock in the evening in Tokyo (in winter). The world has got lots of time zones!','Cuando son las doce en Madrid, en Tokio son las ocho de la tarde (en invierno; en verano la diferencia es de siete horas, porque Japón no cambia la hora).'],
+ read:['Holi is the festival of colour. In India, people celebrate it in spring: they throw coloured powder, sing, dance and play drums. Happy Holi!','Holi es la fiesta de los colores. En la India se celebra en primavera.'],
+ boss:['Congratulations, {N}! You can fly around the world in English. Fasten your seat belt for the next adventure!','¡Enhorabuena, {N}! Ya puedes dar la vuelta al mundo en inglés.']
+};
+const SRC={cty:'Fuente: Naciones Unidas, «Member States» (un.org).'};
+const RANKS=[[0,'Passenger'],[300,'Junior traveller'],[800,'World explorer'],[1500,'Co-pilot'],[2400,'Captain of the skies']];
+
+/* =========================================================
+   ESTADO (se guarda solo en este navegador)
+   ========================================================= */
+const KEY='ingles-recurso-01-v1';
+const ZID=ZONES.map(z=>z.id);
+const QZ=ZID.filter(k=>k!=='boss');
+const ROUND=8,BOSSN=10,PASS=5;
+const DEF={name:'',gen:'',coins:0,stars:Object.fromEntries(ZID.map(k=>[k,0])),found:{},seen:Object.fromEntries(QZ.map(k=>[k,[]])),sound:true,modes:{aud:true,wri:true}};
+const clone=o=>JSON.parse(JSON.stringify(o));
+let S=(()=>{try{const v=JSON.parse(localStorage.getItem(KEY));if(!v)return clone(DEF);return {...clone(DEF),...v,stars:{...DEF.stars,...(v.stars||{})},found:{...(v.found||{})},seen:{...clone(DEF.seen),...(v.seen||{})},modes:{...DEF.modes,...(v.modes||{})}}}catch(e){return clone(DEF)}})();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let G=null;
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NM=()=>esc(S.name||'');
+const g=(a,o)=>S.gen==='o'?o:a;
+const zone=id=>ZONES.find(z=>z.id===id);
+const RM=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function personal(s){return String(s).replace(/\{N\}/g,NM()).replace(/\{([^{}|]*)\|([^{}|]*)\}/g,(m,a,b)=>g(a,b))}
+const rank=()=>{let r=RANKS[0][1];RANKS.forEach(([n,t])=>{if(S.coins>=n)r=t});return r};
+const allDone=()=>QZ.every(k=>S.stars[k]>0);
+const mList=q=>!q.m||q.m==='v'?[]:[].concat(q.m);
+const modeOk=q=>mList(q).every(m=>!!S.modes[m]);
+const elig=id=>BANK[id].filter(modeOk);
+const unseen=id=>elig(id).filter(q=>!S.seen[id].includes(q.id)).length;
+const MODEN={aud:'listening',wri:'writing'};
+const modesTxt=()=>['look and think'].concat(['aud','wri'].filter(k=>S.modes[k]).map(k=>MODEN[k])).join(', ');
+const trBtn=id=>`<button class="trbtn" type="button" data-tr="${id}" aria-expanded="false">¿Me lo traduces?</button>`;
+function wireTr(root){(root||document).querySelectorAll('[data-tr]').forEach(b=>b.onclick=()=>{const el=document.getElementById(b.dataset.tr);if(!el)return;el.hidden=!el.hidden;b.setAttribute('aria-expanded',String(!el.hidden));b.textContent=el.hidden?'¿Me lo traduces?':'Ocultar traducción'})}
+
+/* =========================================================
+   CABECERA
+   ========================================================= */
+function header(){
+  $('#brand').innerHTML=`<span class="bi">${ART.brandIco()}</span><span>Pawprint Air</span>`;
+  $('#coins').textContent=S.coins;$('#coinIco').innerHTML=ART.coin();
+  $('#soundBtn').innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#3b8fd9" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/>${S.sound?`<path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>`:'<path d="M16 9l5 6M21 9l-5 6" stroke="#d93d5e" stroke-width="2" stroke-linecap="round"/>'}</svg>`;$('#soundBtn').setAttribute('aria-pressed',S.sound);$('#soundBtn').title=S.sound?'Efectos de sonido activados':'Efectos de sonido desactivados';
+  const inGame=!!(S.name&&S.gen);$('#mapBtn').hidden=!inGame;$('#bookBtn').hidden=!inGame;$('#atlasBtn').hidden=!inGame;
+}
+function bump(){const p=$('#coins').parentElement;p.classList.remove('bump');void p.offsetWidth;p.classList.add('bump')}
+
+/* =========================================================
+   TIPOS DE RETOS (se eligen al escribir el nombre y se pueden cambiar en el mapa)
+   ========================================================= */
+function modesFieldset(){
+  return `<fieldset class="modes"><legend>Choose your challenges <span class="note">· ¿Qué retos quieres?</span></legend>
+   <label class="mode on"><input type="checkbox" checked disabled><span><b>Look and think</b><small>Banderas, relojes, frases para completar eligiendo… (siempre incluidos)</small></span></label>
+   <label class="mode"><input type="checkbox" name="maud" ${S.modes.aud?'checked':''}><span><b>Listening</b><small>El navegador lee en inglés: horas, deletreos, frases y presentaciones. Necesitas altavoces o auriculares.</small></span></label>
+   <label class="mode"><input type="checkbox" name="mwri" ${S.modes.wri?'checked':''}><span><b>Writing</b><small>Escribe palabras y frases en inglés con el teclado. ¡Cuidado con las mayúsculas de países y nacionalidades!</small></span></label>
+  </fieldset>`;
+}
+function readModes(root){const c=n=>!!root.querySelector(`input[name="${n}"]`).checked;S.modes={aud:c('maud'),wri:c('mwri')}}
+function modesDialog(){
+  showOv(`<form id="modesForm">${modesFieldset()}<div class="center"><button class="btn ghost" type="button" id="mCancel">Cancel</button><button class="btn" type="submit">Save</button></div></form>`,true);
+  $('#mCancel').onclick=hideOv;
+  $('#modesForm').onsubmit=e=>{e.preventDefault();readModes($('#modesForm'));save();hideOv();map();toast('Challenges: '+modesTxt()+'.')};
+}
+
+/* =========================================================
+   BIENVENIDA
+   ========================================================= */
+function welcome(){
+  G=null;header();
+  $('#app').innerHTML=`<section class="welcome">
+   <div class="w-scene">${sceneSVG()}</div>
+   <h1>Pawprint Air: Around the World</h1>
+   <p class="lead">Welcome on board! Maple, the cabin crew bunny, is your guide. Fly through five gates with countries, flags, nationalities, possessives, clocks and stories. Then, take the Final Flight!</p>
+   <p class="note">¡Bienvenida o bienvenido a bordo! Maple, la conejita auxiliar de vuelo, te guiará por cinco puertas de embarque. Al final te espera el vuelo final.</p>
+   <form class="namebox" id="nameForm" autocomplete="off">
+     <label for="nameIn">What's your name? <span class="note">· ¿Cómo te llamas?</span></label>
+     <div class="nrow"><input id="nameIn" maxlength="20" value="${esc(S.name)}" placeholder="Write your name" required></div>
+     <fieldset class="gen"><legend>En el avión te llamaremos…</legend>
+       <div class="gen-row">
+         <label><input type="radio" name="gen" value="a" ${S.gen==='a'?'checked':''}><span>Aviadora</span></label>
+         <label><input type="radio" name="gen" value="o" ${S.gen==='o'?'checked':''}><span>Aviador</span></label>
+       </div></fieldset>
+     ${modesFieldset()}
+     <div class="center"><button class="btn" type="submit">Let's fly!</button></div>
+     <p class="note" id="nameErr" role="alert"></p>
+   </form>
+   <p class="note">Tu progreso se guarda solo en este navegador y en este dispositivo.</p>
+  </section>`;
+  const f=$('#nameForm');if(!matchMedia('(pointer:coarse)').matches)setTimeout(()=>$('#nameIn').focus(),50);
+  f.onsubmit=e=>{e.preventDefault();const v=$('#nameIn').value.trim().replace(/\s+/g,' ');if(!v){$('#nameErr').textContent='Escribe tu nombre para empezar.';$('#nameIn').focus();return}
+    const r=f.querySelector('input[name="gen"]:checked');if(!r){$('#nameErr').textContent='Elige «Aviadora» o «Aviador».';return}
+    readModes(f);const isNew=!S.name;S.name=v.charAt(0).toUpperCase()+v.slice(1);S.gen=r.value;save();getAC();sfx.ding();header();map(isNew)};
+}
+
+/* =========================================================
+   MAPA DE LAS PUERTAS DE EMBARQUE
+   ========================================================= */
+function map(first){
+  G=null;try{TTS.ok&&speechSynthesis.cancel()}catch(e){}header();$('#mapBtn').hidden=true;
+  const total=ZID.reduce((a,k)=>a+S.stars[k],0);const open=allDone();
+  const nextZ=ZONES.find(z=>z.id!=='boss'&&!S.stars[z.id]);
+  const [en,es]=first?[`Hello, ${NM()}! I'm <b>Maple</b>, your cabin crew. At every gate there are <b>8 challenges</b>. With <b>5 correct answers</b> you get a souvenir; with 7, three stars. Need help? Open the <b>Travel guide</b>. The challenges don't repeat until you see them all!`,`¡Hola, ${NM()}! Soy Maple, tu auxiliar de vuelo. En cada puerta hay 8 retos. Con 5 aciertos consigues un recuerdo para tu maleta; con 7, tres estrellas. Si te atascas, abre la «Travel guide» (guía de viaje). Los retos no se repiten hasta que los hayas visto todos.`]
+   :S.stars.boss?[`Well done, ${NM()}! You've finished the Final Flight. Go back to any gate for three stars: there are always new challenges.`,`¡Muy bien! Has terminado el vuelo final. Puedes volver a cualquier puerta a por las tres estrellas: siempre hay retos nuevos.`]
+   :open?[`You've got the five souvenirs! Now you can take <b>the Final Flight</b>: challenges from all the gates and only <b>3 lives</b>.`,`¡Tienes los cinco recuerdos! Ya puedes hacer el vuelo final: retos de todas las puertas y solo 3 vidas.`]
+   :[`Rank: <b>${rank()}</b>. Stars: ${total} of ${ZID.length*3}. ${nextZ?'Let\'s go to <b>'+nextZ.name+'</b>.':''}`,`Rango: ${rank()}. Estrellas: ${total} de ${ZID.length*3}. ${nextZ?'Te propongo: '+nextZ.es+'.':''}`];
+  $('#app').innerHTML=`<section>
+   <div class="maphead"><div><h1>${first?'Welcome on board!':NM()+', choose a gate'}</h1></div>
+     <button class="linkb" id="chgName" type="button">¿No eres ${NM()}? Cambiar nombre</button></div>
+   <div class="bench"><div class="speech">${en}<br>${trBtn('mapEs')}<span class="es" id="mapEs" hidden>${es}</span></div><div class="bench-art">${ART.maple()}</div></div>
+   <p class="modeline">Challenges: <b>${modesTxt()}</b>. <button class="linkb" id="modesBtn" type="button">Cambiar</button>${S.modes.aud?' · <button class="linkb" id="ttsTest" type="button">Probar la voz</button>':''}</p>
+   <div class="slides">${ZONES.map((z,i)=>{const lock=z.id==='boss'&&!open;const st=S.stars[z.id];
+     return `<article class="slide ${lock?'locked':''} ${z.id==='boss'?'boss':''}">
+      <div class="lens">${zoneSVG(z.id)}${lock?`<span class="lk">${ART.lock()}</span>`:''}</div>
+      <div class="s-body"><span class="s-num">${z.id==='boss'?'Last flight':z.es}</span><h3>${z.name}</h3><p>${z.topic}</p>
+       <div class="s-foot"><span class="stars" aria-label="${st} de 3 estrellas">${[0,1,2].map(k=>ART.star(k<st)).join('')}</span>
+       ${z.id==='boss'?'':`<span class="left">${unseen(z.id)} new</span>`}
+       <button class="btn sm" type="button" data-z="${z.id}" ${lock?'aria-disabled="true"':''}>${lock?'Locked':st?'Fly again':'Fly'}</button></div></div></article>`}).join('')}</div>
+   <div class="repbar"><button class="btn ghost" id="repBtn" type="button">Informe para tu familia o tu profe</button></div>
+  </section>`;
+  wireTr($('#app'));
+  $$('[data-z]').forEach(b=>b.onclick=()=>{const id=b.dataset.z;if(id==='boss'&&!open){toast('The Final Flight opens when you have the five souvenirs. (Se abre con los cinco recuerdos.)');return}sfx.tap();start(id)});
+  $('#chgName').onclick=()=>welcome();
+  $('#modesBtn').onclick=modesDialog;
+  const tt=$('#ttsTest');if(tt)tt.onclick=()=>{if(!speak(`Hello, ${S.name}! Welcome to Pawprint Air.`))toast('Este navegador no puede leer en voz alta. Los retos de escuchar mostrarán el texto.')};
+  $('#repBtn').onclick=()=>{gcRep('abierto');repOpen()};
+}
+
+/* =========================================================
+   RONDAS
+   ========================================================= */
+function takeFrom(id,n,allowReset){
+  const el=elig(id);const fresh=q=>!S.seen[id].includes(q.id);
+  const freshN=el.filter(fresh).length;let out=[];
+  const take=(cands,k)=>{cands=shuffle(cands.filter(q=>!out.includes(q)));const t=cands.filter(fresh).concat(cands.filter(q=>!fresh(q))).slice(0,Math.max(0,k));out=out.concat(t)};
+  ['aud','wri'].forEach(m=>{if(S.modes[m]){const c=el.filter(q=>mList(q).includes(m));if(c.length)take(c,Math.min(n>=8?2:1,c.length))}});
+  take(el,n-out.length);
+  if(freshN<n&&allowReset){S.seen[id]=[];save();G&&(G.reshuffled=true)}
+  return shuffle(out).map(q=>({...q,zone:id}));
+}
+function spread(qs){
+  const out=[];let rest=qs.slice();
+  const ty=q=>q.g||q.t;
+  while(rest.length){const last=out.length?ty(out[out.length-1]):null;let i=rest.findIndex(q=>ty(q)!==last);if(i<0)i=0;out.push(rest.splice(i,1)[0])}
+  return out;
+}
+function prep(q){
+  if(q.t==='gen'){const tpl=q.q;const gq=GEN[q.g](q);q={...q,...gq,tpl};if(!gq.q)q.q=tpl}
+  q={...q};
+  if(q.t==='mc'){q._o=shuffle(q.o.map((t,i)=>({t,ok:i===0})))}
+  if(q.t==='multi'){q._o=shuffle(q.o.map(([t,ok])=>({t,ok:!!ok})))}
+  if(q.t==='cls'){q._it=shuffle(q.items)}
+  if(q.t==='ord'){let s,guard=0;do{s=shuffle(q.items)}while(guard++<30&&s.every((x,i)=>x===q.items[i]));q._src=s;q._dst=[]}
+  if(q.t==='clk'){q._h=12;q._m=0;if(q.h%12===0&&q.m===0)q._h=6}
+  if(q.t==='paint'){q._c=[null,null,null];q._sel=null}
+  return q;
+}
+function start(id){
+  G={id,z:zone(id),i:0,correct:0,streak:0,best:0,gained:0,res:[],hearts:id==='boss'?3:0,done:false};
+  let qs;
+  if(id==='boss'){const zs=shuffle(QZ).concat(shuffle(QZ)).slice(0,BOSSN);const cnt={};zs.forEach(z=>cnt[z]=(cnt[z]||0)+1);qs=[];Object.keys(cnt).forEach(z=>qs=qs.concat(takeFrom(z,cnt[z],false).map(q=>({...q,zone:z}))));qs=spread(shuffle(qs).slice(0,BOSSN))}
+  else qs=spread(takeFrom(id,ROUND,true));
+  G.qs=qs.map(prep);
+  if(G.reshuffled)setTimeout(()=>toast('You\'ve seen all the challenges at this gate! Maple has shuffled them again.'),500);
+  $('#mapBtn').hidden=false;showQ();
+}
+function progressBar(){return `<div class="prog" aria-label="Progreso: reto ${G.i+1} de ${G.qs.length}">${G.qs.map((_,k)=>`<span class="pp ${G.res[k]===true?'ok':G.res[k]===false?'ko':k===G.i?'cur':''}"></span>`).join('')}</div>`}
+const TAGS={mc:['Choose the answer','Elige la respuesta correcta.'],multi:['Mark all the correct answers','Marca todas las respuestas correctas.'],cls:['Classify','Clasifica cada tarjeta.'],ord:['Put in order','Toca las tarjetas en el orden correcto.'],gap:['Complete','Completa los huecos.'],match:['Match','Une cada elemento con su pareja.'],clk:['Set the clock','Pon el reloj en la hora indicada.'],paint:['Paint the flag','Pinta la bandera.']};
+const tagOf=q=>q.say?'Listen':q.t==='gap'&&q.parts.some(p=>p&&p.a&&!p.opt)?'Write':TAGS[q.t][0];
+function showQ(){
+  const q=G.qs[G.i];
+  const z=G.z;const zz=zone(q.zone);G.done=false;G.hint=false;
+  $('#app').innerHTML=`<section class="play">
+   <div class="playhead"><div class="ph-l"><span class="ph-ico">${zoneSVG(z.id)}</span><div><h1>${z.name}</h1><p>Challenge ${G.i+1} of ${G.qs.length}${G.streak>=2?`<span class="streak">Streak: ${G.streak}</span>`:''}</p></div></div>
+    ${G.id==='boss'?`<div class="hearts" aria-label="${G.hearts} vidas">${[0,1,2].map(k=>ART.heart(k<G.hearts)).join('')}</div>`:''}</div>
+   ${progressBar()}
+   <article class="qcard" id="qcard">
+    <div class="qkrow"><span class="qk">${G.id==='boss'?esc(zz.es)+' · ':''}${tagOf(q)}</span>${trBtn('qEs')}</div>
+    <p class="es" id="qEs" hidden>${q.es||TAGS[q.t][1]}</p>
+    ${body(q)}
+    <div class="hintbox" id="hintbox" hidden></div>
+    <div class="fb" id="fb" role="status" aria-live="polite"></div>
+    <div class="acts"><button class="btn ghost" id="hintBtn" type="button">Hint</button><button class="btn" id="checkBtn" type="button">Check</button></div>
+   </article></section>`;
+  wireTr($('#qcard'));wire(q);
+  $('#hintBtn').onclick=()=>{const h=$('#hintbox');h.hidden=false;G.hint=true;h.innerHTML=`<b>Maple's hint:</b> ${q.hint||defHint(q)} <span class="note">(Con pista, este reto vale 5 millas.)</span>`;$('#hintBtn').disabled=true};
+  $('#checkBtn').onclick=check;
+}
+function defHint(q){
+  if(q.say&&!q._heard)return 'Press «Listen» first. You can listen again, or press «Slower». (Pulsa «Listen»; puedes repetir o escucharlo más despacio.)';
+  if(q.t==='clk')return 'The short hand shows the hour; the long hand shows the minutes. «Past»: the long hand is on the right. «To»: it\'s on the left. (La aguja corta marca la hora; la larga, los minutos.)';
+  if(q.t==='paint')return 'Choose a colour and then tap a stripe. '+(q.hint||'');
+  if(q.t==='gap'&&q.parts.some(p=>p&&p.cap))return 'Countries and nationalities start with a CAPITAL letter. (Países y nacionalidades, con mayúscula.) '+(KES[q.k]||'');
+  if(q.t==='ord'&&q.lay==='letters')return 'Look at the flag. Which country is it? (Mira la bandera: ¿qué país es?)';
+  if(q.k&&KES[q.k])return KES[q.k];
+  return 'Look at the Travel guide (botón «Travel guide», arriba).';
+}
+
+/* ---------- cuerpo de cada tipo de reto ---------- */
+function optList(q,multi){return `<div class="opts ${multi?'multi':''} ${q.oc||''}" role="${multi?'group':'radiogroup'}">${q._o.map((o,j)=>`<button type="button" class="opt" role="${multi?'checkbox':'radio'}" aria-checked="false" data-j="${j}"${q.oc==='flags'?` aria-label="Option ${j+1}"`:''}><span class="bx" aria-hidden="true"></span><span class="ot">${personal(o.t)}</span></button>`).join('')}</div>`}
+function listenBox(q){
+  if(!TTS.ok)return `<div class="transcript"><b>Read:</b> ${esc(q.say)}</div><p class="speechnote">Este navegador no puede leer en voz alta: lee el texto (sin penalización).</p>`;
+  return `<div class="center playrow"><button class="btn play" id="playBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg> Listen</button><button class="btn ghost" id="slowBtn" type="button">Slower</button></div><p class="speechnote" id="ttsNote"></p>`;
+}
+function gapHTML(q){let n=0;return q.parts.map(p=>{if(typeof p==='string')return p;const i=n++;
+  if(p.opt)return `<select class="gapin" data-b="${i}" aria-label="Hueco ${i+1}"><option value="">…</option>${p.opt.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select><span class="gapsol" data-s="${i}"></span>`;
+  return `<input class="gapin" data-b="${i}" aria-label="Hueco ${i+1}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:${p.full?'100%':Math.max(5,p.w||8)+1+'ch'}"><span class="gapsol" data-s="${i}"></span>`}).join('')}
+function body(q){
+  const img=(q.txt?txt(q.txt):'')+(q.img||'');
+  const lis=q.say?listenBox(q):'';
+  if(q.t==='mc')return `${img}${lis}<div class="qq">${personal(q.q)}</div>${optList(q,false)}`;
+  if(q.t==='multi')return `${img}${lis}<div class="qq">${personal(q.q)}</div>${optList(q,true)}`;
+  if(q.t==='gap')return `${img}${lis}<div class="qq">${personal(q.q)}</div><div class="gapline">${gapHTML(q)}</div>`;
+  if(q.t==='match')return `${img}<div class="qq">${personal(q.q)}</div><div class="matchw">${q.rows.map(([a],r)=>`<div class="mrow" data-r="${r}"><span class="it">${a}</span><select aria-label="Pareja ${r+1}"><option value="">Choose…</option>${q.opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select><span class="sol"></span></div>`).join('')}</div>`;
+  if(q.t==='cls')return `${img}<div class="qq">${personal(q.q)}</div><div class="cls">${q._it.map(([t],r)=>`<div class="crow" data-r="${r}"><span class="it">${t}</span><span class="bins" role="radiogroup" aria-label="${esc(t)}">${q.b.map((b,k)=>`<button type="button" class="bin" aria-pressed="false" data-k="${k}">${b}</button>`).join('')}</span><span class="sol"></span></div>`).join('')}</div>`;
+  if(q.t==='ord')return `${img}<div class="qq">${personal(q.q)}</div><div class="ordw ${q.lay||''}"><div><p class="ord-lab">Cards (tap in order):</p><div class="ord-src" id="ordSrc"></div></div><div><p class="ord-lab">Your answer:</p><div class="ord-dst" id="ordDst"></div></div></div>`;
+  if(q.t==='clk')return `<div class="qq">${personal(q.q)}</div><div class="clkw"><div class="clockbig" id="clkFace"></div><div class="clkbtns"><span class="lab">Hour (hora)</span><button class="btn ghost sm" type="button" data-ck="-60" aria-label="Una hora menos">− 1 h</button><button class="btn ghost sm" type="button" data-ck="60" aria-label="Una hora más">+ 1 h</button><span class="lab">Minutes (minutos)</span><button class="btn ghost sm" type="button" data-ck="-5" aria-label="Cinco minutos menos">− 5 min</button><button class="btn ghost sm" type="button" data-ck="5" aria-label="Cinco minutos más">+ 5 min</button></div></div>`;
+  if(q.t==='paint')return `<div class="qq">${personal(q.q)}</div><div class="paintw"><div class="paintflag" id="paintFlag"></div><div class="palette" role="radiogroup" aria-label="Colours">${Object.keys(COL).map(k=>`<button type="button" class="sw" data-c="${k}" aria-pressed="false"><i style="background:${COL[k]}"></i>${k}</button>`).join('')}</div></div>`;
+  return '';
+}
+function wire(q){
+  $$('#qcard .opts').forEach(gp=>{const multi=gp.classList.contains('multi');gp.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(G.done)return;
+    if(multi)b.setAttribute('aria-checked',b.getAttribute('aria-checked')==='true'?'false':'true');
+    else{gp.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-checked','false'));b.setAttribute('aria-checked','true')}sfx.tap()})});
+  $$('#qcard .crow').forEach(row=>row.querySelectorAll('.bin').forEach(b=>b.onclick=()=>{if(G.done)return;row.querySelectorAll('.bin').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');sfx.tap()}));
+  if(q.say){
+    if(!TTS.ok)q._heard=true;
+    const pb=$('#playBtn'),sb=$('#slowBtn');
+    const go=slow=>{q._heard=true;const ok=speak(q.say,slow||q.slow);const n=$('#ttsNote');if(n&&!ok)n.textContent='No se ha podido usar la voz. Texto: '+q.say;else if(n&&!ttsVoice())n.textContent='Si no oyes nada, sube el volumen. Si tu navegador no tiene voz en inglés, puede sonar con acento.'};
+    if(pb)pb.onclick=()=>go(false);if(sb)sb.onclick=()=>go(true);
+  }
+  if(q.t==='gap'){const ins=$$('#qcard input.gapin');if(ins.length&&!matchMedia('(pointer:coarse)').matches&&!q.say)setTimeout(()=>ins[0].focus({preventScroll:true}),60);
+    ins.forEach((el,i)=>el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(G.done)return;if(i<ins.length-1)ins[i+1].focus();else check()}}))}
+  if(q.t==='ord')renderOrd(q);
+  if(q.t==='clk'){renderClk(q);$$('[data-ck]').forEach(b=>b.onclick=()=>{if(G.done)return;let t=(q._h%12)*60+q._m+(+b.dataset.ck);t=((t%720)+720)%720;q._h=Math.floor(t/60)||12;q._m=t%60;renderClk(q);sfx.tap()})}
+  if(q.t==='paint'){renderPaint(q);$$('.sw').forEach(b=>b.onclick=()=>{if(G.done)return;q._sel=b.dataset.c;$$('.sw').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));sfx.tap()})}
+}
+function renderClk(q,col){$('#clkFace').innerHTML=clockSVG(q._h,q._m,col?{rim:col}:{});$('#clkFace').setAttribute('aria-label',`Reloj: ${digi(q._h,q._m)}`)}
+function renderPaint(q){
+  const r=(i)=>q.dir==='v'?`x="${i*20}" y="0" width="20" height="40"`:`x="0" y="${(i*40/3).toFixed(2)}" width="60" height="${(40/3+.05).toFixed(2)}"`;
+  $('#paintFlag').innerHTML=sv([0,1,2].map(i=>`<rect class="stripe" data-i="${i}" ${r(i)} fill="${q._c[i]?COL[q._c[i]]:'#eceaf3'}" stroke="${INK}" stroke-width=".4" tabindex="0" role="button" aria-label="Stripe ${i+1}${q._c[i]?': '+q._c[i]:''}"/>`).join('')+(q._c.some(x=>!x)?`<text x="30" y="22.5" text-anchor="middle" font-size="4" font-family="Nunito,Arial,sans-serif" font-weight="800" fill="#8a84a6">${q._sel?'Tap a stripe':'Choose a colour'}</text>`:''),'0 0 60 40').replace('aria-hidden="true" focusable="false"','role="group" aria-label="Flag"');
+  $$('#paintFlag .stripe').forEach(s=>{const f=()=>{if(G.done)return;if(!q._sel){toast('First choose a colour. (Primero elige un color.)');return}q._c[+s.dataset.i]=q._sel;sfx.tap();renderPaint(q);const n=$(`#paintFlag .stripe[data-i="${s.dataset.i}"]`);if(n)n.focus({preventScroll:true})};s.onclick=f;s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+}
+function renderOrd(q){
+  const src=$('#ordSrc'),dst=$('#ordDst');
+  src.innerHTML=q._src.length?q._src.map((t,i)=>`<button type="button" class="chip" data-i="${i}">${t}</button>`).join(''):'<span class="ord-empty">All done!</span>';
+  dst.innerHTML=q._dst.length?q._dst.map((t,i)=>`<button type="button" class="chip" data-i="${i}" aria-label="Posición ${i+1}: ${esc(t)}. Toca para quitarla."><span class="n">${i+1}</span><span>${t}</span></button>`).join(''):'<span class="ord-empty">Tap the cards above in the correct order.</span>';
+  src.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(G.done)return;const i=+b.dataset.i;q._dst.push(q._src.splice(i,1)[0]);sfx.tap();renderOrd(q);const f=$('#ordSrc .chip');if(f)f.focus({preventScroll:true})});
+  dst.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(G.done)return;const i=+b.dataset.i;q._src.push(q._dst.splice(i,1)[0]);sfx.tap();renderOrd(q)});
+}
+
+/* ---------- comprobar ---------- */
+const normA=s=>String(s).replace(/[’‘`´]/g,"'").replace(/[‐-―-]/g,' ').replace(/\s+/g,' ').trim().replace(/[.!?,;:]+$/,'').trim();
+function judge(p,val){
+  const v=normA(val);const lv=v.toLowerCase();
+  const hit=p.a.find(a=>normA(a).toLowerCase()===lv);
+  if(!hit)return {ok:false};
+  const h=normA(hit);
+  if(p.cs&&v!==h)return {ok:false,cap:true};
+  if(p.cap){for(let i=0;i<h.length;i++){if(h[i]!==h[i].toLowerCase()&&v[i]===v[i].toLowerCase())return {ok:false,cap:true}}}
+  return {ok:true};
+}
+function check(){
+  if(G.done)return;const q=G.qs[G.i];const fb=$('#fb');let ok=false;let capNote=false;
+  const warn=t=>{fb.className='fb warn';fb.innerHTML=`<div><p class="fbt">Wait…</p><div class="exp">${t}</div></div>`};
+  if(q.say&&!q._heard&&!q._warned){q._warned=true;return warn('First press «Listen». (Primero pulsa «Listen».)')}
+  if(q.t==='mc'||q.t==='multi'){
+    const bs=$$('#qcard .opt');const sel=bs.map(b=>b.getAttribute('aria-checked')==='true');
+    if(!sel.some(Boolean))return warn(q.t==='multi'?'Mark at least one answer. (Marca al menos una.)':'Choose an answer. (Elige una respuesta.)');
+    ok=q._o.every((o,j)=>o.ok===sel[j]);
+    bs.forEach((b,j)=>{b.disabled=true;if(q._o[j].ok)b.classList.add(sel[j]?'right':'missed');else if(sel[j])b.classList.add('wrong')});
+  }
+  if(q.t==='gap'){
+    const els=$$('#qcard .gapin');const blanks=q.parts.filter(p=>typeof p!=='string');
+    if(els.some(e=>!e.value.trim()))return warn('Complete all the gaps. (Completa todos los huecos.)');
+    ok=true;
+    els.forEach((el,i)=>{const p=blanks[i];let r;if(p.opt)r={ok:el.value===p.a[0]};else r=judge(p,el.value);
+      el.disabled=true;el.classList.add(r.ok?'right':'wrong');if(!r.ok){ok=false;if(r.cap)capNote=true;
+      const s=$(`#qcard .gapsol[data-s="${i}"]`);if(s)s.innerHTML=(r.cap?'Capital letter! → ':'→ ')+'<b>'+esc(p.a[0])+'</b>'}});
+  }
+  if(q.t==='match'){
+    const rows=$$('#qcard .mrow');const ans=rows.map(r=>r.querySelector('select').value);
+    if(ans.some(a=>!a))return warn('Match all the items. (Empareja todos.)');
+    ok=true;rows.forEach((r,i)=>{const good=q.rows[i][1];const o=ans[i]===good;if(!o)ok=false;r.classList.add(o?'right':'wrong');r.querySelector('select').disabled=true;if(!o)r.querySelector('.sol').innerHTML=`It's: <b>${esc(good)}</b>`});
+  }
+  if(q.t==='cls'){
+    const rows=$$('#qcard .crow');const ans=rows.map(r=>{const p=r.querySelector('.bin[aria-pressed="true"]');return p?+p.dataset.k:-1});
+    if(ans.some(a=>a<0))return warn('Classify all the cards. (Clasifica todas las tarjetas.)');
+    ok=true;rows.forEach((r,i)=>{const good=q._it[i][1];const o=ans[i]===good;if(!o)ok=false;r.classList.add(o?'right':'wrong');r.querySelectorAll('.bin').forEach(b=>b.disabled=true);if(!o)r.querySelector('.sol').innerHTML=`It's: <b>${q.b[good]}</b>`});
+  }
+  if(q.t==='ord'){
+    if(q._src.length)return warn('Use all the cards before you check. (Coloca todas las tarjetas.)');
+    ok=q._dst.every((t,i)=>t===q.items[i]);
+    $$('#ordDst .chip').forEach((b,i)=>{b.disabled=true;b.classList.add(q._dst[i]===q.items[i]?'right':'wrong')});
+    if(!ok)$('#ordDst').insertAdjacentHTML('afterend',`<p class="note" style="margin-top:6px"><b>Correct order:</b> ${q.lay==='letters'?q.items.join(''):q.lay==='words'?q.items.join(' ').replace(' ?','?'):q.items.map((t,i)=>(i+1)+'. '+t).join(' · ')}</p>`);
+  }
+  if(q.t==='clk'){
+    ok=(q._h%12)===(q.h%12)&&q._m===q.m;$$('[data-ck]').forEach(b=>b.disabled=true);
+    renderClk(q,ok?'#1f9e6c':'#d93d5e');
+    if(!ok)$('#clkFace').insertAdjacentHTML('afterend',`<div style="width:120px"><p class="note"><b>Correct:</b></p>${clockSVG(q.h,q.m)}</div>`);
+  }
+  if(q.t==='paint'){
+    if(q._c.some(x=>!x))return warn('Paint the three stripes. (Pinta las tres franjas.)');
+    ok=q._c.every((c,i)=>c===q.cols[i]);$$('.sw').forEach(b=>b.disabled=true);G.done=true;renderPaint(q);G.done=false;
+    if(!ok)$('#paintFlag').insertAdjacentHTML('afterend',`<div style="width:120px"><p class="note"><b>Correct:</b></p>${flagSVG(q.fk)}</div>`);
+  }
+  G.done=true;G.res[G.i]=ok;
+  repLog(G.id,q.zone,K[q.k]||null,q.id,ok);
+  if(q.zone&&S.seen[q.zone]&&!S.seen[q.zone].includes(q.id))S.seen[q.zone].push(q.id);
+  if(ok){G.correct++;G.streak++;G.best=Math.max(G.best,G.streak);const gg=(G.hint?5:10)+(G.streak>=3?5:0);S.coins+=gg;G.gained+=gg;bump();sfx.ok()}
+  else{G.streak=0;if(G.id==='boss')G.hearts--;sfx.bad()}
+  save();header();$('#mapBtn').hidden=false;
+  const praise=['Well done!','Excellent!','Great job!','Fantastic!','That\'s right!','Perfect landing!','You\'re a star!','Maple is clapping her paws!'];
+  const oops=['Nearly! Look:','Oops! Read this:','Not this time. Look:'];
+  const es=q.expEs||KES[q.k]||'';
+  fb.className='fb '+(ok?'good':'bad');
+  fb.innerHTML=`<span class="pip">${ART.maple(ok?'happy':'oops')}</span><div><p class="fbt">${ok?pick(praise)+(G.streak>=3?' Streak of '+G.streak+': +5 extra.':''):pick(oops)}</p><div class="exp">${personal(q.exp)}${capNote?' <b>Remember: countries and nationalities start with a capital letter.</b>':''}${q.say&&TTS.ok?`<br><span class="note">You heard: «${esc(q.say)}»</span>`:''}</div>${es?`${trBtn('fbEs')}<span class="es" id="fbEs" hidden>${es}</span>`:''}</div>`;
+  wireTr(fb);
+  const pr=$('.prog');if(pr)pr.outerHTML=progressBar();
+  if(G.id==='boss'){const h=$('.hearts');if(h)h.innerHTML=[0,1,2].map(k=>ART.heart(k<G.hearts)).join('')}
+  $('#hintBtn').hidden=true;
+  const last=G.i===G.qs.length-1||(G.id==='boss'&&G.hearts<=0);
+  const b=$('#checkBtn');b.hidden=false;b.textContent=last?'See your result':'Next challenge';b.onclick=next;b.focus({preventScroll:true});
+  fb.scrollIntoView({behavior:RM()?'auto':'smooth',block:'nearest'});
+}
+function next(){
+  const last=G.i===G.qs.length-1||(G.id==='boss'&&G.hearts<=0);
+  try{TTS.ok&&speechSynthesis.cancel()}catch(e){}
+  if(last){finish();return}
+  G.i++;showQ();window.scrollTo({top:0,behavior:'auto'});
+}
+function finish(){
+  const {id,correct,qs}=G;let stars;
+  if(id==='boss')stars=G.hearts>0?G.hearts:0;
+  else stars=correct>=7?3:correct>=6?2:correct>=PASS?1:0;
+  const bonus=stars*20;S.coins+=bonus;G.gained+=bonus;
+  const firstFind=stars>0&&!S.found[id];const improved=stars>S.stars[id];
+  if(improved)S.stars[id]=stars;if(firstFind)S.found[id]=true;save();header();
+  const z=G.z;
+  const msg=stars===3?['Three stars! A perfect flight.','¡Tres estrellas! Un vuelo perfecto.']:stars===2?['Very good! You\'re very close to three stars.','¡Muy bien! Te falta muy poco para las tres estrellas.']:stars===1?['You did it! Come back for more stars: the challenges don\'t repeat until you see them all.','¡Conseguido! Vuelve a por más estrellas: los retos no se repiten hasta que los veas todos.']:(id==='boss'?['The Final Flight is the hardest challenge. Read the Travel guide and try again!','El vuelo final es el reto más difícil. Repasa la guía y vuelve a intentarlo.']:[`You need ${PASS} correct answers for the souvenir. Read the Travel guide and try again!`,`Necesitas ${PASS} aciertos para conseguir el recuerdo. ¡Repasa la guía y vuelve a intentarlo!`]);
+  const showRes=()=>{
+    if(stars>0)sfx.win();
+    showOv(`<h2>${stars>0?(id==='boss'?'Happy landing!':'Gate completed!'):'Nearly there!'}</h2>
+    <div class="big-stars">${[0,1,2].map(i=>ART.star(i<stars)).join('')}</div>
+    <p>${id==='boss'?(G.hearts>0?`You finished with ${G.hearts} ${G.hearts===1?'life':'lives'}.`:'No lives left.'):`You got ${correct} of ${qs.length} right.`} Best streak: ${G.best}. Air miles: <b class="gain">+${G.gained}</b></p>
+    <p>${msg[0]}${improved&&!firstFind&&stars>0?' New star record!':''}</p><p class="note">${msg[1]}</p>
+    <div class="center"><button class="btn ghost" id="again" type="button">Fly again</button>${id==='boss'&&S.stars.boss?'<button class="btn ghost" id="seeC" type="button">My pilot licence</button>':''}<button class="btn" id="tomap" type="button">Back to the map</button></div>`);
+    $('#again').onclick=()=>{hideOv();start(id)};$('#tomap').onclick=()=>{hideOv();map()};
+    const sc=$('#seeC');if(sc)sc.onclick=carnet;
+  };
+  if(firstFind){
+    showOv(`<div class="disc-art">${treasureSVG(id)}</div><h2>New souvenir: ${z.tname}!</h2><p>${personal(BIO[id][0])}</p><p class="note">${personal(BIO[id][1])}</p>${SRC[id]?`<p class="note">${SRC[id]}</p>`:''}
+     <div class="center"><button class="btn" id="okfind" type="button">Put it in my suitcase!</button></div>`);
+    confetti();sfx.win();$('#okfind').onclick=()=>{hideOv();setTimeout(showRes,120)};
+  }else showRes();
+}
+
+/* =========================================================
+   MI MALETA DE RECUERDOS
+   ========================================================= */
+function atlas(){
+  G=null;header();$('#mapBtn').hidden=false;
+  const n=ZID.filter(k=>S.found[k]).length;
+  $('#app').innerHTML=`<section><h1>${NM()}'s suitcase</h1><p class="lead">Souvenirs: ${n} of ${ZID.length}. Air miles: ${S.coins}. Rank: <b>${rank()}</b>.</p>
+  ${S.stars.boss?'<div class="center" style="justify-content:flex-start"><button class="btn" id="carnetBtn" type="button">My pilot licence</button></div>':''}
+  <div class="atlas">${ZONES.map(z=>{const f=S.found[z.id];return `<article class="card ${f?'':'sil'}"><div class="disc-art">${treasureSVG(z.id)}</div><h3>${f?z.tname:'What is it?'}</h3>${f?`<span class="tag">${z.name}</span><p>${personal(BIO[z.id][0])}</p><p class="note">${personal(BIO[z.id][1])}</p>${SRC[z.id]?`<p class="note">${SRC[z.id]}</p>`:''}`:`<p>Complete ${z.id==='boss'?'the Final Flight':z.name} to find it.</p>`}</article>`}).join('')}</div>
+  <div class="center"><button class="btn ghost" id="reset" type="button">Borrar mi progreso</button><button class="btn" id="back" type="button">Back to the map</button></div></section>`;
+  $('#back').onclick=()=>map();
+  const cb=$('#carnetBtn');if(cb)cb.onclick=carnet;
+  $('#reset').onclick=()=>{showOv(`<h2>¿Borrar el progreso?</h2><p>Se perderán las estrellas, las millas y los recuerdos de ${NM()}. No se puede deshacer.</p><div class="center"><button class="btn ghost" id="no" type="button">No, mejor no</button><button class="btn danger" id="yes" type="button">Sí, borrar</button></div>`);
+    $('#no').onclick=hideOv;$('#yes').onclick=()=>{const nm=S.name,gn=S.gen,snd=S.sound,md=S.modes;S=clone(DEF);S.name=nm;S.gen=gn;S.sound=snd;S.modes=md;save();hideOv();map(true)}};
+}
+function carnet(){
+  const total=ZID.reduce((a,k)=>a+S.stars[k],0);
+  const d=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  showOv(`<div class="carnet"><div class="pipc">${ART.maple()}</div><h2>Pilot Licence</h2><p class="note">Licencia de ${g('aviadora','aviador')}</p><p>Pawprint Air certifies that</p>
+   <p class="who">${NM()}</p><p>is a <b>${rank()}</b>, has flown through the five gates and has finished the Final Flight with <b>${total}</b> stars of ${ZID.length*3}.</p>
+   <p class="note">Signed: Maple, cabin crew · ${d}</p></div>
+   <div class="center"><button class="btn ghost" id="prt" type="button">Print</button><button class="btn" id="cls" type="button">Close</button></div>`,true);
+  $('#prt').onclick=()=>window.print();$('#cls').onclick=hideOv;
+}
+
+/* =========================================================
+   GUÍA DE VIAJE (Travel guide)
+   ========================================================= */
+const TABN={cty:'Countries',nat:'Nationalities',pos:'Possessives',time:'Time',read:'Stories'};
+const BOOK={
+ cty:()=>`<h3>Countries and flags</h3><p class="note">Los países se escriben con mayúscula. Algunos llevan «the»: <b>the UK</b>, <b>the USA</b>, <b>the Netherlands</b>.</p>
+ <div class="tblw"><table class="flagtab"><tr><th>Flag</th><th>Country</th><th>En español</th><th>Capital city</th></tr>${C.map(c=>`<tr><td>${flagSVG(c.k)}</td><td><b>${cNameCap(c)}</b></td><td>${c.es}</td><td>${c.cap}</td></tr>`).join('')}</table></div>
+ <h3>Colours</h3><p>${Object.keys(COL).map(k=>`<span style="display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid ${INK};background:${COL[k]};vertical-align:-2px"></span> <b>${k}</b> (${COLES[k]})`).join(' · ')}</p>
+ <p><b>vertical stripes</b> = franjas verticales · <b>horizontal stripes</b> = franjas horizontales · <b>a cross</b> = una cruz · <b>a circle</b> = un círculo · <b>a star</b> = una estrella · <b>a moon</b> = una luna</p>
+ <h3>Useful questions</h3><p>Which country is this? · How do you spell Japan? (J-A-P-A-N) · What's the capital city? · What colour is the flag? · What's the weather like? · What's a typical food? · What's a popular sport?</p>
+ <p class="eq">¡Ojo! La capital de Brasil es <b>Brasília</b> (no Río de Janeiro) y la de la India, <b>New Delhi</b>.</p>`,
+ nat:()=>`<h3>Nationalities and country adjectives</h3><p>People and things from Sweden are <b>Swedish</b>: an e-friend from Sweden is Swedish; a lamp from China is a <b>Chinese</b> lamp.</p>
+ <p class="eq"><b>Remember!</b> Nationalities and country adjectives start with a <b>capital letter</b>: Spanish, French, Japanese. (Siempre con mayúscula, aunque en español vayan en minúscula.)</p>
+ <div class="natgrid">${C.map(c=>`<div>${flagSVG(c.k)}<span>${cBare(c)} → <b>${c.nat}</b></span></div>`).join('')}</div>
+ <h3>Endings</h3><div class="tblw"><table><tr><th>-ish</th><th>-ese</th><th>-an / -ian</th><th>Other</th></tr><tr><td>Spanish, Swedish, British, Irish</td><td>Chinese, Japanese, Portuguese</td><td>Mexican, Moroccan, American, Brazilian, Russian, Italian, Indian, Colombian…</td><td>French, Dutch</td></tr></table></div>`,
+ pos:()=>`<h3>Possessive adjectives</h3><div class="tblw"><table><tr><th>Pronoun</th><th>Possessive</th><th>En español</th><th>Example</th></tr>
+ <tr><td>I</td><td><b>my</b></td><td>mi, mis</td><td><b>My</b> favourite pet is a dog.</td></tr>
+ <tr><td>you</td><td><b>your</b></td><td>tu, tus</td><td><b>Your</b> cousin's a singer.</td></tr>
+ <tr><td>he</td><td><b>his</b></td><td>su, sus (de él)</td><td><b>His</b> dad's from the USA.</td></tr>
+ <tr><td>she</td><td><b>her</b></td><td>su, sus (de ella)</td><td><b>Her</b> dad's from Brazil.</td></tr>
+ <tr><td>we</td><td><b>our</b></td><td>nuestro/a/os/as</td><td><b>Our</b> mum's from Germany.</td></tr>
+ <tr><td>you</td><td><b>your</b></td><td>vuestro/a/os/as</td><td><b>Your</b> photo is on the internet.</td></tr>
+ <tr><td>they</td><td><b>their</b></td><td>su, sus (de ellos/ellas)</td><td><b>Their</b> new song is number 1.</td></tr></table></div>
+ <p class="eq"><b>his</b> or <b>her</b>? Depende de quién es el dueño (un chico o una chica), no de la cosa: <i>Sakura has got a cat. <b>Her</b> cat's name is Maxi.</i></p>
+ <p class="note"><b>their</b> (de ellos) suena igual que <b>there</b> (allí), pero se escriben distinto.</p>`,
+ time:()=>`<h3>What time is it?</h3><div class="clockrow">${[[3,5],[9,20],[12,35],[5,50],[8,0],[3,30],[2,15],[7,45]].map(([h,m])=>`<figure>${clockSVG(h,m)}<figcaption>It's ${timeWords(h,m)}.</figcaption></figure>`).join('')}</div>
+ <div class="tblw"><table><tr><th>Minutes</th><th>We say</th><th>En español</th></tr><tr><td>:00</td><td>… o'clock</td><td>en punto</td></tr><tr><td>:05 – :25</td><td>… <b>past</b> (hour)</td><td>y …</td></tr><tr><td>:15</td><td>quarter past</td><td>y cuarto</td></tr><tr><td>:30</td><td>half past</td><td>y media</td></tr><tr><td>:35 – :55</td><td>… <b>to</b> (next hour)</td><td>menos …</td></tr><tr><td>:45</td><td>quarter to</td><td>menos cuarto</td></tr></table></div>
+ <p class="eq">Con <b>to</b> se dice la hora <b>siguiente</b>: 5:35 = twenty-five <b>to six</b> (las seis menos veinticinco).</p>
+ <h3>How long does it take?</h3><p>START 07:25 → FINISH 07:35: <b>It takes ten minutes to have a shower.</b> (Tardo diez minutos en ducharme.)</p>
+ <h3>At the airport</h3><p>What time does the flight to Paris leave? — <b>It leaves at twenty past eight.</b></p>`,
+ read:()=>`<h3>Stories from around the world</h3>${['daisy','cousins','china','holi','sing','axel','life'].map(k=>txt(k)).join('')}
+ <h3>Writing an e-mail</h3><p>1. <b>Say hello</b>: Hi Haruki, · 2. <b>Introduce yourself</b>: My name's… I'm … years old and I'm from… · 3. <b>Give more information</b>: your family, your hobbies, your country (a new paragraph for each topic) · 4. <b>Say goodbye</b>: Please write and tell me about… Your friend, …</p>`
+};
+function book(tab){
+  tab=tab||(G&&G.qs&&G.qs[G.i]&&G.qs[G.i].zone)||'cty';if(!TABN[tab])tab='cty';
+  showOv(`<div class="book"><h2>${NM()}'s Travel guide</h2>
+  <div class="tabs" role="tablist">${QZ.map(k=>`<button class="tab" type="button" role="tab" aria-selected="${k===tab}" data-k="${k}">${TABN[k]}</button>`).join('')}</div>
+  <div class="bookc" role="tabpanel">${BOOK[tab]()}</div>
+  <div class="center"><button class="btn" id="bookClose" type="button">Close the guide</button></div></div>`,true);
+  $$('.tab').forEach(t=>t.onclick=()=>book(t.dataset.k));
+  $('#bookClose').onclick=hideOv;
+  const sel=$('.tab[aria-selected="true"]');if(sel){sel.scrollIntoView({block:'nearest',inline:'center'});sel.focus({preventScroll:true})}
+}
+
+/* =========================================================
+   CAPAS, AVISOS Y EFECTOS
+   ========================================================= */
+let lastFocus=null;
+function showOv(html,wide){if(!$('#ovRoot').innerHTML)lastFocus=document.activeElement;$('#ovRoot').innerHTML=`<div class="ov" role="dialog" aria-modal="true"><div class="ov-card ${wide?'wide':''}">${html}</div></div>`;const b=$('#ovRoot').querySelector('button');if(b)b.focus({preventScroll:true})}
+function hideOv(){$('#ovRoot').innerHTML='';if(lastFocus&&document.body.contains(lastFocus))lastFocus.focus({preventScroll:true})}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#ovRoot').innerHTML&&($('#bookClose')||$('#cls')))hideOv()});
+let tT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>el.classList.remove('on'),3200)}
+function confetti(){
+  if(RM())return;const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+  const cols=['#ffb3d4','#cdb8ff','#9ff0e2','#fff1d6','#ffc93c','#ff7fb2','#7cc8ff'];
+  const L=Array.from({length:120},()=>({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*14,vy:Math.random()*-14-4,r:Math.random()*7+5,c:pick(cols),a:Math.random()*6}));
+  const t0=performance.now();(function f(now){const t=(now-t0)/16.7;x.clearRect(0,0,c.width,c.height);L.forEach(q=>{q.vy+=.35;q.x+=q.vx;q.y+=q.vy;q.a+=.2;x.save();x.globalAlpha=Math.max(0,1-t/110);x.translate(q.x,q.y);x.beginPath();x.arc(0,0,q.r/2,0,7);x.fillStyle=q.c;x.fill();x.strokeStyle='rgba(43,35,70,.25)';x.stroke();x.restore()});if(now-t0<2000)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})(t0);}
+
+/* =========================================================
+   ARRANQUE
+   ========================================================= */
+const inRound=()=>G&&G.qs&&(G.i>0||G.done)&&!(G.done&&G.i===G.qs.length-1)&&!(G.id==='boss'&&G.hearts<=0);
+function leaveTo(fn,title,btn){if(inRound()){showOv(`<h2>${title}</h2><p>If you leave now, you lose this round (you keep your air miles).</p><p class="note">Si sales ahora, perderás esta ronda (las millas ganadas se quedan).</p><div class="center"><button class="btn ghost" id="stay" type="button">Keep playing</button><button class="btn" id="leave" type="button">${btn}</button></div>`);$('#stay').onclick=hideOv;$('#leave').onclick=()=>{hideOv();fn()}}else fn()}
+$('#mapBtn').onclick=()=>leaveTo(map,'Back to the map?','Leave');
+$('#bookBtn').onclick=()=>book();
+$('#atlasBtn').onclick=()=>leaveTo(atlas,'Go to your suitcase?','Go');
+$('#soundBtn').onclick=()=>{S.sound=!S.sound;save();header();sfx.tap()};
+if(S.name&&S.gen)map();else welcome();
+
+const REPCFG={
+ title:'Pawprint Air: la vuelta al mundo',subject:'Inglés',mode:'concept',srcWords:['puerta','puertas'],
+ zones:ZONES.map(z=>({id:z.id,name:z.name+' ('+z.es+')'})),
+ kid:()=>`¡${g('Aviadora','Aviador')} ${NM()}! Este informe es para tu familia o tu profe: así podrán ver cómo vas y qué conviene repasar. Puedes compartirlo, copiarlo o imprimirlo.`,
+ qText:key=>{const i=key.indexOf(':');const id=key.slice(i+1);const q=(BANK[key.slice(0,i)]||[]).find(x=>x.id===id);return q?repPlain(q.q||q.es||''):''},
+ logros:()=>{const st=ZID.reduce((a,k)=>a+(S.stars[k]||0),0);return [`Recuerdos en la maleta: ${ZID.filter(k=>S.found[k]).length} de ${ZID.length}`,`Estrellas: ${st} de ${ZID.length*3}`,`Millas: ${S.coins}`,S.stars.boss?'Vuelo final completado: licencia de piloto conseguida':'Licencia de piloto (vuelo final): pendiente',`Tipos de retos elegidos: ${['ver y pensar'].concat(S.modes.aud?['escuchar (listening)']:[]).concat(S.modes.wri?['escribir (writing)']:[]).join(', ')}`]}
+};
+/* =========================================================
+   INFORME PARA LA FAMILIA O EL PROFESORADO
+   Registro propio en localStorage (clave aparte): no modifica ni borra el progreso del juego.
+   ========================================================= */
+const REP_KEY=KEY+'-informe';
+const REP_GAP=30*60*1000; // 30 minutos sin responder ningún reto = nueva sesión
+const repNew=()=>({v:1,desde:new Date().toISOString(),first:null,last:null,ses:0,z:{},c:{},q:{}});
+let REP=(()=>{try{const v=JSON.parse(localStorage.getItem(REP_KEY));if(v&&v.v===1&&v.desde)return {...repNew(),...v,z:v.z||{},c:v.c||{},q:v.q||{}}}catch(e){}return repNew()})();
+function repSave(){try{localStorage.setItem(REP_KEY,JSON.stringify(REP))}catch(e){}}
+repSave();
+function repAdd(o,k,ok){const r=o[k]||(o[k]={n:0,ok:0});r.n++;if(ok)r.ok++;return r}
+// zonePlayed: zona en la que se juega · src: zona de la que procede el reto · concept: campo k · qid: identificador del reto
+function repLog(zonePlayed,src,concept,qid,ok){
+  try{
+    const now=new Date();
+    if(!REP.last||now-Date.parse(REP.last)>REP_GAP)REP.ses++;
+    if(!REP.first)REP.first=now.toISOString();
+    REP.last=now.toISOString();
+    repAdd(REP.z,zonePlayed,ok);
+    if(concept)repAdd(REP.c,concept,ok);
+    if(qid){const r=repAdd(REP.q,src+':'+qid,ok);r.s=src}
+    repSave();
+  }catch(e){}
+}
+const repEsc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const repPlain=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<br\s*\/?>/gi,' ');return d.textContent.replace(/\s+/g,' ').trim()};
+const repDate=iso=>new Date(iso).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+const repPct=r=>Math.round(r.ok/r.n*100);
+const repFrac=r=>`${r.ok} de ${r.n} (${repPct(r)} %)`;
+const repStars=n=>n===1?'1 estrella':n+' estrellas';
+const repCut=(s,n)=>s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'…':s;
+function repData(){
+  const C=REPCFG;
+  const tot=Object.keys(REP.z).reduce((a,k)=>({n:a.n+REP.z[k].n,ok:a.ok+REP.z[k].ok}),{n:0,ok:0});
+  const zones=C.zones.map(z=>({name:z.name,r:REP.z[z.id]&&REP.z[z.id].n?REP.z[z.id]:null}));
+  const done=C.zones.filter(z=>S.stars[z.id]>0).map(z=>({name:z.name,stars:S.stars[z.id]}));
+  const D={tot,zones,done,logros:C.logros(),repaso:[],fallados:[]};
+  if(C.mode==='concept'){
+    D.repaso=Object.keys(REP.c).map(k=>({name:k,r:REP.c[k]})).filter(x=>x.r.n>=2&&x.r.ok/x.r.n<.7)
+      .sort((a,b)=>a.r.ok/a.r.n-b.r.ok/b.r.n||b.r.n-a.r.n).slice(0,6);
+  }else{
+    const by={};Object.keys(REP.q).forEach(k=>{const r=REP.q[k];const s=by[r.s]||(by[r.s]={n:0,ok:0});s.n+=r.n;s.ok+=r.ok});
+    D.repaso=C.zones.filter(z=>by[z.id]&&by[z.id].n>=3&&by[z.id].ok/by[z.id].n<.7).map(z=>({name:z.name,r:by[z.id]}))
+      .sort((a,b)=>a.r.ok/a.r.n-b.r.ok/b.r.n);
+    const zn=id=>{const z=C.zones.find(x=>x.id===id);return z?z.name:''};
+    D.fallados=Object.keys(REP.q).map(k=>({k,r:REP.q[k]})).filter(x=>x.r.n>x.r.ok)
+      .sort((a,b)=>(b.r.n-b.r.ok)-(a.r.n-a.r.ok)||a.r.ok/a.r.n-b.r.ok/b.r.n||by[a.r.s].ok/by[a.r.s].n-by[b.r.s].ok/by[b.r.s].n).slice(0,5)
+      .map(x=>({txt:repCut(C.qText(x.k)||'(reto sin enunciado)',170),zone:zn(x.r.s),r:x.r}));
+  }
+  return D;
+}
+function repNoteData(){return `Zonas completadas y logros incluyen todo el progreso guardado en este navegador; los porcentajes cuentan solo los retos respondidos desde el ${repDate(REP.desde)}.`}
+function repHTML(){
+  const C=REPCFG,D=repData(),now=new Date().toISOString();
+  const li=a=>a.length?`<ul>${a.join('')}</ul>`:'';
+  const ses=REP.ses?`${REP.ses} (primera: ${repDate(REP.first)}; última: ${repDate(REP.last)})`:'todavía ninguna';
+  let rep;
+  if(!D.tot.n)rep='<p>Todavía no hay retos respondidos desde que se empezaron a registrar los datos.</p>';
+  else if(C.mode==='concept'){
+    rep=D.repaso.length?`<p>Conceptos con menos del 70 % de aciertos al primer intento (mínimo, 2 retos):</p>${li(D.repaso.map(x=>`<li><b>${repEsc(x.name)}</b>: ${repFrac(x.r)}</li>`))}`
+      :'<p>Con los datos actuales, ningún concepto baja del 70 % de aciertos al primer intento (mínimo, 2 retos).</p>';
+  }else{
+    rep=(D.repaso.length?`<p>${C.srcWords[1].charAt(0).toUpperCase()+C.srcWords[1].slice(1)} con menos del 70 % de aciertos al primer intento (mínimo, 3 retos):</p>${li(D.repaso.map(x=>`<li><b>${repEsc(x.name)}</b>: ${repFrac(x.r)}</li>`))}`
+      :`<p>Con los datos actuales, ninguna ${C.srcWords[0]} baja del 70 % de aciertos al primer intento (mínimo, 3 retos).</p>`)
+      +(D.fallados.length?`<p>Retos más fallados:</p><ol>${D.fallados.map(x=>`<li>«${repEsc(x.txt)}» <span class="rep-mut">(${repEsc(x.zone)}; ${x.r.n-x.r.ok} ${x.r.n-x.r.ok===1?'fallo':'fallos'} en ${x.r.n} ${x.r.n===1?'intento':'intentos'})</span></li>`).join('')}</ol>`:'<p>No hay retos fallados.</p>');
+  }
+  return `<div class="rep-doc">
+  <h2>Informe de progreso</h2>
+  <p class="rep-for">Para la familia o el profesorado de: <b>${repEsc(S.name||'')}</b></p>
+  <table class="rep-meta"><tr><th>Actividad</th><td>${repEsc(C.title)} · ${repEsc(C.subject)}, 5.º de primaria</td></tr>
+  <tr><th>Fecha del informe</th><td>${repDate(now)}</td></tr>
+  <tr><th>Datos</th><td>Datos registrados desde el ${repDate(REP.desde)}</td></tr>
+  <tr><th>Sesiones</th><td>${ses}</td></tr></table>
+  <h3>Zonas completadas: ${D.done.length} de ${C.zones.length}</h3>
+  ${D.done.length?li(D.done.map(x=>`<li>${repEsc(x.name)} (${repStars(x.stars)})</li>`)):'<p>Ninguna todavía.</p>'}
+  <h3>Aciertos al primer intento</h3>
+  <p><b>Total: ${D.tot.n?repFrac(D.tot):'sin datos'}</b></p>
+  <table class="rep-z">${D.zones.map(x=>`<tr><td>${repEsc(x.name)}</td><td class="rep-n">${x.r?repFrac(x.r):'<span class="rep-mut">sin datos</span>'}</td><td class="rep-b">${x.r?`<span class="rep-bar"><i style="width:${repPct(x.r)}%"></i></span>`:''}</td></tr>`).join('')}</table>
+  <h3>Logros</h3>${li(D.logros.map(t=>`<li>${repEsc(t)}</li>`))}
+  <h3>Conviene repasar</h3>${rep}
+  <p class="rep-note">${repEsc(repNoteData())} Una sesión es un periodo de juego; 30 minutos sin actividad inician una nueva.</p>
+  <p class="rep-note"><b>Los resultados se guardan solo en este navegador y no se envían a ningún servidor.</b></p>
+  </div>`;
+}
+function repText(){
+  const C=REPCFG,D=repData(),now=new Date().toISOString();const L=[];
+  L.push('INFORME DE PROGRESO','Para la familia o el profesorado de: '+(S.name||''),
+    'Actividad: '+C.title+' · '+C.subject+', 5.º de primaria','Fecha del informe: '+repDate(now),
+    'Datos registrados desde el '+repDate(REP.desde),
+    'Sesiones: '+(REP.ses?`${REP.ses} (primera: ${repDate(REP.first)}; última: ${repDate(REP.last)})`:'todavía ninguna'),'');
+  L.push(`ZONAS COMPLETADAS: ${D.done.length} de ${C.zones.length}`);
+  D.done.forEach(x=>L.push(`- ${x.name} (${repStars(x.stars)})`));if(!D.done.length)L.push('Ninguna todavía.');
+  L.push('','ACIERTOS AL PRIMER INTENTO','Total: '+(D.tot.n?repFrac(D.tot):'sin datos'));
+  D.zones.forEach(x=>L.push(`- ${x.name}: ${x.r?repFrac(x.r):'sin datos'}`));
+  L.push('','LOGROS');D.logros.forEach(t=>L.push('- '+t));
+  L.push('','CONVIENE REPASAR');
+  if(!D.tot.n)L.push('Todavía no hay retos respondidos desde que se empezaron a registrar los datos.');
+  else if(C.mode==='concept'){
+    if(D.repaso.length){L.push('Conceptos con menos del 70 % de aciertos al primer intento (mínimo, 2 retos):');D.repaso.forEach(x=>L.push(`- ${x.name}: ${repFrac(x.r)}`))}
+    else L.push('Con los datos actuales, ningún concepto baja del 70 % de aciertos al primer intento (mínimo, 2 retos).');
+  }else{
+    if(D.repaso.length){L.push(`${C.srcWords[1].charAt(0).toUpperCase()+C.srcWords[1].slice(1)} con menos del 70 % de aciertos al primer intento (mínimo, 3 retos):`);D.repaso.forEach(x=>L.push(`- ${x.name}: ${repFrac(x.r)}`))}
+    else L.push(`Con los datos actuales, ninguna ${C.srcWords[0]} baja del 70 % de aciertos al primer intento (mínimo, 3 retos).`);
+    if(D.fallados.length){L.push('Retos más fallados:');D.fallados.forEach((x,i)=>L.push(`${i+1}. «${x.txt}» (${x.zone}; ${x.r.n-x.r.ok} ${x.r.n-x.r.ok===1?'fallo':'fallos'} en ${x.r.n} ${x.r.n===1?'intento':'intentos'})`))}
+  }
+  L.push('',repNoteData(),'Los resultados se guardan solo en este navegador y no se envían a ningún servidor.');
+  if(/^https?:/.test(location.protocol))L.push('Actividad en línea: '+location.href.split('#')[0]);
+  return L.join('\n').replace(/ /g,' ');
+}
+function repCopyText(t){
+  const fb=()=>{try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(e){return false}};
+  if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true,()=>fb());
+  return Promise.resolve(fb());
+}
+function repCopy(){repCopyText(repText()).then(ok=>toast(ok?'Informe copiado. Ya puedes pegarlo en un mensaje o en un correo.':'No se ha podido copiar. Prueba con «Imprimir / Guardar PDF».'))}
+function repShare(){
+  const t=repText();
+  if(navigator.share){navigator.share({title:'Informe de progreso · '+REPCFG.title,text:t}).catch(e=>{if(!e||e.name!=='AbortError')repCopy()});return}
+  repCopyText(t).then(ok=>toast(ok?'Este navegador no permite compartir; el informe se ha copiado para que lo pegues donde quieras.':'Este navegador no permite compartir. Prueba con «Imprimir / Guardar PDF».'));
+}
+let repPrintAt=0;
+window.addEventListener('beforeprint',()=>{if(Date.now()-repPrintAt>3000)document.documentElement.classList.remove('rep-printing')});
+function repPrint(){
+  repPrintAt=Date.now();
+  let el=document.getElementById('repPrintBox');
+  if(!el){el=document.createElement('div');el.id='repPrintBox';document.body.appendChild(el)}
+  el.innerHTML=repHTML()+`<p class="rep-foot">${repEsc(REPCFG.title)} · © 2026 NietooteiN · CC BY-NC-SA 4.0</p>`;
+  const root=document.documentElement;root.classList.add('rep-printing');
+  const done=()=>{root.classList.remove('rep-printing');window.removeEventListener('afterprint',done)};
+  window.addEventListener('afterprint',done);
+  setTimeout(()=>window.print(),30);
+}
+function repOpen(){
+  showOv(`<div class="rep">
+   <p class="rep-kid">${REPCFG.kid()}</p>
+   ${repHTML()}
+   <div class="center rep-acts"><button class="btn" id="repShareB" type="button">Compartir</button><button class="btn ghost" id="repCopyB" type="button">Copiar texto</button><button class="btn ghost" id="repPrintB" type="button">Imprimir / Guardar PDF</button></div>
+   <div class="center"><button class="btn ghost" id="repClose" type="button">Cerrar</button></div>
+   <p class="rep-reset"><button class="rep-link" id="repReset" type="button">Borrar los datos del informe</button></p>
+  </div>`,true);
+  $('#repShareB').onclick=()=>{gcRep('compartido');repShare()};$('#repCopyB').onclick=()=>{gcRep('copiado');repCopy()};$('#repPrintB').onclick=()=>{gcRep('impreso');repPrint()};
+  $('#repClose').onclick=hideOv;
+  $('#repReset').onclick=()=>{
+    showOv(`<div class="rep"><h2>¿Borrar los datos del informe?</h2><p>Se borrarán los intentos, los aciertos y las sesiones registrados desde el ${repDate(REP.desde)}. El progreso del juego (estrellas, logros y nombre) no se toca.</p>
+    <div class="center"><button class="btn ghost" id="repNo" type="button">No, mejor no</button><button class="btn" id="repYes" type="button">Sí, borrar</button></div></div>`,true);
+    $('#repNo').onclick=repOpen;$('#repYes').onclick=()=>{REP=repNew();repSave();repOpen();toast('Datos del informe borrados.')};
+  };
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('repClose'))hideOv()});
+
+/* =========================================================
+   ESTADÍSTICAS DE VISITAS (GoatCounter: anónimas y sin cookies)
+   Solo cuenta en nietootein.github.io (no en archivos locales ni en copias en otras webs).
+   Nunca se envían el nombre ni los resultados.
+   ========================================================= */
+const GC_URL='https://nietootein.goatcounter.com/count',GC_HOST='nietootein.github.io';
+function gcCount(p,t,ev){
+  try{
+    if(location.hostname!==GC_HOST)return;
+    const q=new URLSearchParams({p,t:t||document.title,s:[screen.width,screen.height,window.devicePixelRatio||1].join(','),rnd:Math.random().toString(36).slice(2)});
+    if(ev)q.set('e','true');else if(document.referrer)q.set('r',document.referrer);
+    new Image().src=GC_URL+'?'+q.toString();
+  }catch(e){}
+}
+gcCount(location.pathname);
+function gcRep(a){gcCount('informe-'+a+'-'+KEY.split('-')[0],'Informe '+a+' · '+REPCFG.subject,true)}
+
+</script>
+</body>
+</html>
